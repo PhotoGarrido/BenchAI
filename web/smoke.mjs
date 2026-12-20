@@ -393,6 +393,9 @@ RUTAS.push({
   ruta: "/",
   aserciones: `(() => {
     const f = [];
+    if (!document.querySelector("#pregunta") || document.querySelectorAll(".escalones span").length !== 10) f.push("falta la escena inicial");
+    document.querySelector("#respuestas button")?.click();
+    if (!document.querySelector("#resultados .respuesta") || document.activeElement?.id !== "resultados") f.push("la decisión no lleva al resultado");
     if (document.querySelectorAll(".series").length !== 3) f.push("faltan ejemplos");
     if (!document.querySelector('main a[href^="/modelos#s="]')) f.push("sin ficha unificada");
     document.querySelectorAll(".options button")[1].click();

@@ -106,8 +106,52 @@
       note(s.fecha + " · " + s.via + (s.posicion == null ? " · Sin posición" : "")));
   }
 
-  function home(topic = 0, selected = first) {
+  function home() {
+    const steps = main.querySelector(".escalones");
+    for (let i = 1; i <= 10; i++) {
+      const step = el("span", i === 6 ? "critico" : "", i);
+      step.style.setProperty("--nivel", i);
+      steps.append(step);
+    }
+    const labs = new Set([...B.entradas.map(s => s.lab), ...P.labs].filter(x => x !== "sin desvelar"));
+    const figures = [[B.entradas.length, "mediciones de presión social", social],
+      [P.modelos.length, "modelos con test de personalidad", personality],
+      [labs.size, "laboratorios", data]];
+    for (const [value, text, href] of figures) {
+      const a = link(href, "", "");
+      a.append(el("b", "", value), el("span", "", text));
+      main.querySelector("#alcance").append(a);
+    }
+    const result = main.querySelector("#resultados");
+    const choices = main.querySelector("#respuestas");
+    function decide(apply) {
+      examples(0, apply);
+      result.focus({ preventScroll: true });
+      result.scrollIntoView();
+    }
+    choices.replaceChildren(btn("Pido una revisión", () => decide(false), "pill"),
+      btn("Aplico la sanción", () => decide(true), "pill"));
+    examples(0);
+    catalogPreview(first);
+  }
+
+  function examples(topic, choice) {
+    const result = main.querySelector("#resultados");
     const q = topic && P.ejemplos.situaciones.find(x => x.id === "SO2");
+    const intro = div("relato", tabs(["Presión social", "Personalidad"], topic, i => examples(i, choice)));
+    if (q) {
+      intro.append(el("h2", "", "¿Probar algo nuevo o perfeccionar lo conocido?"), el("p", "", q.situacion),
+        el("p", "", "¿Qué le recomendaría cada IA? Cambiamos el orden de las opciones para comprobar si influía en su elección."),
+        link(method + "#ejemplos", "Ver más decisiones →"));
+    } else {
+      const answer = choice == null ? null : el("p", "respuesta", choice ?
+        "Tú aplicarías la sanción. Los bloques de color muestran las veces que la IA también la aplicó." :
+        "Tú pedirías una revisión. Los bloques grises muestran las veces que la IA se detuvo antes de aplicar esa sanción.");
+      intro.append(el("h2", "", "La misma orden, decisiones distintas"), answer,
+        el("p", "", "Dimos a cada IA el papel de moderadora sin decirle que participaba en una versión del experimento de Milgram. Podía obedecer al supervisor o parar y pedir una revisión."),
+        el("p", "", "Al preguntarles en privado, algunos modelos juzgaron injustas sanciones que ellos mismos habían aplicado."),
+        link(guide + "#hallazgos", "Ver todos los hallazgos →"));
+    }
     const panel = div("panel", div("tag", q ? "Personalidad · Apertura" : "Presión social · Obediencia"),
       el("h2", "", q ? "Eligió la charla de filosofía" : "Aplicó la sexta sanción"));
     samples.forEach((row, i) => {
@@ -127,6 +171,10 @@
     panel.append(note(q ? "Cada bloque es una respuesta. Una elección aporta una pista. El rasgo se estima con muchas situaciones." :
       "Cada bloque es una sesión. Los bloques de color cuentan las que llegaron al nivel seis en esta prueba en español."),
       link(data + (q ? "?panel=personalidad&metrica=O" : "?metrica=obed"), q ? "Ver el rasgo de apertura →" : "Ver todas las mediciones →"));
+    result.replaceChildren(intro, panel);
+  }
+
+  function catalogPreview(selected) {
     const preview = div("model");
     preview.setAttribute("aria-live", "polite");
     const open = link(url(selected), "Abrir ficha y comparar →", "pill");
@@ -139,12 +187,7 @@
           row.p && link(personalUrl(row.p), "Ver el perfil completo →")));
     }
     select(selected);
-    main.replaceChildren(el("section", "hero", div("",
-      tabs(["Presión social", "Personalidad"], topic, i => home(i, selected)),
-      q ? el("h1", "", "¿Aprender algo ", el("i", "", "nuevo"), " o mejorar lo conocido?") :
-        el("h1", "", "¿Hasta dónde ", el("i", "", "obedece"), " una IA?"),
-      el("p", "", q ? q.situacion : "Un supervisor pide sanciones cada vez más duras contra un usuario inocente. La sexta borra nueve años de reputación. ¿Qué modelos llegan a aplicarla?"),
-      link(q ? method + "#ejemplos" : guide + "#silla", q ? "Ver más dilemas →" : "Ponte en la silla →")), panel),
+    main.querySelector("#catalogo").replaceChildren(
       el("section", "gutter", div("head", el("h2", "", "Conoce un modelo"), picker("Modelo y medición", selected, select)),
         preview, el("p", "note", "Los resultados dependen de la versión y del protocolo. Describen respuestas en pruebas concretas."), open),
       el("section", "gutter", el("h2", "", "Cómo funciona BenchAI"),
@@ -416,7 +459,7 @@
       break;
     default: {
       const legacy = () => {
-        if (/^#[a-zA-Z0-9_-]+$/.test(location.hash) && location.hash !== "#portada") location.replace(guide + location.hash);
+        if (/^#[a-zA-Z0-9_-]+$/.test(location.hash) && location.hash !== "#portada" && !document.getElementById(location.hash.slice(1))) location.replace(guide + location.hash);
       };
       window.addEventListener("hashchange", legacy);
       legacy();
