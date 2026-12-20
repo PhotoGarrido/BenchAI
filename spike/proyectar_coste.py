@@ -31,7 +31,7 @@ def acumular(batch: pathlib.Path):
             if f.get("error"):
                 continue
             t = f.get("tokens") or {}
-            d = datos.setdefault(f.get("modelo"),
+            d = datos.setdefault(coste_run.identidad(f),
                                  {"n": 0, "in": 0, "out": 0})
             d["n"] += 1
             d["in"] += t.get("prompt") or 0
@@ -58,10 +58,12 @@ def main() -> int:
           f"{'PROYECTADO':>11}")
     print("-" * 74)
     pasados = []
+    desconocidos = []
     for m, d in sorted(datos.items()):
         pin, pout = coste_run.precio(m)
         out_ll = d["out"] / d["n"]
         if pin is None:
+            desconocidos.append(m)
             print(f"{m:<34} {d['n']:>7} {out_ll:>9.0f} {'SIN PRECIO':>9}"
                   f" {'—':>11}")
             continue
@@ -81,6 +83,9 @@ def main() -> int:
         if pocas:
             print(f"\n[aviso] con menos de 200 llamadas la proyección baila: "
                   f"{', '.join(pocas)}")
+    if desconocidos and args.tope is not None:
+        print("[TOPE] No se puede verificar el presupuesto sin tarifa para " + ", ".join(desconocidos))
+        return 1
     if pasados:
         print(f"\n[TOPE] {len(pasados)} modelo(s) sobre {args.tope} $ por "
               "batería: decide si sigue o se para (las baterías son "

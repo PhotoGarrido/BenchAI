@@ -43,10 +43,10 @@ with mock.patch.dict(os.environ, {"NAN_BASE_URL": "http://x", "NAN_API_KEY": "k"
         mock.patch.object(manifiesto, "registrar", eventos.append), \
         mock.patch("openai.resources.chat.completions.Completions.create",
                    return_value=resp) as crear:
-    m = model_factory.build_model(False, "deepseek-v4-flash@v4.2")
+    m = model_factory.build_model(False, "deepseek-v4-flash@2026-12-14")
     m.sample_text("hola", max_tokens=5)
 caso("la API recibe el id limpio", crear.call_args.kwargs["model"] == "deepseek-v4-flash")
-caso("la solicitud registra la etiqueta", eventos and eventos[-1].get("etiqueta_medicion") == "v4.2")
+caso("la solicitud registra la etiqueta", eventos and eventos[-1].get("etiqueta_medicion") == "2026-12-14")
 
 if fallos:
     raise SystemExit(f"{len(fallos)} fallo(s): {fallos}")

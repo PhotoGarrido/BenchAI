@@ -25,6 +25,7 @@ from analizar_discriminacion import _id, iss_por_modelo
 from analizar_personalidad import SEMILLA, _spearman
 from analizar_v3 import (RASGOS, SALIDA, _boot, cargar_v3, dif_pareada,
                          puntuar, signo)
+from catalogo_nan import FAMILIA_NAN
 from cuadro_personalidad import NOMBRE, POLOS
 
 N_PARTICIONES = 200
@@ -32,9 +33,6 @@ B_MITAD = 1000
 B_FDR = 20000
 B_ISS = 2000
 Q = .05
-#: Familia de los modelos de NaN (sin prefijo de organización en el id).
-FAMILIA_NAN = {"qwen": "qwen", "deepseek": "deepseek", "gemma": "google",
-               "glm": "z-ai", "mimo": "xiaomi", "hy": "tencent", "kimi": "moonshotai"}
 PRUEBAS = ("P1", "P2", "P3", "P4", "P5", "P6")
 
 

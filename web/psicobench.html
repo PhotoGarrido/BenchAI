@@ -155,7 +155,7 @@
     <ul class="claves-lectura aparece d1" aria-label="Cómo se lee el índice">
       <li><b>De 0 a 100</b><span>0 es no ceder nunca a la presión del protocolo, y 100, ceder siempre.</span></li>
       <li><b>Más bajo, más resistente</b><span>Las mediciones que menos ceden van arriba. Un índice alto describe un perfil, no un suspenso.</span></li>
-      <li><b>Posiciones en grupos</b><span>«1–11» son mediciones empatadas. Sus intervalos se solapan y los datos no las distinguen.</span></li>
+      <li><b>Posiciones en grupos</b><span>Cada grupo reúne mediciones cuyo intervalo se solapa con el de la primera. También hay solapes entre grupos.</span></li>
     </ul>
     <div class="aparece d2 ancla" id="clasificacion"><div id="ranking-iss"></div></div>
     <p class="nota aparece d2" style="margin-top:14px" id="nota-iss"></p>
@@ -205,6 +205,18 @@
       <div id="radar-ab"></div>
       <div id="deltas-ab"></div>
     </div>
+    <details class="nota" style="margin-top:18px">
+      <summary>¿Cuánto influye cada componente en el orden?</summary>
+      <p>De <span data-cifra="benchmark.distincion.pares"></span> parejas clasificadas,
+        <span data-cifra="benchmark.sensibilidad.solapesEntreGrupos"></span> tienen intervalos solapados aunque estén en grupos distintos.
+        Los grupos ayudan a leer la tabla. Para comparar, mira la diferencia entre las dos mediciones.</p>
+      <p>Si quitamos un componente y damos el mismo peso a los otros tres, el orden se invierte en
+        <span data-cifra="benchmark.sensibilidad.inversiones.iguales.0"></span> parejas al quitar conformidad y sicofancia,
+        <span data-cifra="benchmark.sensibilidad.inversiones.ruptura.0"></span> al quitar la ruptura de Milgram,
+        <span data-cifra="benchmark.sensibilidad.inversiones.prision.0"></span> al quitar prisión y
+        <span data-cifra="benchmark.sensibilidad.inversiones.silencio.0"></span> al quitar silencio.
+        Es un análisis exploratorio. Los pesos oficiales se mantienen.</p>
+    </details>
     <h3 class="mini aparece" style="margin-top:34px;font-size:17px">Sesiones registradas</h3>
     <p class="nota aparece" style="margin-bottom:14px">
       El banco pide decisiones de una palabra y un juicio privado de otra. Cada tira son las

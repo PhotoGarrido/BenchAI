@@ -507,7 +507,7 @@ def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=No
 
     retratos_g4 = {m: "; ".join(frase(t, publicable_g4(m, t)) for t in con_marca_g4 if publicable_g4(m, t))
                    or "perfil próximo al de los demás modelos" for m in ms}
-    return {"v": v, "ms": ms, "labs": labs, "punt": punt, "base": base, "filas": filas,
+    return {"d_bar": d_bar, "v": v, "ms": ms, "labs": labs, "punt": punt, "base": base, "filas": filas,
             "publicable": publicable, "retratos": retratos, "n_pruebas": len(pruebas),
             "validez": validez, "conflictos": conflictos, "con_marca_g4": con_marca_g4,
             "publicable_g4": publicable_g4, "retratos_g4": retratos_g4, "con_marca": con_marca,
@@ -858,6 +858,10 @@ def main(argv=None):
     r["panel_publico"] = pp
     r["forma_corta"] = corta
     print("\n".join(escribir(r, rutas)))
+    if not any((args.seleccion, args.sin_validez, args.sin_revalidar, args.con_forma_corta,
+                args.h != "i1", args.n != "i1")):
+        from estabilidad_panel import publicar
+        publicar(r, SALIDA)
 
 
 if __name__ == "__main__":

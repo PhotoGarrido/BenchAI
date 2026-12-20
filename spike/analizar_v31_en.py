@@ -96,7 +96,7 @@ def coste_externos(n_situaciones):
                     n += 1
                     tin += t.get("prompt") or 0
                     tout += t.get("completion") or 0
-        pin, pout = coste_run.precio(m)
+        pin, pout = coste_run.precio(m, historico=True)
         c_v3 = None if pin is None else (tin * pin + tout * pout) / 1e6
         if c_v3 is None:
             desconocidos.append(m)

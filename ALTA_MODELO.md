@@ -29,22 +29,22 @@ política estable:
 
 1. `spike/.env`: la clave del proveedor (`OPENROUTER_API_KEY` para ids con
    `/`, `NAN_API_KEY` para ids planos) y, si procede, `PSICOAI_MAX_CALLS`.
-2. Precio del modelo en `PRECIOS` de [spike/coste_run.py](spike/coste_run.py)
-   (USD/M tokens, con fecha en el comentario) — sin él, la proyección y la
-   auditoría de coste salen «SIN PRECIO».
-3. Laboratorio en `LABS` de
-   [spike/generar_benchmark.py](spike/generar_benchmark.py) si el prefijo es
-   nuevo — sin él, la tabla publica «?». Los ids con `/` resuelven por su
-   org (`z-ai/…`); los planos de NaN, por prefijo del nombre (`glm5.3-flash`
-   → `glm`), así que un modelo nuevo de NaN puede necesitar su prefijo
-   aunque el laboratorio ya esté. `alta.py` avisa de ambos olvidos.
-4. NaN es tarifa plana: el pin de `PRECIOS` es `(0.0, 0.0)` con la fecha, y
-   la restricción real son los límites por clave: 60 req/min (limitador a
-   50 en `model_factory`) y **5 peticiones en vuelo**, compartidas con
-   cualquier otro uso de la misma clave (grifo a 2, y ante ese 429 se
-   espera con backoff dentro del grifo). Con varios modelos NaN en un
-   batch, corre con `BATERIA_MAX_MODELOS=1`: los sub-procesos no comparten
-   ni el limitador ni el grifo.
+2. Para OpenRouter, revisar el importe en USD por millón de tokens de
+   [coste_run.py](spike/coste_run.py) y la tarifa de personalidad. Para NaN,
+   consultar el [panel de créditos](https://cloud.nan.builders/tokens) del plan.
+   Una proyección sin precio queda fuera del presupuesto calculable.
+3. Los modelos planos de NaN comparten el mapa de familias de
+   [catalogo_nan.py](spike/catalogo_nan.py) entre el ISS y la prueba P5.
+   Comprobar la organización en LABS de generar_benchmark.py y el nombre
+   visible en web/modelos.json.
+4. Según la [API de NaN](https://nan.builders/docs/api) consultada el
+   20-12-2026, las llamadas consumen créditos salvo qwen3.6 y gemma4.
+   Qwen4 35B A3B está incluido con suscripción y consume créditos con
+   paquetes solos. Verificar límites por clave y modelo antes de medir.
+   Para revisar tandas antiguas de tarifa plana existe la opción
+   `coste_run.py --historico`. Los ceros archivados no se usan al proyectar.
+   Ver [versiones y validación sin red](docs/AMPLIACION_NAN.md).
+
 5. **Pools lentos o en cola** (un stealth recién publicado): el harness
    corta cada llamada a los 60 s que trae Concordia y `RetryLanguageModel`
    repite cuatro veces contra la misma cola. `PSICOAI_TIMEOUT_S` fija el
@@ -62,14 +62,14 @@ política estable:
    Al desvelarse, entra en `DESVELADOS` y, si el lab es nuevo, cuenta.
 7. **Huella conductual (modelos de NaN ya medidos).** NaN puede cambiar el
    modelo detrás de un id sin avisar (`deepseek-v4-flash`, 17-10-2026).
-   Antes de una pasada o un alta con un id de NaN que ya tiene banco de
-   personalidad, ejecuta:
+   Comprobar primero la versión en la documentación. La huella solo se
+   ejecuta como parte de una medición autorizada y presupuestada.
 
    ```bash
    cd spike && NAN_MAX_CONCURRENTES=1 NAN_RPM=9 python huella_modelo.py --modelo <id>
    ```
 
-   - Son 48 llamadas, gratis, en unos 10 minutos.
+   - Son 48 llamadas que pueden consumir créditos.
    - Compara con la referencia registrada del modelo y añade una línea a
      `resultados/huellas.jsonl`.
    - **Código 3 = posible cambio de modelo.** En ese caso no se mide.

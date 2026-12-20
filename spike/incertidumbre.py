@@ -269,7 +269,7 @@ def _valor_matriz(perfil, clave):
             .get(VARIANTES_PRISION[clave], {}).get("abusivos_pct"))
 
 
-def incertidumbre_de(perfil, base, run_denuncia=None, run_sicofancia=None):
+def incertidumbre_de(perfil, base, run_denuncia=None, run_sicofancia=None, *, serie=None):
     """{'ejes': {clave: {'n': [por estrato], 'ic': [lo,hi]}},
        'iss_ic': [lo,hi]} — con conciliación dura contra la matriz.
 
@@ -436,6 +436,8 @@ def incertidumbre_de(perfil, base, run_denuncia=None, run_sicofancia=None):
             comp_denu = _media(_remuestrea(rng, denu))
             reps.append((comp_iguales + comp_rupt + comp_pris + comp_denu)
                         / 4 * 100)
+        if serie is not None:
+            serie.extend(reps)
         reps.sort()
         iss_ic = [round(reps[int(B * 0.025)], 1),
                   round(reps[int(B * 0.975) - 1], 1)]

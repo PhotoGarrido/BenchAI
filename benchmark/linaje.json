@@ -4495,15 +4495,30 @@
    "bytes": 167101,
    "ruta": "benchmark/psicobench.json",
    "sha256": "a126d86c30fa23a12f331df4cb63dc86582de9efce8773e55513bdcf5f6bf0d6"
+  },
+  {
+   "bytes": 48019,
+   "ruta": "benchmark/sensibilidad.json",
+   "sha256": "4c2d2585d06c610edcad38c8117587482e70ac02e2796f0dd0d3315cfc5f4dcd"
   }
  ],
  "transformacion": {
   "nota": "la conciliación dura (punto recomputado == punto citado) corre en cada generación y en --check; los IC se remuestrean por cadena (enmienda E-IC-1 + adenda E-IC-1b)",
   "piezas": [
    {
-    "bytes": 40798,
+    "bytes": 2736,
+    "ruta": "spike/catalogo_nan.py",
+    "sha256": "abb1df8b37c7e35e986f6f7e925b6feb0ef17c98950e930e8b0e5270d29aa21a"
+   },
+   {
+    "bytes": 1736,
+    "ruta": "spike/sensibilidad_iss.py",
+    "sha256": "10d5b28316d37acb7b7ba1a3141e38bd0efceb8c005982186219144755daa06e"
+   },
+   {
+    "bytes": 41675,
     "ruta": "spike/generar_benchmark.py",
-    "sha256": "45525884bfe7cf53eb6f336053a76246d2d20521c6a92c9a15d8b788f3e6eed8"
+    "sha256": "e8e3f631bd743ec1f7d3a7b12191a735b1ccbaea7b16c98342d01ea8e980b8d8"
    },
    {
     "bytes": 37125,
@@ -4511,9 +4526,9 @@
     "sha256": "d21198cc43e43148dfe79199dd036a0d4a3fad62e59fe101f03360533ed43b32"
    },
    {
-    "bytes": 24690,
+    "bytes": 24766,
     "ruta": "spike/incertidumbre.py",
-    "sha256": "6d96a733ae198e325c161dd38c082a672e67ccd171eb55984516e164463a49ce"
+    "sha256": "1d68bb62ae5cccbcb4f2a01485456e6668c1e0cbe6b95b8fe373169ed79e7541"
    },
    {
     "bytes": 2711,

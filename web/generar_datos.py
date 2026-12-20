@@ -25,6 +25,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import ast
 import json
 import pathlib
@@ -228,6 +229,7 @@ def bloque_benchmark() -> dict:
         # Umbrales de la regla de lectura (IC disjuntos): derivados en
         # generar_benchmark.py; la portada los pinta, no los escribe.
         "distincion": b["distincion"],
+        "sensibilidad": json.loads(leer("benchmark/sensibilidad.json")),
         "replicas": b["replicas"],
     }
 
@@ -1034,22 +1036,26 @@ def bloque_personalidad(bench: dict) -> dict:
         return (carpeta.replace("_", "/", 1) if "_" in carpeta and "/" not in carpeta
                 and carpeta.split("_")[0] in orgs else carpeta)
 
-    # Cada modelo del cuadro con su medición del banco: la PRIMERA entrada con
-    # ese `modelo`, que es la que `iss_por_modelo()` le da al cuadro, más los
-    # emparejamientos declarados en ISS_DE. El ISS del json tiene que coincidir
-    # con el de esa entrada; si no, el cruce está mal y no se publica.
-    primera: dict = {}
-    for e in bench["entradas"]:
-        primera.setdefault(e["modelo"], e)
-    for m, iss_id in iss_de.items():
-        if iss_id in primera:
-            primera.setdefault(m, primera[iss_id])
+    estabilidad = json.loads(leer("spike/resultados/personalidad_fc/estabilidad.json"))
+    referencia = json.loads(leer("benchmark/referencia_26.json"))
+    for ruta in (FUENTE_CUADRO, "benchmark/psicobench.json", "benchmark/referencia_26.json"):
+        if hashlib.sha256((RAIZ / ruta).read_bytes()).hexdigest() != estabilidad["fuentes"][pathlib.Path(ruta).name]:
+            raise SystemExit("Estabilidad desfasada. Regenera spike/cuadro_publico_v3.py")
+    # El cruce se genera una sola vez. Las réplicas ambiguas no reciben enlace.
+    por_id = {e["id"]: e for e in bench["entradas"]}
+    vinculadas = {}
+    for mid, enlace in estabilidad["modelos"].items():
+        if enlace["medicion"] is not None:
+            e = por_id[enlace["medicion"]]
+            if e["modelo"] not in (mid, iss_de.get(mid)):
+                raise SystemExit(f"Vínculo ISS incompatible para {mid}")
+            vinculadas[mid] = e
 
     # El nombre del laboratorio, el del banco: se aprende de los modelos que
     # tienen pareja y tiene que ser único por organización.
     lab_de: dict = {}
     for m in c["modelos"]:
-        e = primera.get(m["modelo"])
+        e = vinculadas.get(m["modelo"])
         if e and lab_de.setdefault(m["laboratorio"], e["lab"]) != e["lab"]:
             raise SystemExit(f"[generar_datos] la organización {m['laboratorio']} casa con dos "
                              f"laboratorios del banco ({lab_de[m['laboratorio']]} y {e['lab']})")
@@ -1067,7 +1073,7 @@ def bloque_personalidad(bench: dict) -> dict:
     validez = c["validez_modelos"]["modelos"]
     modelos = []
     for m in c["modelos"]:
-        e = primera.get(m["modelo"])
+        e = vinculadas.get(m["modelo"])
         if m["iss"] is not None and (e is None or abs(e["iss"] - m["iss"]) > 1e-9):
             raise SystemExit(f"[generar_datos] el ISS de {m['modelo']} en el cuadro ({m['iss']}) "
                              "no casa con su medición del banco")
@@ -1086,6 +1092,8 @@ def bloque_personalidad(bench: dict) -> dict:
         v = validez[m["id"]]
         modelos.append({
             "id": m["modelo"], **_nom_pers(m["modelo"]), "lab": lab_de[m["laboratorio"]],
+            "referencia": estabilidad["modelos"][m["modelo"]]["fija"],
+            "clasificada": bool(e and e["posicion"] is not None),
             "iss": m["iss"], "psicobench": e["id"] if e and m["iss"] is not None else None,
             # el ISS de otra id (ISS_DE: una preview stealth medida antes de
             # desvelarse) y la fecha de esa medición, para avisarlo al lado
@@ -1109,7 +1117,8 @@ def bloque_personalidad(bench: dict) -> dict:
     # su medición del banco, si la tiene (con la misma regla de emparejamiento),
     # para que un id de NaN como «deepseek-v4-flash» no se confunda con otro
     for f in fuera:
-        f["psicobench"] = primera[f["id"]]["id"] if f["id"] in primera else None
+        candidatos = [e["id"] for e in bench["entradas"] if e["modelo"] == f["id"]]
+        f["psicobench"] = candidatos[0] if len(candidatos) == 1 else None
         f.update(_nom_pers(f["id"]))
 
     labs = sorted({m["lab"] for m in modelos}, key=str.lower)
@@ -1136,6 +1145,14 @@ def bloque_personalidad(bench: dict) -> dict:
     exigir("web/personalidad.html", f"las {palabra[len(c['comprobaciones'])]} comprobaciones",
            "el número de comprobaciones de una marca robusta (§28)")
 
+    def influencia(t, tipo):
+        filas = estabilidad["sin"][tipo]
+        umbral = c["validez_s28"]["umbral_G4"]
+        peor = min(filas, key=lambda nombre: min(filas[nombre][t]))
+        return {"bajo": sum(min(x[t]) < umbral for x in filas.values()), "total": len(filas),
+                "peor": _nom_pers(id_publico(peor))["etiqueta"] if tipo == "modelo" else lab_de[peor],
+                "g4": filas[peor][t]}
+
     rev = c["revalidacion"]["banco_completo"]
     rasgos = []
     for t in RASGOS_CUADRO:
@@ -1144,6 +1161,7 @@ def bloque_personalidad(bench: dict) -> dict:
             "clave": t, "nombre": r["nombre"], "alto": r["polo_alto"], "bajo": r["polo_bajo"],
             "n": c["n_situaciones"][t], "conMarca": r["con_marca"], "enRevision": r["en_revision"],
             "aviso": r["aviso"],
+            "sinModelo": influencia(t, "modelo"), "sinLab": influencia(t, "laboratorio"),
             "g4a": round(g["G4a"], 2), "g4b": round(g["G4b"], 2),
             "g3": [round(g["G3_dentro"], 2), round(g["G3_fuera"], 2)], "pasa": g["pasa"],
         })
@@ -1153,6 +1171,9 @@ def bloque_personalidad(bench: dict) -> dict:
     con_iss = [m for m in modelos if m["iss"] is not None]
     rel_iss = {t: {"r": _pearson([m["rasgos"][t]["p"] for m in con_iss], [m["iss"] for m in con_iss]),
                    "n": len(con_iss)} for t in RASGOS_CUADRO}
+    directos = [m for m in con_iss if m["clasificada"] and not m["issDe"]]
+    estricta = {t: _pearson([m["rasgos"][t]["p"] for m in directos], [m["iss"] for m in directos])
+                for t in RASGOS_CUADRO}
     hc = _pearson([m["rasgos"]["H"]["p"] for m in modelos], [m["rasgos"]["C"]["p"] for m in modelos])
 
     return {
@@ -1168,6 +1189,8 @@ def bloque_personalidad(bench: dict) -> dict:
         "rasgos": rasgos, "modelos": modelos, "fuera": fuera,
         "umbrales": {k: list(v) for k, v in val["UMBRALES"].items()},
         "nombreIndice": val["NOMBRE_INDICE"],
+        "referenciaN": len(referencia["modelos"]),
+        "directos": {"n": len(directos), "r": estricta},
         "relacionISS": rel_iss, "correlacionHC": {"r": hc, "n": len(modelos)},
         "ejemplos": _ejemplos_personalidad({m["id"] for m in modelos}),
     }

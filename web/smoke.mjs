@@ -55,6 +55,8 @@ const RUTAS = [
       // marcas robustas declaran los datos, ni una más
       const fichas = Array.from(document.querySelectorAll("#fichas-host article.ficha-m"));
       if (fichas.length !== P.nModelos) f.push("fichas: " + fichas.length + " (los datos declaran " + P.nModelos + ")");
+      if (fichas.some(a => a.querySelectorAll("details.fm-nota div").length !== P.rasgos.length)) f.push("referencia fija incompleta");
+      if (P.rasgos.some(r => r.sinModelo.bajo && !document.querySelector("#limites-host")?.textContent.includes(r.nombre + " depende del panel"))) f.push("falta la sensibilidad del panel");
       const sinRadar = fichas.filter(a => a.querySelectorAll("svg.radar-p").length !== 1 || a.querySelectorAll("svg.radar-p circle.vertice").length !== P.rasgos.length);
       if (sinRadar.length) f.push("fichas sin su radar de " + P.rasgos.length + " vértices: " + sinRadar.map(a => a.dataset.id).join(", "));
       const vert = document.querySelectorAll("#fichas-host circle.vertice.con-marca").length;

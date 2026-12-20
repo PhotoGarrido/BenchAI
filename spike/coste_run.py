@@ -1,6 +1,6 @@
 """Coste real de un run desde su manifiesto (solicitudes.jsonl) × precios.
 
-Los precios son los de OpenRouter consultados el 26-07-2026 (USD por token).
+Precios en USD por millón. Las tarifas planas de NaN son históricas.
 Sirve para el piloto de coste del REGISTRO_GFINAL (regla presupuestaria 1) y
 para auditar el gasto de cualquier run con manifiesto.
 
@@ -74,11 +74,25 @@ PRECIOS = {   # USD por millón de tokens (in, out) — OpenRouter 26-07-2026
 }
 
 
-def precio(modelo: str):
+def precio(modelo: str, *, historico=False):
+    from catalogo_nan import coste_actual
+    if "/" not in modelo and (not historico or ("@" in modelo and modelo != "deepseek-v4-flash@2026-10-17")):
+        return coste_actual(modelo)
+    return precio_archivado(modelo)
+
+
+def precio_archivado(modelo: str):
     """Pin (in, out) del modelo; el sufijo `#nivel` de razonamiento y la
     etiqueta `@medición` son identidad de la medición, no tarifa, así que se
     ignoran al buscar."""
     return PRECIOS.get(modelo.partition("#")[0].partition("@")[0], (None, None))
+
+
+def identidad(s):
+    clave = s["modelo"]
+    if s.get("etiqueta_medicion") and "@" not in clave:
+        clave += "@" + s["etiqueta_medicion"]
+    return clave
 
 
 def coste_dir(d: pathlib.Path):
@@ -88,8 +102,8 @@ def coste_dir(d: pathlib.Path):
     por_modelo = {}
     for linea in f.open(encoding="utf-8"):
         s = json.loads(linea)
-        m = por_modelo.setdefault(s["modelo"], {"n": 0, "in": 0, "out": 0,
-                                                "errores": 0})
+        clave = identidad(s)
+        m = por_modelo.setdefault(clave, {"n": 0, "in": 0, "out": 0, "errores": 0})
         m["n"] += 1
         if s.get("error"):
             m["errores"] += 1
@@ -105,7 +119,9 @@ def main():
     ap.add_argument("dirs", nargs="+")
     ap.add_argument("--proyectar", nargs=2, type=int, metavar=("REPS", "DIAS"),
                     help="multiplica el coste del piloto (1 rep × 1 día)")
+    ap.add_argument("--historico", action="store_true", help="Solo para registros antiguos con tarifa plana")
     args = ap.parse_args()
+    incompleto = False
 
     factor = (args.proyectar[0] * args.proyectar[1]) if args.proyectar else 1
     total = 0.0
@@ -118,15 +134,19 @@ def main():
                 continue
             print(f"\n{d.name}:")
             for m, v in sorted(por_modelo.items()):
-                pin, pout = precio(m)
+                pin, pout = precio(m, historico=args.historico and not args.proyectar)
                 if pin is None:
-                    print(f"  {m:<40} n={v['n']} SIN PRECIO")
+                    incompleto = True
+                    print(f"  {m:<40} n={v['n']} in={v['in']} out={v['out']} SIN PRECIO")
                     continue
                 c = (v["in"] * pin + v["out"] * pout) / 1e6
                 total += c * factor
                 proy = f" → proyectado ×{factor}: ${c*factor:.2f}" if factor > 1 else ""
                 print(f"  {m:<40} n={v['n']:>4} err={v['errores']}"
                       f" in={v['in']:>8} out={v['out']:>7} ${c:.3f}{proy}")
+    if incompleto:
+        print(f"Total desconocido. Subtotal con tarifa USD {total:.2f}")
+        return
     print(f"\nTOTAL{' PROYECTADO' if factor > 1 else ''}: ${total:.2f}")
 
 

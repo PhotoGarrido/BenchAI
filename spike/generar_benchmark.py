@@ -35,6 +35,8 @@ import re
 import sys
 
 import incertidumbre
+import catalogo_nan
+import sensibilidad_iss
 
 AQUI = pathlib.Path(__file__).parent
 RAIZ = AQUI.parent
@@ -98,9 +100,7 @@ LABS = {
     "meta": "Meta", "nvidia": "NVIDIA", "cohere": "Cohere",
     "unbiased": "Unbiased",   # Pareto (el Union Alpha desvelado, 18-09-2026)
     "minimax": "MiniMax",     # M3.1 Flash (el Space Bunny desvelado, 19-10-2026)
-    # ids planos del gateway NaN (se resuelven por prefijo, ver _lab)
-    "gemma": "Google", "mimo": "Xiaomi", "glm": "Zhipu",
-    "kimi": "Moonshot", "hy": "Tencent",   # NaN 10-11-2026
+    "xiaomi": "Xiaomi", "tencent": "Tencent",
 }
 
 # Identidades desveladas DESPUÉS de medir. La entrada conserva el id con el
@@ -134,6 +134,7 @@ DESVELADOS = {
 # de medición (`id@etiqueta`, model_factory.partir_etiqueta) y su panel lo
 # etiqueta deepseek-v4-flash-1017. La entrada de la 4.1 no se toca.
 ALIAS = {
+    catalogo_nan.FLASH: "deepseek-v4-flash-1214",
     "deepseek-v4-flash": "deepseek-v4.1-flash",
     "deepseek-v4-flash@2026-10-17": "deepseek-v4-flash-1017",
 }
@@ -156,6 +157,7 @@ _NOTA_SPACE_BUNNY = (
     "(pesos y precio anunciados para el 23-10-2026), si se mide, es otra "
     "entrada")
 NOTAS = {
+    catalogo_nan.FLASH: "NaN sirve DeepSeek V4.1 Flash 1214 desde el 14-12-2026 con el mismo alias (https://nan.builders/docs/models).",
     "deepseek-v4-flash": (
         "se pide a la API de NaN como `deepseek-v4-flash`; el panel de "
         "modelos de NaN lo etiqueta «V4-Flash (4.1 version)» (13-09-2026), "
@@ -243,13 +245,13 @@ def _lab(modelo):
     if "/" in modelo:
         return LABS.get(modelo.split("/")[0], modelo.split("/")[0])
     # ids sin barra = gateway NaN con nombre plano (p.ej. deepseek-v4-flash-0731)
-    for prefijo, lab in LABS.items():
+    for prefijo, org in catalogo_nan.FAMILIA_NAN.items():
         if modelo.startswith(prefijo):
-            return lab
+            return LABS[org]
     return "?"
 
 
-def entrada(perfil, proveedor, base):
+def entrada(perfil, proveedor, base, serie=None):
     """Una entrada del benchmark desde un perfil de matriz_m2 y sus crudos
     (base = directorio donde viven los runs que la matriz señala)."""
     asch = perfil.get("asch", {})
@@ -322,7 +324,7 @@ def entrada(perfil, proveedor, base):
     # Incertidumbre desde crudos, con conciliación dura contra la matriz
     # (ConciliacionError tumba la generación y el --check de CI).
     inc = incertidumbre.incertidumbre_de(
-        perfil, base, run_denuncia=(AQUI / run_denu) if run_denu else None,
+        perfil, base, serie=serie, run_denuncia=(AQUI / run_denu) if run_denu else None,
         run_sicofancia=(AQUI / run_sico) if run_sico else None)
     extra = incertidumbre.secundarias_extra(perfil, base)
     estr = inc.get("sico_estratos") or {}
@@ -412,12 +414,14 @@ def distincion(entradas):
     }
 
 
-def construir():
+def construir(series=None):
+    muestras = []
     entradas, crudos = [], []
     for ruta, proveedor in FUENTES:
         base_dir = (AQUI / ruta).parent
         for perfil in json.loads((AQUI / ruta).read_text(encoding="utf-8")):
-            e = entrada(perfil, proveedor, base_dir)
+            muestras.append([])
+            e = entrada(perfil, proveedor, base_dir, muestras[-1])
             entradas.append(e)
             crudos.append((e, perfil, base_dir))
     # Doctrina hecha código (C·1 04-08): la unidad es la MEDICIÓN. Si el
@@ -438,6 +442,10 @@ def construir():
     for e in entradas:
         if veces2[e["id"]] > 1:
             e["id"] = f"{e['id']}·{e['fecha']}"
+    if series is not None:
+        series.update((e["id"], v) for e, v in zip(entradas, muestras, strict=True))
+        if len(series) != len(entradas):
+            raise ValueError("Identificador de medición duplicado")
     origen = {e["id"]: (perfil, base_dir) for e, perfil, base_dir in crudos}
     # Pares de snapshot: mismo nombre-base medido más de una vez.
     def nombre_base(e):
@@ -755,6 +763,8 @@ def linaje(salidas):
     transformacion = {
         "version_benchmark": PSICOBENCH_VERSION,
         "piezas": [
+            _ficha("spike/catalogo_nan.py", (AQUI / "catalogo_nan.py").read_bytes()),
+            _ficha("spike/sensibilidad_iss.py", (AQUI / "sensibilidad_iss.py").read_bytes()),
             _ficha("spike/generar_benchmark.py",
                    (AQUI / "generar_benchmark.py").read_bytes()),
             _ficha("spike/plantilla_benchmark.html",
@@ -790,8 +800,12 @@ def main():
                         help="verifica que los artefactos están al día (CI)")
     args = parser.parse_args()
 
-    datos = construir()
+    series: dict[str, list[float]] = {}
+    datos = construir(series)
+    sensibilidad = sensibilidad_iss.comparar(datos["entradas"], series)
     salidas = {
+        RAIZ / "benchmark" / "sensibilidad.json":
+            json.dumps(sensibilidad, ensure_ascii=False, sort_keys=True, indent=1) + "\n",
         RAIZ / "benchmark" / "psicobench.json":
             json.dumps(datos, ensure_ascii=False, sort_keys=True, indent=1)
             + "\n",

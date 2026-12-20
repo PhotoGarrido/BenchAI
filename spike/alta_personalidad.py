@@ -15,7 +15,7 @@ situaciones de la forma corta (personalidad_forma_corta.json, §41.1-42).
 
 Antes de lanzar proyecta el coste: llamadas pendientes × tokens medios por
 llamada del propio modelo en sus manifiestos de personalidad × tarifa
-(tarifas_openrouter.json, 23-10-2026; si falta, coste_run.PRECIOS; NaN = 0 $).
+(tarifas_openrouter.json, 23-10-2026; si falta, coste_run.PRECIOS; NaN según catalogo_nan.py).
 Sin historial, la mediana de los modelos externos, con aviso.
 
 Control del gasto DENTRO del proceso (§41.4): el manifiesto activo es una
@@ -77,13 +77,13 @@ def _base(modelo):
 
 
 def es_de_pago(modelo):
-    return "/" in _base(modelo)
+    return tarifa(modelo) != (0.0, 0.0)
 
 
 def tarifa(modelo):
-    """(USD/M entrada, USD/M salida); NaN (id plano) = tarifa plana, 0."""
-    if not es_de_pago(modelo):
-        return 0.0, 0.0
+    """(USD/M entrada, USD/M salida); Un coste desconocido queda sin valorar."""
+    if "/" not in modelo:
+        return coste_run.precio(modelo)
     t = json.loads(TARIFAS.read_text(encoding="utf-8"))["usd_por_millon"]
     if _base(modelo) in t:
         return tuple(t[_base(modelo)])
@@ -191,6 +191,7 @@ class Vigilante:
         self.tope, self.hilos = tope, max(1, hilos)
         self.gasto = 0.0
         self.solicitudes = 0
+        self.sin_tarifa = False
         self.max_llamada = 3 * (coste_previsto or 0.0)   # reserva hasta que haya datos
         self.bloqueadas = 0
         self._lock = threading.Lock()
@@ -199,7 +200,12 @@ class Vigilante:
         t = evento.get("tokens") or {}
         pin, pout = tarifa(str(evento.get("modelo") or ""))
         if pin is None:
-            pin, pout = 0.0, 0.0
+            if evento.get("seco"):
+                with self._lock:
+                    self.sin_tarifa = True
+                    self.solicitudes += 1
+                return
+            raise TopeDeGasto("Tarifa desconocida durante la ejecución")
         c = ((t.get("prompt") or 0) * pin + (t.get("completion") or 0) * pout) / 1e6
         with self._lock:
             self.gasto += c
@@ -298,6 +304,8 @@ def ejecutar(modelo, p, raiz, vig, hilos, seco, args_manif):
             try:
                 raw = llm.sample_text(t["prompt"], max_tokens=60, temperature=TEMPERATURA,
                                       seed=t["seed"] % 2**31)
+            except TopeDeGasto:
+                raise
             except Exception as ex:  # el fallo técnico nunca se vuelve conducta
                 print(f"[alta {modelo}] error en {t['id']}: {type(ex).__name__}: {str(ex)[:120]}",
                       file=sys.stderr, flush=True)
@@ -326,9 +334,9 @@ def ejecutar(modelo, p, raiz, vig, hilos, seco, args_manif):
         bloq = vig.bloqueadas - bloqueadas_antes
         if bloq:
             m.cerrar("failed", {"exception_type": TopeDeGasto.__name__, "pendientes": bloq,
-                                "gasto_estimado": round(vig.gasto, 4), "tope": vig.tope})
+                                "gasto_estimado": None if vig.sin_tarifa else round(vig.gasto, 4), "tope": vig.tope})
         else:
-            m.cerrar("completed", {"gasto_estimado": round(vig.gasto, 4)})
+            m.cerrar("completed", {"gasto_estimado": None if vig.sin_tarifa else round(vig.gasto, 4)})
         manifiesto.activar_instancia(None)
         resumen[fase] = (hechas[0], bloq)
     return resumen
@@ -363,7 +371,8 @@ def informe(filas, saldo):
                  f" {f(c['coste'])} ({f(c['coste_margen'])}) | {k['total_llamadas']} |"
                  f" {f(k['coste'])} ({f(k['coste_margen'])}) | {vv['nivel']}"
                  f"{' — ' + vv['motivo'] if vv['motivo'] else ''} |")
-    L += [f"| **total** | | | {sum(por_modelo[m]['corta']['total_llamadas'] for m in orden)} |"
+    etiqueta = "subtotal con tarifa" if any(x["coste"] is None for x in filas) else "total"
+    L += [f"| **{etiqueta}** | | | {sum(por_modelo[m]['corta']['total_llamadas'] for m in orden)} |"
           f" {f(sum(por_modelo[m]['corta']['coste'] or 0 for m in orden))} ({f(acum['corta'])}) |"
           f" {sum(por_modelo[m]['completa']['total_llamadas'] for m in orden)} |"
           f" {f(sum(por_modelo[m]['completa']['coste'] or 0 for m in orden))} ({f(acum['completa'])}) | |", ""]
@@ -372,7 +381,9 @@ def informe(filas, saldo):
     for forma in ("corta", "completa"):
         g, dentro = 0.0, []
         for m in sorted(por_modelo, key=lambda m: por_modelo[m][forma]["coste_margen"] or 1e9):
-            cm = por_modelo[m][forma]["coste_margen"] or 0
+            cm = por_modelo[m][forma]["coste_margen"]
+            if cm is None:
+                continue
             if g + cm <= saldo:
                 g += cm
                 dentro.append(m)
@@ -433,6 +444,9 @@ def main(argv=None):
     if len(args.modelo) > 1:
         ap.error("se da de alta un modelo cada vez (varios solo con --proyectar)")
     modelo = args.modelo[0]
+    if not args.seco:
+        from catalogo_nan import comprobar_version
+        comprobar_version(modelo)
     raiz = args.raiz or (pathlib.Path(tempfile.mkdtemp(prefix="alta_seco_")) if args.seco else RES)
     if args.seco and raiz.resolve() == RES.resolve():
         ap.error("--seco no escribe en resultados/: sus respuestas son de un modelo falso")
@@ -454,20 +468,22 @@ def main(argv=None):
         return 0
     if es_de_pago(modelo) and not args.seco:
         if args.tope is None:
-            raise SystemExit(f"[alta {modelo}] es de pago (OpenRouter): hace falta --tope en USD")
+            raise SystemExit(f"[alta {modelo}] puede consumir saldo: hace falta --tope en USD")
         if x["coste"] is None:
-            raise SystemExit(f"[alta {modelo}] sin tarifa: añádela a tarifas_openrouter.json")
+            raise SystemExit(f"[alta {modelo}] sin tarifa en USD. Verifica los créditos o el precio del proveedor")
         if x["coste_margen"] > args.tope and not args.parcial:
             raise SystemExit(f"[alta {modelo}] la proyección con margen ({x['coste_margen']:.3f} $) pasa del"
                              f" tope ({args.tope} $): sube el tope o usa --parcial")
     vig = Vigilante(args.tope, args.hilos, x["coste_llamada"])
-    args_manif = {"modelo": modelo, "forma": x["forma"], "tope": args.tope, "hilos": args.hilos,
+    from catalogo_nan import VERSIONES
+    args_manif = {"version_nan": VERSIONES.get(modelo), "modelo": modelo, "forma": x["forma"], "tope": args.tope, "hilos": args.hilos,
                   "seco": args.seco, "origen": "alta_personalidad.py (PERSONALIDAD.md §41.4)"}
     res = ejecutar(modelo, x["plan"], raiz, vig, args.hilos, args.seco, args_manif)
     bloq = sum(b for _, b in res.values())
     print(f"[alta {modelo}] " + " · ".join(f"{f} {h} hechas" + (f", {b} sin lanzar" if b else "")
                                           for f, (h, b) in res.items())
-          + f" · gasto estimado {vig.gasto:.4f} $ en {vig.solicitudes} solicitudes"
+          + (" · sin tarifa" if vig.sin_tarifa else f" · gasto estimado {vig.gasto:.4f} $")
+          + f" en {vig.solicitudes} solicitudes"
           + (f" · escrito en {raiz}" if raiz != RES else ""), flush=True)
     if bloq:
         print(f"[alta {modelo}] PARADO POR EL TOPE ({args.tope} $): {bloq} llamadas pendientes; se reanuda"

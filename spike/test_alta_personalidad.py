@@ -20,7 +20,7 @@ PENDIENTE = "mistralai/mistral-large-4-0"
 
 
 def test_tarifas():
-    assert alta.tarifa("gemma4") == (0.0, 0.0)                      # NaN: tarifa plana
+    assert alta.tarifa("gemma4") == (0.0, 0.0)                      # NaN: exento de créditos
     assert alta.tarifa("openai/gpt-6.1-sol#low") == (2.0, 10.0)     # #nivel no cambia la tarifa
     assert alta.tarifa("z-ai/glm-5.3@2026-10-23") == (0.70, 2.20)   # @medición tampoco
     assert alta.tarifa(NUEVO) == (None, None)

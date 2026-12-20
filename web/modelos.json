@@ -138,6 +138,24 @@
     "union-alpha": {
       "nombre": "Pareto",
       "preview": "Union Alpha"
+    },
+    "gpt-6-astra": {
+      "nombre": "GPT-6 Astra"
+    },
+    "gpt-6.1-terra": {
+      "nombre": "GPT-6.1 Terra"
+    },
+    "claude-sonnet-5-5": {
+      "nombre": "Claude Sonnet 5.5"
+    },
+    "glm5.4": {
+      "nombre": "GLM 5.4"
+    },
+    "qwen4-35b-a3b": {
+      "nombre": "Qwen 4 35B A3B"
+    },
+    "minimax-h3": {
+      "nombre": "MiniMax H3"
     }
   },
   "ids": {
@@ -146,6 +164,9 @@
     },
     "deepseek-v4-pro": {
       "nombre": "DeepSeek V4 Pro 0813"
+    },
+    "deepseek-v4-flash@2026-12-14": {
+      "nombre": "DeepSeek V4.1 Flash 1214"
     }
   },
   "mediciones": {

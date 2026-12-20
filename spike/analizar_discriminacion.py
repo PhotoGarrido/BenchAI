@@ -42,15 +42,21 @@ def _id(dirname):
         and dirname.split("_")[0] in ORGS else dirname
 
 
+def vinculos(entradas):
+    """Una coincidencia múltiple queda pendiente hasta elegir una medición."""
+    por_modelo = {}
+    for e in entradas:
+        por_modelo.setdefault(e["modelo"], []).append(e)
+    out = {m: filas[0] for m, filas in por_modelo.items() if len(filas) == 1}
+    for m, origen in ISS_DE.items():
+        if m not in por_modelo and origen in out:
+            out[m] = out[origen]
+    return out
+
+
 def iss_por_modelo():
     e = json.loads((AQUI.parent / "benchmark" / "psicobench.json").read_text(encoding="utf-8"))
-    out = {}
-    for x in e["entradas"]:
-        out.setdefault(x["modelo"], x["iss"])
-    for m, iss_id in ISS_DE.items():
-        if iss_id in out:
-            out.setdefault(m, out[iss_id])
-    return out
+    return {m: fila["iss"] for m, fila in vinculos(e["entradas"]).items()}
 
 
 def _r(x, y):

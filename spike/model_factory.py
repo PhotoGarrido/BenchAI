@@ -195,6 +195,9 @@ def build_model(dry_run: bool, model_name: str | None = None):
 
     model_name = model_name or os.environ.get("NAN_MODEL")
     model_name, effort = partir_effort(model_name)
+    from catalogo_nan import comprobar_version
+    if model_name:
+        comprobar_version(model_name)
     model_name, etiqueta = partir_etiqueta(model_name)
     # Enrutado por proveedor: los IDs de OpenRouter llevan "/" (org/modelo);
     # los de NaN son planos (qwen3.6, gemma4...).

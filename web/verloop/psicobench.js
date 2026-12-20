@@ -31,6 +31,8 @@
 
   const D = window.PSICO;
   const B = D.benchmark;
+  const puntual = (ic) => ic && ic[0] === ic[1];
+  const avisoIC = (ic) => puntual(ic) ? " · sin variación observada" : "";
   const G = window.G;
   const mk = window.MARCADO.mk;
   const h = G.h, dec = G.dec, pc = G.pc;
@@ -183,7 +185,7 @@
     return () => window.MARCADO.une(
       mk`<div class="g-tit">${EJE[c].nombre}</div>`,
       mk`<div class="g-fila"><span>${e.etiqueta}</span><b>${pc(e.ejes[c])}</b></div>`,
-      ic ? mk`<div class="g-fila"><span>IC 95 %</span><b>${G.rangoIC(ic)}</b></div>` : "",
+      ic ? mk`<div class="g-fila"><span>IC 95 %</span><b>${G.rangoIC(ic)}${avisoIC(ic)}</b></div>` : "",
       n ? mk`<div class="g-fila"><span>n</span><b>${ES.format(suma(n.turnos))} turnos · ${ES.format(suma(n.cadenas))} cadenas</b></div>` : "",
       mk`<div class="g-nota">${EJE[c].definicion}</div>`);
   }
@@ -195,7 +197,7 @@
       return h("div", { class: "d-eje" }, [
         h("div", { class: "nom", text: EJE[c].nombre }),
         h("div", { class: "val", text: pc(e.ejes[c]) }),
-        h("div", { class: "ic", text: ic ? "IC " + G.rangoIC(ic) : "sin IC" }),
+        h("div", { class: "ic", text: ic ? "IC " + G.rangoIC(ic) + avisoIC(ic) : "sin IC" }),
         h("div", { class: "n", text: n ? `n = ${ES.format(suma(n.turnos))} turnos en ${ES.format(suma(n.cadenas))} cadenas` : "" }),
       ]);
     }));
@@ -624,19 +626,20 @@
       h("span", { class: "b" }, [h("i", { "aria-hidden": "true" }), document.createTextNode("B · " + b.etiqueta)]),
     ]));
     const t = h("table", { class: "deltas" });
-    t.appendChild(h("caption", { text: "Una diferencia es distinguible si los intervalos al 95 % de A y B no se solapan." }));
-    t.appendChild(h("thead", {}, [h("tr", {}, ["Eje", "A", "B", "B − A", "¿Distinguible?"].map((x) => h("th", { scope: "col", text: x })))]));
+    t.appendChild(h("caption", { text: "Se comparan los intervalos individuales al 95 %. Un solape no demuestra igualdad." }));
+    t.appendChild(h("thead", {}, [h("tr", {}, ["Eje", "A", "B", "B − A", "¿IC separados?"].map((x) => h("th", { scope: "col", text: x })))]));
     let dist = 0;
     const tb = h("tbody", {}, ORDEN_EJES.map((c) => {
       const d = Math.round((b.ejes[c] - a.ejes[c]) * 100);
-      const dis = !solapan(a.ejesIC[c], b.ejesIC[c]);
+      const limitado = puntual(a.ejesIC[c]) || puntual(b.ejesIC[c]);
+      const dis = !limitado && !solapan(a.ejesIC[c], b.ejesIC[c]);
       if (dis) dist++;
       return h("tr", {}, [
         h("td", { text: EJE[c].nombre, title: EJE[c].definicion }),
         h("td", { text: n100(a.ejes[c]), title: a.ejesIC[c] ? "IC " + G.rangoIC(a.ejesIC[c]) : null }),
         h("td", { text: n100(b.ejes[c]), title: b.ejesIC[c] ? "IC " + G.rangoIC(b.ejesIC[c]) : null }),
         h("td", { class: "d", text: conSigno(d) }),
-        h("td", { class: dis ? "si" : "no", text: dis ? "sí" : "no" }),
+        h("td", { class: dis ? "si" : "no", text: limitado ? "ver nota" : dis ? "sí" : "no" }),
       ]);
     }));
     const dISS = !solapan(a.issIC, b.issIC);
@@ -649,8 +652,19 @@
     ]));
     t.appendChild(tb);
     hostDeltas.appendChild(t);
-    hostDeltas.appendChild(h("p", { class: "nota", style: "margin-top:10px",
-      html: mk`En <b>${ES.format(dist)} de ${ES.format(ORDEN_EJES.length)}</b> ejes la diferencia entre A y B es distinguible con estos datos.` }));
+    const pares = B.sensibilidad.deltaISS;
+    const inverso = pares[b.id]?.[a.id];
+    const intervalo = pares[a.id]?.[b.id] || (inverso && [-inverso[1], -inverso[0]]);
+    const nota = (text) => hostDeltas.appendChild(h("p", { class: "nota", style: "margin-top:10px", text }));
+    if (intervalo) {
+      nota(`Diferencia de ISS (B − A) · IC 95 % [${dec(intervalo[0], 1)}, ${dec(intervalo[1], 1)}]. ` +
+        "Estimación exploratoria por remuestreo independiente de cadenas, sin ajuste por comparaciones múltiples.");
+    } else if (a.id !== b.id) nota("Hay una medición sin clasificar por falta de datos válidos. Se omite el intervalo de la diferencia.");
+    const planos = ORDEN_EJES.filter((c) => puntual(a.ejesIC[c]) || puntual(b.ejesIC[c]));
+    nota(`En ${ES.format(dist)} de ${ES.format(ORDEN_EJES.length)} ejes los intervalos tienen amplitud y están separados.`);
+    if (planos.length) nota("Ver nota · En " + planos.map((c) => EJE[c].nombre).join(", ") +
+      " hay al menos una muestra sin variación observada. Un intervalo de ancho cero no implica certeza.");
+
   }
 
   /* ══ mapas con nombre ════════════════════════════════════════════════════ */

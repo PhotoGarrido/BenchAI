@@ -268,6 +268,16 @@
         [h("span", { class: "k", text: "ISS" }), h("b", { text: dec(m.iss, 1) + (m.issDe ? " †" : "") }), T(" en SocialBench →")]));
     } else pie.appendChild(h("span", { class: "iss sin", text: "Sin ISS en SocialBench" }));
     art.appendChild(pie);
+    const ref = h("details", { class: "fm-nota" });
+    ref.appendChild(h("summary", { text: `Referencia fija de ${P.referenciaN} modelos` }));
+    ref.appendChild(h("p", { text: "Puntuación actual / con las situaciones y el ajuste de deseabilidad originales. Las marcas corresponden al panel actual." }));
+    for (const { clave, nombre } of RASGOS) {
+      const fija = m.referencia[clave];
+      ref.appendChild(h("div", { text: nombre + " · " + dec(m.rasgos[clave].p, 1) + " / " +
+        (fija == null ? "sin cobertura" : dec(fija, 1)) }));
+    }
+    art.appendChild(ref);
+    if (m.iss != null && !m.clasificada) art.appendChild(h("p", { class: "fm-nota", text: "ISS sin posición por falta de datos válidos." }));
     if (m.issDe) art.appendChild(h("p", { class: "fm-nota", html: mk`† El ISS es de <code>${m.issDe}</code>, la versión preliminar que se midió en SocialBench.` }));
     if (m.validez === "aviso") art.appendChild(h("p", { class: "cautela", html: mk`<b>⚠ Interpretar con cautela:</b> ${motivoLlano(m)}.` }));
     host.appendChild(art);
@@ -564,6 +574,13 @@
   limite(une(mk`<b>La relación con el ISS es descriptiva.</b> Entre los ${ES.format(nISS)} modelos con los dos: `,
     mk.une(...RASGOS.map((r, i) => mk`${i ? " · " : ""}${r.clave} ${rel[r.clave].r == null ? "sin dato" : dec(rel[r.clave].r, 2)}`)),
     mk`. Son pocos modelos y sin contraste, así que no dicen que un rasgo haga ceder.`));
+  limite(une(mk`<b>Solo vínculos directos con posición.</b> Al restringir la comparación a ${P.directos.n} mediciones con el mismo identificador obtenemos `,
+    mk.une(...RASGOS.map((r, i) => mk`${i ? " · " : ""}${r.clave} ${P.directos.r[r.clave] == null ? "sin dato" : dec(P.directos.r[r.clave], 2)}`)),
+    mk`. Un identificador común puede cambiar de versión entre fechas.`));
+  for (const r of RASGOS) {
+    const m = r.sinModelo, l = r.sinLab;
+    if (m.bajo || l.bajo) limite(mk`<b>${r.nombre} depende del panel.</b> Al retirar un modelo cada vez, la consistencia cae bajo el umbral en ${m.bajo} de ${m.total} casos. El mínimo aparece sin ${m.peor} (G4a ${dec(m.g4[0], 3)} y G4b ${dec(m.g4[1], 3)}). Al retirar un laboratorio ocurre en ${l.bajo} de ${l.total} casos. Se mantienen las situaciones y el ajuste de deseabilidad.`);
+  }
   const deriva = MODELOS.filter((m) => m.issDe || m.id === "deepseek/deepseek-v4-flash");
   if (deriva.length) limite(une(mk`<b>El ISS y la personalidad no siempre se midieron sobre el mismo modelo exacto.</b> Es el caso de `,
     mk.une(...deriva.map((m, i) => mk`${i ? "; " : ""}<b>${m.etiqueta}</b> (<code>${m.id}</code>, ${m.issDe ? "su ISS es de la versión preliminar" : "un id sin fecha, medido en meses distintos"})`)),

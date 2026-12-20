@@ -80,6 +80,12 @@ def avisos_previos(modelos):
             avisos.append(f"«{m}» no resuelve a un laboratorio en LABS de "
                           "generar_benchmark.py (saldría como «?» en la "
                           "tabla): añade su prefijo antes de publicar")
+        if "/" not in m:
+            from catalogo_nan import aviso_creditos
+            aviso = aviso_creditos(m)
+            if aviso:
+                avisos.append(aviso)
+            continue
         if coste_run.precio(m)[0] is None:
             avisos.append(f"«{m}» no tiene precio en coste_run.PRECIOS: la "
                           "proyección y la auditoría de coste saldrán incompletas")
@@ -102,6 +108,7 @@ def sondear(modelos):
     problemas = []
     for m in modelos:
         base, effort = model_factory.partir_effort(m)
+        base, _ = model_factory.partir_etiqueta(base)
         if "/" in (base or ""):
             url = os.environ.get("OPENROUTER_BASE_URL",
                                  "https://openrouter.ai/api/v1")
@@ -223,7 +230,7 @@ def main():
     for m, n, c in plan:
         print(f"  {m:<44} {'$%.2f' % c if c is not None else 'SIN PRECIO'}")
     if total:
-        print(f"  TOTAL con precio: ${total:.2f} (el out real puede ×3 en "
+        print(f"  SUBTOTAL con precio: ${total:.2f} (el out real puede ×3 en "
               "modelos verbosos)")
     for a in avisos_previos(modelos):
         print(f"  [aviso] {a}")
@@ -238,6 +245,8 @@ def main():
             print("\nSin --autorizado no se lanza nada (regla de presupuesto "
                   "de SETUP_PSICOAI). Revisa el plan y vuelve con --autorizado.")
             return
+        from catalogo_nan import validar_lote
+        validar_lote(modelos, args.reanudar)
         print("\nSondeo previo (una llamada por modelo)…")
         problemas = sondear(modelos)
         if problemas:

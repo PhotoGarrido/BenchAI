@@ -59,7 +59,7 @@ def coste_por_llamada():
     tok = tokens_v3()
     conocido, filas = 0.0, {}
     for m, (n, tin, tout) in tok.items():
-        pin, pout = coste_run.precio(m)
+        pin, pout = coste_run.precio(m, historico=True)
         c = None if pin is None else (tin * pin + tout * pout) / 1e6
         filas[m] = [n, tin, tout, c, pin, pout]
         conocido += c or 0

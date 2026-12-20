@@ -163,6 +163,8 @@ def main():
     args = parser.parse_args()
 
     modelos = [m.strip() for m in args.modelos.split(",") if m.strip()]
+    from catalogo_nan import validar_lote, VERSIONES
+    validar_lote(modelos, args.reanudar)
     if args.reanudar:
         logdir = pathlib.Path(args.reanudar)
         if not logdir.is_dir():
@@ -184,6 +186,7 @@ def main():
         "commit": commit,
         "python": sys.version.split()[0],
         "modelos": modelos,
+        "versiones_nan": {m: VERSIONES[m] for m in modelos if m in VERSIONES},
         "rapido": args.rapido,
         "suite": [n for n, _, _ in SUITE],
         "inicio": datetime.datetime.now().isoformat(timespec="seconds"),

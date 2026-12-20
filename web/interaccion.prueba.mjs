@@ -77,6 +77,7 @@ const ab = () => ev(`({ a: document.querySelector('#mandos-sesiones select:nth-o
   ea: PSICO.benchmark.entradas.find((e) => e.id === document.querySelector('#mandos-sesiones select:nth-of-type(1)').value).etiqueta,
   eb: PSICO.benchmark.entradas.find((e) => e.id === document.querySelector('#mandos-sesiones select:nth-of-type(2)').value).etiqueta })`);
 let s0 = await ab();
+ok(await ev("document.querySelector('#deltas-ab').textContent.includes('Diferencia de ISS')"), "intervalo de la diferencia de ISS");
 ok(s0.ca.endsWith(s0.ea) && s0.cb.endsWith(s0.eb) && s0.sa === s0.ea && s0.sb === s0.eb && s0.filas === 9, `A/B arrancan coherentes (${s0.a} · ${s0.b}, 9 filas de deltas)`);
 await pulsar(`[...document.querySelectorAll('#mandos-sesiones button')].find((b) => /intercambiar/i.test(b.textContent))`);
 let s1 = await ab();
