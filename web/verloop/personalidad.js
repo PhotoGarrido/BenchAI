@@ -267,6 +267,7 @@
       pie.appendChild(h("a", { class: "iss", href: fichaPB(m.psicobench), title: "Su ficha en SocialBench: " + m.psicobench },
         [h("span", { class: "k", text: "ISS" }), h("b", { text: dec(m.iss, 1) + (m.issDe ? " †" : "") }), T(" en SocialBench →")]));
     } else pie.appendChild(h("span", { class: "iss sin", text: "Sin ISS en SocialBench" }));
+    pie.appendChild(h("a", { href: (publicada ? "/modelos" : "modelos.html") + "#p=" + encodeURIComponent(m.id), text: "Ficha unificada →" }));
     art.appendChild(pie);
     const ref = h("details", { class: "fm-nota" });
     ref.appendChild(h("summary", { text: `Referencia fija de ${P.referenciaN} modelos` }));

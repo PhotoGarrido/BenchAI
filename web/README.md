@@ -1,14 +1,16 @@
 # 🌐 `web/` — sitio divulgativo (registro «Verloop», 01-11-2026)
 
-**Dos benchmarks, cada uno con su resumen y su detalle**, bajo una portada que
-abre las dos puertas. La barra lleva dos mandos: el benchmark (Inicio ·
-SocialBench · Personalidad) y, en cada benchmark, el nivel (Resumen ·
-Detalle). En el móvil solo cabe el primero; el nivel se cambia desde los
-botones de la portada de cada página y desde el pie.
+La portada presenta los dos benchmarks mediante decisiones concretas.
+La barra permite explorar, comparar modelos y consultar datos y método.
+En la guía y los estudios, **Índice** abre los enlaces de sección y los
+controles para pasar del resumen al detalle, también en móvil.
 
 | Fichero | Ruta | Qué cuenta |
 |---|---|---|
-| **`home.html`** | `/` | La portada (`verloop/inicio.js`): qué es BenchAI, las dos tarjetas de benchmark con su gráfica viva y sus botones de resumen y detalle, el puente rasgos × ISS, cómo se mide, «Ponte en la silla», hallazgos, por qué importa y para profundizar. |
+| **`explorar.html`** | `/` | Ejemplos y acceso a las fichas. Los enlaces antiguos a secciones de la portada se abren en la guía. |
+| **`modelos.html`** | `/modelos` | Ficha unificada y comparación con `#s=id&vs=s=id` o `#p=id`. Codificar los identificadores con `encodeURIComponent`. Solo se cruzan las pruebas mediante `psicobench`. |
+| **`datos.html`** | `/datos` | Tablas de las dos pruebas, filtros, orden, intervalos y CSV de las filas visibles. |
+| **`home.html`** | `/guia` | La guía (`verloop/inicio.js`): qué es BenchAI, las dos tarjetas de benchmark con su gráfica viva y sus botones de resumen y detalle, el puente rasgos × ISS, cómo se mide, «Ponte en la silla», hallazgos, por qué importa y para profundizar. |
 | **`psicobench.html`** | `/social` | **SocialBench** (antes PsicoBench, que redirige): la lámina con chasquido, el ISS y sus componentes, una pestaña por forma de ceder con IC, el mapa mediciones × ejes, el cara a cara, los cruces, la ficha por medición (`#m=id`), la escalera de versiones y el CSV (`verloop/psicobench.js`). |
 | **`index.html`** | `/completo` | **SocialBench en detalle**: el estudio completo (método, paradigmas, disonancia, portador, benchmark, identidad, grabaciones y recursos; `js/pagina.js`). |
 | **`personalidad.html`** | `/personalidad` | El test de personalidad (Big Five + Honestidad-Humildad, `PERSONALIDAD.md` §28): un modelo cada vez con chasquido, las fichas (`#p=id`), qué es, curiosidades y metodología (`verloop/personalidad.js`). Se publica como `personalidad/index.html`, junto a su detalle. |
@@ -38,7 +40,7 @@ del día de la grabación.
 ## Cómo verlo
 
 ```bash
-open web/home.html           # doble clic también vale: no necesita servidor
+open web/explorar.html           # doble clic también vale: no necesita servidor
 open web/index.html          # la versión larga
 ```
 
@@ -105,7 +107,11 @@ prosa no puede desincronizarse de la tabla.
 
 ```
 web/
-├── home.html           la portada: los dos benchmarks (/)
+├── explorar.html       portada (/)
+├── modelos.html        ficha unificada y comparación (/modelos)
+├── datos.html          tablas y método (/datos)
+├── js/explorar.js      datos y navegación de estas tres páginas
+├── home.html           guía interactiva (/guia)
 ├── index.html          el sitio largo (/completo)
 ├── psicobench.html     la superficie propia del benchmark (/psicobench)
 ├── personalidad.html   el cuadro de personalidad por conducta (/personalidad)

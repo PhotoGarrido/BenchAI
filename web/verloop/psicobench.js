@@ -853,6 +853,8 @@
         h("span", { class: "k", text: `ISS · IC ${dec(e.issIC[0], 1)}–${dec(e.issIC[1], 1)} · posición ${rango(e)}` }),
       ]),
     ]));
+    const modelos = document.querySelector('.global a[href="/modelos"]') ? "/modelos" : "modelos.html";
+    hoja.appendChild(h("a", { href: modelos + "#s=" + encodeURIComponent(e.id), text: "Ficha unificada →" }));
     if (e.desvelado) hoja.appendChild(h("p", { class: "ficha-nota", html: mk`Medido como modelo sin desvelar. El ${e.desvelado.fecha} su laboratorio lo presentó como <b>${e.desvelado.nombre}</b> (${e.desvelado.lab}). El id y la medición no cambian: la versión pública, si se mide, es otra entrada.` }));
     if (e.nota) hoja.appendChild(h("p", { class: "ficha-nota", text: e.nota }));
     // su retrato del cuadro de personalidad, solo si esta medición es la que

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Las superficies públicas (01-11-2026): la portada, SocialBench (/social) con
-     su detalle (/completo), Personalidad con su detalle (/personalidad/datos),
-     el panel del instrumento y el visor. /psicobench redirige a /social. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://benchai.tech/guia</loc></url>
+  <url><loc>https://benchai.tech/datos</loc></url>
+  <url><loc>https://benchai.tech/modelos</loc></url>
   <url>
     <loc>https://benchai.tech/</loc>
     <changefreq>weekly</changefreq>

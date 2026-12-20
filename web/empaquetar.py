@@ -56,6 +56,15 @@ HOJAS = {"index.html": ["css/estilo.css"] + _VERLOOP + ["verloop/completo.css"],
          "personalidad-datos.html": ["css/estilo.css", "css/psicobench.css"] + _VERLOOP + ["css/datos.css"]}
 
 
+for pagina in SCRIPTS:
+    SCRIPTS[pagina].append("js/navegar.js")
+    HOJAS[pagina].append("verloop/navegar.css")
+
+for pagina in ("explorar.html", "modelos.html", "datos.html"):
+    SCRIPTS[pagina] = ["datos.js", "js/explorar.js"]
+    HOJAS[pagina] = ["css/explorar.css"]
+
+
 def blindar(js: str) -> str:
     """Un `</script` dentro de una cadena cerraría el bloque incrustado."""
     return js.replace("</script", "<\\/script")

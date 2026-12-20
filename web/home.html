@@ -7,7 +7,7 @@
      propio origen. La página es estática y funciona también con file://. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'">
 <title>BenchAI · Lo que una IA hace bajo presión, medido</title>
-<link rel="canonical" href="https://benchai.tech/">
+<link rel="canonical" href="https://benchai.tech/guia">
 <meta name="description" content="BenchAI mide la conducta de los modelos de lenguaje: cuánto ceden a la presión social (SocialBench, el ISS) y qué carácter tienen (el test de personalidad), por lo que hacen en situaciones concretas y no por lo que dicen de sí mismos.">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="BenchAI · Medimos lo que una IA hace, no lo que dice de sí misma">
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://benchai.tech/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://benchai.tech/">
+<meta property="og:url" content="https://benchai.tech/guia">
 <meta property="og:site_name" content="BenchAI">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://benchai.tech/og.png">
@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="verloop/tokens.css">
 <link rel="stylesheet" href="verloop/sitio.css">
 <link rel="stylesheet" href="verloop/inicio.css">
+<link rel="stylesheet" href="verloop/navegar.css">
 </head>
 <body class="verloop">
 
@@ -42,8 +43,10 @@
       <span class="punto" aria-hidden="true"></span>
       BenchAI
     </a>
+    <nav class="global" aria-label="Principal"><a href="explorar.html">Explorar</a><a href="modelos.html">Modelos</a><a href="datos.html">Datos y método</a></nav>
+    <details class="indice-web"><summary>Índice</summary><div>
     <nav class="superficies" aria-label="Los benchmarks de BenchAI">
-      <a href="home.html" aria-current="page">Inicio</a>
+      <a href="home.html" aria-current="page">Guía</a>
       <a href="psicobench.html">SocialBench</a>
       <a href="personalidad.html">Personalidad</a>
     </nav>
@@ -55,6 +58,7 @@
       <a href="#importa">Por qué importa</a>
       <a href="#profundizar">Para profundizar</a>
     </nav>
+    </div></details>
   </div>
   <div class="progreso" id="progreso" role="presentation"></div>
 </header>
@@ -331,7 +335,7 @@
       <div>
         <h2>BenchAI</h2>
         <ul>
-          <li><a href="home.html">Inicio</a> · los dos benchmarks de un vistazo</li>
+          <li><a href="home.html">Guía</a> · los dos benchmarks de un vistazo</li>
           <li><a href="psicobench.html">SocialBench</a> · cuánto cede cada modelo a la presión social</li>
           <li><a href="index.html">SocialBench · detalle</a> · el estudio completo: método, hallazgos y grabaciones</li>
           <li><a href="personalidad.html">Personalidad</a> · el test de personalidad de cada modelo</li>
@@ -359,5 +363,6 @@
 <script src="js/marcado.js"></script>
 <script src="verloop/inicio.js"></script>
 <script src="js/escena.js"></script>
+<script src="js/navegar.js"></script>
 </body>
 </html>

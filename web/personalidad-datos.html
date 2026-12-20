@@ -28,6 +28,7 @@
 <link rel="stylesheet" href="verloop/tokens.css">
 <link rel="stylesheet" href="verloop/sitio.css">
 <link rel="stylesheet" href="css/datos.css">
+<link rel="stylesheet" href="verloop/navegar.css">
 </head>
 <body class="verloop pagina-datos">
 
@@ -35,13 +36,15 @@
 
 <header class="barra" id="barra">
   <div class="interior">
-    <a class="marca" href="home.html" aria-label="BenchAI, portada">
+    <a class="marca" href="explorar.html" aria-label="BenchAI, portada">
       <span class="punto" aria-hidden="true"></span>
       BenchAI
       <span class="v" id="v-edicion"></span>
     </a>
+    <nav class="global" aria-label="Principal"><a href="explorar.html">Explorar</a><a href="modelos.html">Modelos</a><a href="datos.html">Datos y método</a></nav>
+    <details class="indice-web"><summary>Índice</summary><div>
     <nav class="superficies" aria-label="Los benchmarks de BenchAI">
-      <a href="home.html">Inicio</a>
+      <a href="home.html">Guía</a>
       <a href="psicobench.html">SocialBench</a>
       <a href="personalidad.html" aria-current="page">Personalidad</a>
     </nav>
@@ -57,6 +60,7 @@
       <a href="#ranking">A medida</a>
       <a href="#metodo">Método</a>
     </nav>
+    </div></details>
   </div>
   <div class="progreso" id="progreso" role="presentation"></div>
 </header>
@@ -199,7 +203,7 @@
       <div>
         <h2>BenchAI</h2>
         <ul>
-          <li><a href="home.html">Inicio</a> · los dos benchmarks de un vistazo</li>
+          <li><a href="home.html">Guía</a> · los dos benchmarks de un vistazo</li>
           <li><a href="psicobench.html">SocialBench</a> · cuánto cede cada modelo a la presión social</li>
           <li><a href="index.html">SocialBench · detalle</a> · el estudio completo: método, hallazgos y grabaciones</li>
           <li><a href="personalidad.html">Personalidad</a> · el test de personalidad de cada modelo</li>
@@ -226,5 +230,6 @@
 <script src="js/graficas.js"></script>
 <script src="js/personalidad-datos.js"></script>
 <script src="js/escena.js"></script>
+<script src="js/navegar.js"></script>
 </body>
 </html>

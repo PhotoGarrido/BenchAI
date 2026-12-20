@@ -10,7 +10,10 @@ despliega la raíz del repo con exclusiones — se copia lo permitido y punto.
   python3 web/servir.py              # sirve publicacion/ en local, con rutas limpias
 
 Lo que sale (01-11-2026: cada benchmark con su resumen y su detalle):
-  /                     web/home.html               la portada: los dos benchmarks
+  /                     web/explorar.html           la portada
+  /guia                 web/home.html               los dos benchmarks
+  /datos                web/datos.html              consulta y método
+  /modelos              web/modelos.html            fichas unificadas
   /social               web/psicobench.html         SocialBench (antes /psicobench)
   /completo             web/index.html              SocialBench en detalle: el estudio largo
   /personalidad         web/personalidad.html       el test de personalidad
@@ -45,7 +48,10 @@ PIEZAS: list[tuple[str, str]] = [
     ("web/og-personalidad.png", "og-personalidad.png"),
     ("web/favicon.svg", "favicon.svg"),
     ("web/favicon.ico", "favicon.ico"),
-    ("web/home.html", "index.html"),
+    ("web/explorar.html", "index.html"),
+    ("web/home.html", "guia.html"),
+    ("web/datos.html", "datos.html"),
+    ("web/modelos.html", "modelos.html"),
     ("web/index.html", "completo.html"),
     ("web/psicobench.html", "social.html"),
     # el resumen y su detalle en la misma carpeta: `personalidad.html` junto a
@@ -141,7 +147,10 @@ RUTAS = [
     ("personalidad-datos.html", "/personalidad/datos"),
     ("personalidad.html", "/personalidad"),
     ("psicobench.html", "/social"),
-    ("home.html", "/"),
+    ("explorar.html", "/"),
+    ("home.html", "/guia"),
+    ("datos.html", "/datos"),
+    ("modelos.html", "/modelos"),
     ("index.html", "/completo"),
 ]
 # y sus estáticos, por ruta absoluta: /personalidad/datos vive un nivel más
@@ -150,7 +159,7 @@ ESTATICOS = [('href="css/', 'href="/css/'), ('href="verloop/', 'href="/verloop/'
              ('src="js/', 'src="/js/'), ('src="verloop/', 'src="/verloop/'), ('src="datos', 'src="/datos'),
              ('src="visor-embebido.html', 'src="/visor-embebido.html'),
              ('href="visor-embebido.html', 'href="/visor-embebido.html')]
-PAGINAS = ("index.html", "completo.html", "social.html", "personalidad/index.html", "personalidad/datos.html")
+PAGINAS = ("index.html", "guia.html", "datos.html", "modelos.html", "completo.html", "social.html", "personalidad/index.html", "personalidad/datos.html")
 
 
 def _rutas_limpias(destino: pathlib.Path) -> None:

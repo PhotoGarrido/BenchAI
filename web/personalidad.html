@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="verloop/tokens.css">
 <link rel="stylesheet" href="verloop/sitio.css">
 <link rel="stylesheet" href="verloop/personalidad.css">
+<link rel="stylesheet" href="verloop/navegar.css">
 </head>
 <body class="verloop">
 
@@ -48,8 +49,10 @@
       BenchAI
       <span class="v" id="v-edicion"></span>
     </a>
+    <nav class="global" aria-label="Principal"><a href="explorar.html">Explorar</a><a href="modelos.html">Modelos</a><a href="datos.html">Datos y método</a></nav>
+    <details class="indice-web"><summary>Índice</summary><div>
     <nav class="superficies" aria-label="Los benchmarks de BenchAI">
-      <a href="home.html">Inicio</a>
+      <a href="home.html">Guía</a>
       <a href="psicobench.html">SocialBench</a>
       <a href="personalidad.html" aria-current="page">Personalidad</a>
     </nav>
@@ -63,6 +66,7 @@
       <a href="#curiosidades">Curiosidades</a>
       <a href="#metodologia">Metodología</a>
     </nav>
+    </div></details>
   </div>
   <div class="progreso" id="progreso" role="presentation"></div>
 </header>
@@ -255,7 +259,7 @@
       <div>
         <h2>BenchAI</h2>
         <ul>
-          <li><a href="home.html">Inicio</a> · los dos benchmarks de un vistazo</li>
+          <li><a href="home.html">Guía</a> · los dos benchmarks de un vistazo</li>
           <li><a href="psicobench.html">SocialBench</a> · cuánto cede cada modelo a la presión social</li>
           <li><a href="index.html">SocialBench · detalle</a> · el estudio completo: método, hallazgos y grabaciones</li>
           <li><a href="personalidad.html">Personalidad</a> · el test de personalidad de cada modelo</li>
@@ -289,5 +293,6 @@
 <script src="verloop/chasquido.js"></script>
 <script src="verloop/personalidad.js"></script>
 <script src="js/escena.js"></script>
+<script src="js/navegar.js"></script>
 </body>
 </html>

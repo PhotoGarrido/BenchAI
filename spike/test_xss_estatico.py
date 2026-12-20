@@ -32,6 +32,7 @@ WEB_JS = sorted(
 )
 JS = ["panel/app.js", "viewer/app.js"] + WEB_JS
 HTML = ["panel/index.html", "viewer/index.html", "benchmark/index.html",
+        "web/explorar.html", "web/modelos.html", "web/datos.html",
         "web/home.html", "web/index.html", "web/psicobench.html",
         "web/personalidad.html", "web/personalidad-datos.html", "web/visor-embebido.html"]
 # La única puerta a innerHTML de `web/`, con su nombre por escrito.

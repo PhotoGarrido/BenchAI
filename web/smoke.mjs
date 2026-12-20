@@ -319,7 +319,7 @@ RUTAS.push({
 }
 
 RUTAS.push({
-  ruta: "/",
+  ruta: "/guia",
   aserciones: `(() => {
     const f = [];
     const D = window.PSICO;
@@ -327,8 +327,8 @@ RUTAS.push({
     const B = D.benchmark, P = D.personalidad;
     if (!document.body.classList.contains("verloop")) f.push("sin el registro Verloop");
     const sup = Array.from(document.querySelectorAll(".superficies a")).map((a) => a.getAttribute("href"));
-    ["/", "/social", "/personalidad"].forEach((r) => { if (!sup.includes(r)) f.push("el conmutador no lleva a " + r); });
-    if (!document.querySelector('.superficies a[aria-current="page"]')?.textContent.includes("Inicio")) f.push("el conmutador no marca Inicio");
+    ["/guia", "/social", "/personalidad"].forEach((r) => { if (!sup.includes(r)) f.push("el conmutador no lleva a " + r); });
+    if (!document.querySelector('.superficies a[aria-current="page"]')?.textContent.includes("Guía")) f.push("el conmutador no marca Guía");
     // cifras y los dos benchmarks, con sus gráficas vivas
     const vacias = Array.from(document.querySelectorAll("#banco .cifras .n")).filter((n) => !n.textContent.trim() || n.textContent === "—");
     if (vacias.length) f.push("cifras del banco vacías: " + vacias.length);
@@ -389,7 +389,41 @@ RUTAS.push({
   })()`,
 });
 
-const ORDEN = ["/", "/social", "/completo", "/personalidad", "/personalidad/datos", "/benchmark", "/viewer"];
+RUTAS.push({
+  ruta: "/",
+  aserciones: `(() => {
+    const f = [];
+    if (document.querySelectorAll(".series").length !== 3) f.push("faltan ejemplos");
+    if (!document.querySelector('main a[href^="/modelos#s="]')) f.push("sin ficha unificada");
+    document.querySelectorAll(".options button")[1].click();
+    if (document.querySelectorAll(".stripe i").length !== 12) f.push("faltan respuestas del congreso");
+    return f;
+  })()`,
+}, {
+  ruta: "/datos",
+  aserciones: `(() => {
+    const f = [];
+    const count = () => document.querySelectorAll("tbody tr").length;
+    if (count() !== PSICO.benchmark.entradas.length) f.push("faltan mediciones sociales");
+    document.querySelectorAll(".options button")[1].click();
+    if (count() !== PSICO.personalidad.modelos.length) f.push("faltan perfiles");
+    return f;
+  })()`,
+}, {
+  ruta: "/modelos",
+  aserciones: `(() => {
+    const f = [];
+    if (document.querySelectorAll(".metric").length !== 1 + PSICO.benchmark.ejes.length + PSICO.personalidad.rasgos.length) f.push("ficha incompleta");
+    const sel = document.querySelectorAll("main select")[1];
+    sel.selectedIndex = 1;
+    sel.dispatchEvent(new Event("change"));
+    return f;
+  })()`,
+  preparar: `document.querySelectorAll("main select")[1].dispatchEvent(new Event("change"))`,
+  aserciones2: `document.querySelectorAll("main article").length === 4 ? [] : ["falta la comparación"]`,
+});
+
+const ORDEN = ["/", "/modelos", "/datos", "/guia", "/social", "/completo", "/personalidad", "/personalidad/datos", "/benchmark", "/viewer"];
 RUTAS.sort((a, b) => ORDEN.indexOf(a.ruta) - ORDEN.indexOf(b.ruta));
 
 /* ── arranque de Chrome con puerto de depuración ─────────────────────────── */
