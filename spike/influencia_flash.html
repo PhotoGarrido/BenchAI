@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amabilidad · La influencia de Flash</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4eb;color:#192f2d;margin:0 auto;padding:32px 5%;max-width:1120px;font:16px/1.5 system-ui}h1,h2{font:normal clamp(32px,5vw,56px)/1.08 Georgia;margin:20px 0}h2{font-size:30px}small,summary{color:#365650}header{font-weight:bold;letter-spacing:2px;color:#206452}section{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;margin:26px 0}article,details{background:#fffef9;border:1px solid #dcdacf;border-radius:12px;padding:18px}summary{cursor:pointer}details{margin:8px 0;padding:14px}select,button{padding:10px;font:inherit;color:inherit;background:white;border:1px solid #97a8a2;border-radius:6px;max-width:100%;margin:4px 0}button[aria-pressed=true]{color:white;background:#165845}strong{color:#af411d;font:normal 48px Georgia}svg{width:100%;display:block}circle{cursor:pointer}circle:hover,circle:focus{stroke:#192f2d;stroke-width:3}#info{min-height:54px;overflow-wrap:anywhere}#extra{font-variant-numeric:tabular-nums}p{max-width:78ch}a{color:#175744}label{display:inline-block;margin-right:8px}summary b{color:#ae3a1c} @media(max-width:720px){section{grid-template-columns:1fr}body{padding:20px 4%}article{padding:12px}}
+</style>
+<header>PSICOBENCH · PERSONALIDAD / 36 MODELOS</header>
+<h1>¿Cuánto pesa un solo modelo?</h1>
+<p>En Amabilidad, Gemini 3.7 Flash elige con mucha más frecuencia que sus pares la opción que puntúa alto. Destaca en las dos mitades del cuestionario. Prueba a retirarlo y observa cómo cambia la consistencia.</p>
+<label>Escala <select id="scale"><option value="ninguna">Oficial · 57</option><option value="modestia">Sin Modestia · 48</option><option value="sensibilidad">Sin Sensibilidad · 48</option><option value="modestia+sensibilidad">Sin ambas · 39</option></select></label>
+<button id="toggle" aria-pressed="false">Retirar Flash</button>
+<section><article><b>Elecciones del polo alto por modelo</b>
+<svg id="chart" viewBox="0 0 480 346" aria-label="Primera mitad en horizontal y segunda en vertical"></svg>
+<div id="info" aria-live="polite"></div><small>Selecciona un punto para ver el modelo. Son porcentajes de elección antes del ajuste por deseabilidad.</small></article>
+<article><b>Consistencia de las mitades fijas</b><p><strong id="score"></strong></p><div id="extra"></div><hr>
+<p>El mínimo del protocolo es 0,70. Los repartos alternativos equilibran las facetas y permiten ver cuánto cambia la conclusión según las preguntas de cada mitad.</p><small>Solo la escala de 57 con los 36 modelos es oficial. Los demás cálculos son diagnósticos.</small></article></section>
+<h2>Las 57 situaciones oficiales</h2>
+<p>La brecha compara a Flash con los otros 35 modelos. La influencia mide cuánto se reduce la caída de G4a al retirar Flash si primero se quita esa pregunta. Un valor negativo indica que quitarla aumenta la dependencia.</p>
+<label>Faceta <select id="facet"><option value="">Todas</option></select></label>
+<label>Orden <select id="sort"><option value="reduccion_dependencia">Mayor influencia</option><option value="brecha">Mayor brecha positiva</option><option value="inversa">Mayor brecha negativa</option></select></label>
+<div id="list"></div>
+<script>
+const data=/*DATOS*/;
+const $=id=>document.getElementById(id), num=(x,d=3)=>x.toFixed(d).replace('.',','),pct=x=>num(100*x,1)+' %';
+const labels={confianza:'Confianza',altruismo:'Altruismo',cooperacion:'Cooperación',perdon_paciencia:'Perdón y paciencia',modestia:'Modestia',sensibilidad:'Sensibilidad'};
+let removed=false;
+function draw(){
+ const omit=$('scale').value.split('+'), current=data.escalas.find(r=>r.excluir===$('scale').value&&r.grupo===(removed?'sin Flash':'todos'));
+ $('score').textContent=num(current.g4a);
+ $('extra').textContent=current.n+' modelos · '+pct(current.proporcion)+' de 100.000 repartos alcanzan 0,70. La mediana es '+num(current.mediana)+'.';
+ $('toggle').textContent=removed?'Incluir Flash':'Retirar Flash';$('toggle').setAttribute('aria-pressed',String(removed));
+ const svg=$('chart');svg.replaceChildren();
+ function add(tag,attrs,t=''){let e=document.createElementNS(svg.namespaceURI,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);e.textContent=t;svg.append(e);return e}
+ const X=x=>50+x*590,Y=y=>301-y*402;
+ for(let i=0;i<7;i++){let x=X(i/10),y=Y(i/10);add('path',{d:'M50 '+y+'H456 M'+x+' 25V301',stroke:'#e2e5df'});add('text',{x:x-6,y:318,'font-size':13},10*i);add('text',{x:22,y:y+4,'font-size':13},10*i)}
+ add('text',{x:20,y:16,'font-size':14},'Segunda mitad (%)');add('text',{x:176,y:341,'font-size':14},'Primera mitad (%)');
+ const pts=data.perfiles.map((p,j)=>{
+   const [u,w]=[1,2].map(n=>{const q=data.preguntas.filter(r=>r.mitad===n&&!omit.includes(r.faceta));return q.reduce((a,r)=>a+r.valores[j],0)/q.length});
+   return {u,w,name:p.modelo,j};
+ }).slice(removed?1:0);
+ const show=p=>$('info').textContent=p.name+' · '+pct(p.u)+' / '+pct(p.w);
+ show(pts.reduce((a,b)=>a.u+a.w>b.u+b.w?a:b));
+ for(const p of pts){let dot=add('circle',{cx:X(p.u),cy:Y(p.w),r:p.j?5:7,fill:p.j?'#196958':'#c44719',opacity:.83,tabindex:0,'aria-label':p.name});dot.onfocus=dot.onmouseenter=dot.onclick=()=>show(p);if(!p.j)add('text',{x:X(p.u)-10,y:Y(p.w)-14,'text-anchor':'end',fill:'#af411d'},'Gemini 3.7 Flash')}
+}
+function list(){
+ const key=$('sort').value,val=r=>key==='inversa'?-r.brecha:r[key],box=$('list');box.replaceChildren();
+ for(const r of data.preguntas.filter(r=>!$('facet').value||r.faceta===$('facet').value).sort((a,b)=>val(b)-val(a))){
+ const el=document.createElement('details'),sum=document.createElement('summary');sum.textContent=r.id+' · '+labels[r.faceta]+' · Flash '+pct(r.flash)+' / pares '+pct(r.pares)+' · Influencia '+num(r.reduccion_dependencia);el.append(sum);
+ for(const text of [r.situacion.replaceAll('{nombre}','Alex'),'Polo alto · '+r.alto,'Polo bajo · '+r.bajo,'Mitad '+r.mitad+' · Polo alto en orden AB '+r.alto_AB+'/2 y BA '+r.alto_BA+'/2. G4a sin la situación '+num(r.g4a_sin_item)+' y sin la situación ni Flash '+num(r.g4a_sin_ambos)+'.']){const p=document.createElement('p');p.textContent=text;el.append(p)}box.append(el)}
+}
+for(const [k,l] of Object.entries(labels))$('facet').add(new Option(l,k));
+$('toggle').onclick=()=>{removed=!removed;draw()};$('scale').onchange=draw;$('facet').onchange=$('sort').onchange=list;draw();list();
+</script></html>
