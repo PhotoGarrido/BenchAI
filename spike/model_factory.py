@@ -201,7 +201,12 @@ def build_model(dry_run: bool, model_name: str | None = None):
     model_name, etiqueta = partir_etiqueta(model_name)
     # Enrutado por proveedor: los IDs de OpenRouter llevan "/" (org/modelo);
     # los de NaN son planos (qwen3.6, gemma4...).
-    if etiqueta == "direct":
+    if etiqueta == "direct" and model_name and model_name.startswith("google/"):
+        from gemini_directo import Gemini
+        if effort != "low":
+            raise SystemExit("Gemini directo requiere #low")
+        model = Gemini(model_name.split("/", 1)[1])
+    elif etiqueta == "direct":
         from anthropic_directo import Anthropic, MODELO
         if model_name != "anthropic/" + MODELO or effort != "low":
             raise SystemExit("Proveedor directo no configurado para esa condición")

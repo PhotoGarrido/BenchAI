@@ -1,0 +1,11 @@
+# Gemini en PsicoBench · 21 de diciembre de 2026
+
+El adaptador de la API directa usa GEMINI_API_KEY del entorno o del archivo local indicado por PSICOBENCH_ENV. La clave no se copia al repositorio. Los identificadores habilitados son `google/gemini-4-hydrogen@direct#low`, `google/gemini-helium@direct#low` y `google/gemini-4-neon@direct#low`. Los identificadores sin @direct siguen la ruta de OpenRouter y quedan fuera de esta caja.
+
+El límite local acumulado es de 10 USD para los tres modelos y ambas baterías. Se guarda en spike/runs/gemini.sqlite, compartido por los procesos de esta copia. No borrar ni reemplazar el archivo entre ejecuciones. Desde spike, `python gemini_directo.py` consulta el saldo local sin red. La comprobación y los cinco sondeos técnicos consumieron 0,008862 USD según los tokens devueltos. Los sondeos no pertenecen a los datos del benchmark.
+
+Antes de cada intento se reserva bajo bloqueo el coste conservador de la entrada de texto y dos veces el máximo de salida. La liquidación cuenta el razonamiento, sin aplicar descuentos. Una interrupción o respuesta sin datos de consumo conserva la reserva. El proceso se corta antes de enviar una petición que no quepa. La caja no se renueva al cambiar de mes o clave. No modifica la facturación de Google ni limita otras aplicaciones, copias, impuestos o cambios de tarifa. Consultar [precios estándar](https://ai.google.dev/gemini-api/docs/pricing) antes de reutilizar la integración.
+
+Para estimar personalidad se usan 2.094 llamadas y 138,44 tokens de entrada por petición, mediana de la media por modelo de Gemini 3.1 Flash Lite, 3.7 Flash y 4 Argon. Cada 100 tokens de salida por petición, incluido razonamiento, añaden 1,5705 USD por modelo de 7,50 USD/M y 3,141 USD por Neon. En social, la referencia de 4.536 peticiones con 419,68 tokens de entrada y 307,34 de salida procede de Gemini 3.7 Flash. No da garantía de consumo de los nuevos modelos.
+
+Estrategia propuesta para una futura autorización: comenzar por Hydrogen y Helium en personalidad, revisar gasto y respuestas válidas con los primeros registros reutilizables, y decidir si queda margen para completar Neon. La condición low es común a los tres. En alta_personalidad sigue aplicándose además el control de gasto de cada alta.

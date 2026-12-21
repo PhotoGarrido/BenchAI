@@ -76,6 +76,10 @@ PRECIOS = {   # USD por millón de tokens (in, out) — OpenRouter 26-07-2026
 
 
 def precio(modelo: str, *, historico=False):
+    if modelo.startswith("google/") and modelo.partition("#")[0].endswith("@direct"):
+        from gemini_directo import TARIFAS
+        precio_directo = TARIFAS.get(modelo.partition("@")[0].split("/", 1)[1])
+        return tuple(v / 1000 for v in precio_directo) if precio_directo else (None, None)
     from catalogo_nan import coste_actual
     if "/" not in modelo and (not historico or ("@" in modelo and modelo != "deepseek-v4-flash@2026-10-17")):
         return coste_actual(modelo)

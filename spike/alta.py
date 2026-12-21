@@ -46,6 +46,8 @@ REFERENCIA = {
 
 def proveedor_de(modelo: str) -> str:
     """Usar la misma ruta que model_factory, incluida la API directa."""
+    if modelo.startswith("google/") and modelo.endswith("@direct#low"):
+        return "Google"
     if modelo == "anthropic/claude-fable-5-2@direct#low":
         return "Anthropic"
     return "OpenRouter" if "/" in modelo else "NaN"
