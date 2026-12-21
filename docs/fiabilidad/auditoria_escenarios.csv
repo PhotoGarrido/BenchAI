@@ -1,0 +1,15 @@
+rasgo;escenario;items;g4a_conservando_lados;mediana;proporcion
+A;original;57;0,662302;0,804194;0,90371
+A;sin_modestia;48;0,743376;0,844517;0,96749
+A;sin_sensibilidad;48;0,72787;0,801711;0,89834
+A;sin_ambas;39;0,812781;0,84317;0,96702
+A;igual_peso_AB_BA;57;0,662302;0,804194;0,90371
+C;original;56;0,792915;0,791975;0,89551
+C;sin_competencia;46;0,809395;0,797938;0,91918
+C;sin_sentido_del_deber;47;0,825082;0,827344;0,9864
+C;sin_ambas;37;0,828764;0,837403;0,99548
+C;igual_peso_AB_BA;56;0,792915;0,791975;0,89551
+A;estricto_P1A26_0.0;57;0,655356;0,803931;0,90119
+A;estricto_P1A26_0.5;57;0,658779;0,803478;0,89984
+A;estricto_P1A26_1.0;57;0,661344;0,802113;0,89607
+A;estricto_sin_P1A26;56;0,651447;0,794755;0,87296
