@@ -1,0 +1,7 @@
+rasgo;distancia;diferencia;minimo;maximo;repeticion;n_repeticion;g4a;g4b;modelo;modelo_g4a;modelo_g4b;modelo_bajo;laboratorio;laboratorio_g4a;laboratorio_g4b;laboratorio_bajo
+A;37,110136;-33,966862;google_gemini-3.7-flash;deepseek_deepseek-v4-flash;0,918653;56;0,666685;0,802981;google_gemini-3.7-flash;0,424707;0,650949;35;google;0,410015;0,664664;9
+C;34,569279;-23,879795;google_gemini-3.7-flash;mimo-v2.6-flash;0,940942;56;0,802828;0,777114;deepseek_deepseek-v3.2;0,77175;0,748317;0;anthropic;0,767223;0,748511;0
+E;31,834795;-18,092105;google_gemini-3.1-flash-lite;openai_gpt-6-luna#low;0,92674;56;0,829094;0,845757;google_gemini-3.7-flash;0,771892;0,804054;0;qwen;0,797942;0,832517;0
+H;22,612847;-14,684606;gpt-6-astra;mistralai_mistral-medium-3-5;0,965824;48;0,910543;0,918799;deepseek_deepseek-v3.2;0,901017;0,91439;0;deepseek;0,897242;0,917907;0
+N;9,934414;4,050926;google_gemini-4-neon@direct#low;qwen3.6;0,926836;72;0,833614;0,859367;anthropic_claude-fable-5-2@direct#low;0,817162;0,846621;0;anthropic;0,781351;0,838417;0
+O;32,183773;1,636064;google_gemini-3.7-flash;deepseek_deepseek-v4-flash;0,945857;59;0,890275;0,864456;google_gemini-3.7-flash;0,841826;0,796864;0;google;0,736016;0,644096;1

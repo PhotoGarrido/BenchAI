@@ -1092,7 +1092,9 @@ def bloque_personalidad(bench: dict) -> dict:
             # candidata frágil o no publicable no sale de aquí
             if r["marca"] and r["nivel"] != "robusta":
                 raise SystemExit(f"[generar_datos] {m['modelo']} {t}: marca no robusta en el json")
-            rasgos[t] = {"p": round(r["puntuacion"], 2), "e": ent(r["puntuacion"]),
+            d = estabilidad["conducta"][t]["perfiles"][m["id"]]
+            rasgos[t] = {"distancia": round(d["distancia"], 2), "pares": d["n"],
+                         "p": round(r["puntuacion"], 2), "e": ent(r["puntuacion"]),
                          "ic": [round(v, 2) for v in r["ic"]], "icE": [ent(v) for v in r["ic"]],
                          "marca": r["marca"],
                          "dif": round(r["comparacion"]["dif"], 2),
@@ -1174,10 +1176,12 @@ def bloque_personalidad(bench: dict) -> dict:
     rasgos = []
     for t in RASGOS_CUADRO:
         r, g = c["rasgos"][t], rev[t]
+        diag = estabilidad["conducta"][t]
         rasgos.append({
             "clave": t, "nombre": r["nombre"], "alto": r["polo_alto"], "bajo": r["polo_bajo"],
             "n": c["n_situaciones"][t], "conMarca": r["con_marca"] and not r["en_revision"], "enRevision": r["en_revision"],
             "aviso": "En revisión. Solo descriptivo." if r["en_revision"] else r["aviso"],
+            "repeticion": diag["repeticion"], "nRepeticion": diag["n_repeticion"],
             "sinModelo": influencia(t, "modelo"), "sinLab": influencia(t, "laboratorio"),
             "g4a": round(g["G4a"], 2), "g4b": round(g["G4b"], 2),
             "g3": [round(g["G3_dentro"], 2), round(g["G3_fuera"], 2)], "pasa": g["pasa"],

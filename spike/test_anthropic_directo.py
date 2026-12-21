@@ -27,10 +27,16 @@ def probar():
         else:
             raise AssertionError("El gasto incierto sigue reservado")
         assert coste_run.precio(ad.ID) == ad.TARIFA
+        for name, rates in ad.TARIFAS.items():
+            assert coste_run.precio("anthropic/" + name + "@direct#low") == rates
+            prueba = Path(d) / (name + ".sqlite")
+            ad.cerrar(ad.reservar(5000, prueba), "ok", 100, 10, prueba, rates)
+            with sqlite3.connect(prueba) as con:
+                assert con.execute("SELECT coste FROM uso").fetchone()[0] == 100*rates[0]+10*rates[1]
         ruta = Path(d) / "falso.sqlite"
         reservar, cerrar = ad.reservar, ad.cerrar
         with patch.object(ad, "turno"), patch.object(ad, "reservar", lambda n: reservar(n, ruta)), \
-                patch.object(ad, "cerrar", lambda *a: cerrar(*a, ruta=ruta)), \
+                patch.object(ad, "cerrar", lambda *a, **kw: cerrar(*a, ruta=ruta, **kw)), \
                 patch.object(ad.manifiesto, "registrar") as registrar, \
                 patch.object(ad.time, "sleep"), patch.dict(ad.os.environ, {"ANTHROPIC_API_KEY": "prueba", "PSICOBENCH_ENV": ""}):
             modelo = ad.Anthropic()

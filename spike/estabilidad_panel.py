@@ -53,5 +53,7 @@ def publicar(r, carpeta):
                                  "clasificada": bool(e and e["posicion"] is not None),
                                  "alias": bool(e and e["modelo"] != m["modelo"])}
     hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (cuadro, social, REFERENCIA)}
-    datos = {"fuentes": hashes, "modelos": modelos, "sin": sensibilidad(r)}
+    from diagnostico_conducta import calcular
+    diagnostico = calcular(r["ms"], r["v"]["por_rasgo"], r["a"])
+    datos = {"conducta": diagnostico, "fuentes": hashes, "modelos": modelos, "sin": sensibilidad(r)}
     (carpeta / "estabilidad.json").write_text(serializar(datos), encoding="utf-8")

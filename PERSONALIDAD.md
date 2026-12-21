@@ -5348,3 +5348,11 @@ se calcula aparte y mantiene la división histórica en mitades.
 
 **Marcas visibles 40 → 46.** Hay retrato en 25 de 36 modelos.
 Se conserva la referencia fija de 26 modelos.
+
+### Diagnósticos adicionales de la edición de 36 modelos
+
+La [auditoría de Amabilidad y las distancias entre conducta y deseabilidad](docs/fiabilidad/CONDUCTA.md)
+se basa en las mismas respuestas. Las fichas separan la distancia a la propia
+valoración del ajuste de puntuación frente al panel. El diagnóstico distingue
+la repetición de preguntas de la consistencia entre mitades y presenta el efecto
+de retirar modelos y laboratorios. Se conservan las puntuaciones y marcas.

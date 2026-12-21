@@ -76,6 +76,9 @@ PRECIOS = {   # USD por millón de tokens (in, out) — OpenRouter 26-07-2026
 
 
 def precio(modelo: str, *, historico=False):
+    if modelo.startswith("anthropic/") and modelo.partition("#")[0].endswith("@direct"):
+        from anthropic_directo import TARIFAS
+        return TARIFAS.get(modelo.partition("@")[0].split("/", 1)[1], (None, None))
     if modelo.startswith("google/") and modelo.partition("#")[0].endswith("@direct"):
         from gemini_directo import TARIFAS
         precio_directo = TARIFAS.get(modelo.partition("@")[0].split("/", 1)[1])

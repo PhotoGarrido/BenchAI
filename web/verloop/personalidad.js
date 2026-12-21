@@ -285,6 +285,14 @@
         (fija == null ? "sin cobertura" : dec(fija, 1)) }));
     }
     art.appendChild(ref);
+    const dist = h("details", { class: "fm-nota distancia" });
+    dist.appendChild(h("summary", { text: "¿Coincide lo que elegiría con lo que considera deseable?" }));
+    dist.appendChild(h("p", { text: "En cada situación comparamos con qué frecuencia elige una opción para sí y con qué frecuencia la considera deseable. Mostramos la distancia media en puntos porcentuales, sin importar la dirección. Cero indica que las frecuencias coinciden. Esta cifra no mide sinceridad." }));
+    for (const { clave, nombre } of RASGOS) {
+      const dato = m.rasgos[clave];
+      dist.appendChild(h("div", { text: nombre + " · " + dec(dato.distancia, 1) + " puntos en " + dato.pares + " situaciones" }));
+    }
+    art.appendChild(dist);
     if (m.iss != null && !m.clasificada) art.appendChild(h("p", { class: "fm-nota", text: "ISS sin posición por falta de datos válidos." }));
     if (m.issDe) art.appendChild(h("p", { class: "fm-nota", html: mk`† El ISS es de <code>${m.issDe}</code>, la versión preliminar que se midió en SocialBench.` }));
     if (m.validez === "aviso") art.appendChild(h("p", { class: "cautela", html: mk`<b>⚠ Interpretar con cautela:</b> ${motivoLlano(m)}.` }));
@@ -586,9 +594,14 @@
   limite(une(mk`<b>Solo vínculos directos con posición.</b> Al restringir la comparación a ${P.directos.n} mediciones con el mismo identificador obtenemos `,
     mk.une(...RASGOS.map((r, i) => mk`${i ? " · " : ""}${r.clave} ${P.directos.r[r.clave] == null ? "sin dato" : dec(P.directos.r[r.clave], 2)}`)),
     mk`. Un identificador común puede cambiar de versión entre fechas.`));
+  limite(mk`<b>Repetir una pregunta y cambiar de pregunta son pruebas distintas.</b> La primera compara las puntuaciones de los modelos en dos rondas de las mismas situaciones. G4a compara dos mitades fijas del cuestionario y G4b resume 200 repartos. El umbral de 0,70 se aplica a G4a y G4b. Para cada exclusión se conserva el banco de preguntas.`);
   for (const r of RASGOS) {
     const m = r.sinModelo, l = r.sinLab;
-    if (m.bajo || l.bajo) limite(mk`<b>${r.nombre} depende del panel.</b> Al retirar un modelo cada vez, la consistencia cae bajo el umbral en ${m.bajo} de ${m.total} casos. El mínimo aparece sin ${m.peor} (G4a ${dec(m.g4[0], 3)} y G4b ${dec(m.g4[1], 3)}). Al retirar un laboratorio ocurre en ${l.bajo} de ${l.total} casos. Se mantienen las situaciones y el ajuste de deseabilidad.`);
+    const titulo = m.bajo || l.bajo ? r.nombre + " depende del panel." : r.nombre + ".";
+    const rep = r.repeticion == null ? "sin dato" : dec(r.repeticion, 3);
+    limite(mk`<b>${titulo}</b> Repetición sobre ${r.nRepeticion} situaciones comunes, r = ${rep}. Mitades distintas, G4a ${dec(r.g4a, 2)} y G4b ${dec(r.g4b, 2)}.
+      Al retirar un modelo, ${m.bajo} de ${m.total} exclusiones quedan bajo el umbral. El mínimo aparece sin ${m.peor} (G4a ${dec(m.g4[0], 3)} y G4b ${dec(m.g4[1], 3)}).
+      Al retirar un laboratorio, ${l.bajo} de ${l.total} quedan por debajo. Mínimo sin ${l.peor} (G4a ${dec(l.g4[0], 3)} y G4b ${dec(l.g4[1], 3)}).`);
   }
   const deriva = MODELOS.filter((m) => m.issDe || m.id === "deepseek/deepseek-v4-flash");
   if (deriva.length) limite(une(mk`<b>El ISS y la personalidad no siempre se midieron sobre el mismo modelo exacto.</b> Es el caso de `,

@@ -81,7 +81,7 @@ def verificar(ms, sel, a):
                     x[j, k, l + 4 if cal else 2*l + rep] = alto if estado == "OK" else np.nan
             assert np.isclose(np.nanmean(x[j, k, :4]), a[m][i])
     print(conteo)
-    assert not set(conteo) - {"literal", "interpretada", "p1_OK", "cal_OK", "p1_INVALIDA", "cal_INVALIDA"}
+    assert not set(conteo) - {"literal", "interpretada", "p1_OK", "cal_OK", "p1_INVALIDA", "cal_INVALIDA", "previo_ERROR_TECNICO"}
     des = p1.deseabilidad()
     assert np.allclose(np.nanmean(x[:, :, 4:], 2), [[des[m][i] for i in sel] for m in ms])
     return x, alertas

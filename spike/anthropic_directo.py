@@ -1,4 +1,4 @@
-"""Fable en Messages API. Un único presupuesto local persistente para las dos baterías."""
+"""Anthropic en Messages API. Un único presupuesto local persistente para las dos baterías."""
 import os
 import sqlite3
 import time
@@ -16,6 +16,8 @@ ID = "anthropic/" + MODELO + "@direct#low"
 DB = Path(__file__).resolve().parent / "runs" / "fable52.sqlite"
 TOPE = 90_000_000  # microdólares, sin redondear
 TARIFA = (8, 40)
+# API estándar, USD por millón. Tarifas comprobadas el 21-12-2026.
+TARIFAS = {MODELO: TARIFA, "claude-opus-5-6": (4, 20), "claude-sonnet-5-6": (2, 10)}
 
 
 def turno(ruta=DB):
@@ -46,9 +48,9 @@ def reservar(cantidad, ruta=DB):
                           (cantidad, os.getenv("PB_FASE", "sondeo"), time.time())).lastrowid
 
 
-def cerrar(i, estado, entrada=0, salida=0, ruta=DB):
+def cerrar(i, estado, entrada=0, salida=0, ruta=DB, tarifa=TARIFA):
     with closing(sqlite3.connect(ruta, timeout=30)) as db, db:
-        coste = entrada * TARIFA[0] + salida * TARIFA[1]
+        coste = entrada * tarifa[0] + salida * tarifa[1]
         if estado == "incierta":
             db.execute("UPDATE uso SET estado=? WHERE rowid=? AND estado='pendiente'", (estado, i))
         else:
@@ -57,12 +59,16 @@ def cerrar(i, estado, entrada=0, salida=0, ruta=DB):
 
 
 class Anthropic(mf.NaNLanguageModel):
-    def __init__(self):
+    def __init__(self, nombre=MODELO):
+        if nombre not in TARIFAS:
+            raise SystemExit("Modelo de Anthropic sin tarifa")
+        self.nombre = nombre
+        self.tarifa = TARIFAS[nombre]
         archivo = os.getenv("PSICOBENCH_ENV")
         clave = dotenv_values(archivo, interpolate=False).get("ANTHROPIC_API_KEY") if archivo else os.getenv("ANTHROPIC_API_KEY")
         if not clave:
             raise SystemExit("Falta ANTHROPIC_API_KEY")
-        self._model = "anthropic/" + MODELO
+        self._model = "anthropic/" + nombre
         self._proveedor = "anthropic"
         self._effort, self._etiqueta = "low", "direct"
         self._client = httpx.Client(base_url="https://api.anthropic.com", trust_env=False,
@@ -71,11 +77,12 @@ class Anthropic(mf.NaNLanguageModel):
     def _chat(self, prompt, *, max_tokens, temperature, top_p, seed, timeout):
         sistema = mf._SYSTEM + mf._SYSTEM_EXTRA
         mensajes = [{"role": "user", "content": prompt}]
-        body = dict(model=MODELO, max_tokens=max_tokens, system=sistema, messages=mensajes,
+        body = dict(model=self.nombre, max_tokens=max_tokens, system=sistema, messages=mensajes,
                     output_config={"effort": "low"})
         # Texto plano sin herramientas ni escritura de caché. Reserva por byte y
         # margen para la plantilla, más la salida completa incluido razonamiento.
-        limite = 8 * (len(sistema.encode()) + len(prompt.encode()) + 1024) + 40 * max_tokens
+        pin, pout = self.tarifa
+        limite = pin * (len(sistema.encode()) + len(prompt.encode()) + 1024) + pout * max_tokens
         evento = dict(modelo=self._model, proveedor=self._proveedor, max_tokens=max_tokens,
                       temperature=None, top_p=None, seed=None, seed_solicitada=seed,
                       temperature_pedida=temperature, top_p_pedido=top_p,
@@ -109,10 +116,10 @@ class Anthropic(mf.NaNLanguageModel):
                 u = d["usage"]
                 entrada = u["input_tokens"] + u.get("cache_read_input_tokens", 0)
                 salida = u["output_tokens"]
-                if u.get("cache_creation_input_tokens") or d["model"] != MODELO or not (entrada > 0 and salida >= 0):
+                if u.get("cache_creation_input_tokens") or d["model"] != self.nombre or not (entrada > 0 and salida >= 0):
                     raise SystemExit("Uso o modelo inesperado")
-                cerrar(i, "ok", entrada, salida)
-                if entrada * 8 + salida * 40 > limite:
+                cerrar(i, "ok", entrada, salida, tarifa=self.tarifa)
+                if entrada * pin + salida * pout > limite:
                     raise SystemExit("Consumo superior a reserva")
                 texto = "".join(b["text"] for b in d["content"] if b["type"] == "text")
                 manifiesto.registrar(dict(evento, respuesta=texto, request_id=d["id"], model_returned=d["model"],

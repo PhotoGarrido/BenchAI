@@ -207,10 +207,10 @@ def build_model(dry_run: bool, model_name: str | None = None):
             raise SystemExit("Gemini directo requiere #low")
         model = Gemini(model_name.split("/", 1)[1])
     elif etiqueta == "direct":
-        from anthropic_directo import Anthropic, MODELO
-        if model_name != "anthropic/" + MODELO or effort != "low":
+        from anthropic_directo import Anthropic
+        if not model_name.startswith("anthropic/") or effort != "low":
             raise SystemExit("Proveedor directo no configurado para esa condición")
-        model = Anthropic()
+        model = Anthropic(model_name.split("/", 1)[1])
     elif model_name and "/" in model_name:
         base_url = os.environ.get("OPENROUTER_BASE_URL",
                                   "https://openrouter.ai/api/v1")
