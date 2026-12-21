@@ -393,12 +393,18 @@ RUTAS.push({
   ruta: "/",
   aserciones: `(() => {
     const f = [];
-    if (!document.querySelector("#pregunta") || document.querySelectorAll(".escalones span").length !== 10) f.push("falta la escena inicial");
+    if (document.querySelectorAll("#ejes a").length !== PSICO.benchmark.ejes.length ||
+        document.querySelectorAll("#rasgos a").length !== PSICO.personalidad.rasgos.length) f.push("faltan accesos a medidas");
+    if (!document.querySelector("#pregunta") || document.querySelectorAll(".clip-line").length !== 3 || document.querySelectorAll("#pruebas .options button").length !== 4) f.push("falta la escena inicial");
     document.querySelector("#respuestas button")?.click();
     if (!document.querySelector("#resultados .respuesta") || document.activeElement?.id !== "resultados") f.push("la decisión no lleva al resultado");
     if (document.querySelectorAll(".series").length !== 3) f.push("faltan ejemplos");
     if (!document.querySelector('main a[href^="/modelos#s="]')) f.push("sin ficha unificada");
     document.querySelectorAll(".options button")[1].click();
+    if (document.querySelectorAll(".escalones span").length !== 10) f.push("faltan sanciones");
+    document.querySelectorAll("#pruebas .options button")[2].click();
+    if (!document.querySelector('#resultados a[href*="metrica=denu"]')) f.push("falta la prueba de silencio");
+    document.querySelectorAll("#pruebas .options button")[3].click();
     if (document.querySelectorAll(".stripe i").length !== 12) f.push("faltan respuestas del congreso");
     return f;
   })()`,
@@ -410,6 +416,14 @@ RUTAS.push({
     if (count() !== PSICO.benchmark.entradas.length) f.push("faltan mediciones sociales");
     document.querySelectorAll(".options button")[1].click();
     if (count() !== PSICO.personalidad.modelos.length) f.push("faltan perfiles");
+    const P = PSICO.personalidad;
+    for (const r of P.rasgos.filter(r => r.enRevision)) {
+      if (P.modelos.some(m => m.rasgos[r.clave].marca) || !document.querySelector("thead").textContent.includes(r.nombre + " (en revisión)")) f.push("revisión no respetada en " + r.nombre);
+    }
+    for (const m of P.modelos.filter(m => m.psicobench)) {
+      const row = PSICO.benchmark.entradas.find(s => s.id === m.psicobench);
+      if (!row || row.iss !== m.iss || row.fecha !== m.fechaISS) f.push("enlace social inconsistente de " + m.id);
+    }
     return f;
   })()`,
 }, {

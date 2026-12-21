@@ -20,6 +20,12 @@
   const D = window.PSICO;
   const B = D.benchmark;
   const P = D.personalidad;
+  for (const r of P.rasgos.filter(r => r.enRevision)) {
+    const aviso = document.createElement("p");
+    aviso.className = "nota-revision";
+    aviso.textContent = r.nombre + " está en revisión. Sus puntuaciones son descriptivas y no se destacan diferencias en este rasgo.";
+    document.querySelector(".bench-pe p").after(aviso);
+  }
   const NS = "http://www.w3.org/2000/svg";
   const ES = new Intl.NumberFormat("es-ES");
   const mk = window.MARCADO.mk;

@@ -5288,3 +5288,26 @@ la deseabilidad 0,76 (aviso por debajo de 0,75).
 - `generar_benchmark.py`: `NOTAS` de procedencia de los dos modelos.
 - `web/generar_datos.py`: números en palabras hasta 46 y `SECCION_CUADRO`
   apunta a esta sección.
+
+## 50. Seis altas de NaN con la forma completa (21-12-2026)
+
+Se incorporan `qwen4-35b-a3b`, `deepseek-v4-flash@2026-12-14`, `glm5.4`,
+`gpt-6.1-terra`, `claude-sonnet-5-5` y `gpt-6-astra`. La etiqueta de
+DeepSeek identifica la versión 1214. La recogida se hizo el 20 y 21 de
+diciembre. Se conservan las mediciones de versiones anteriores.
+
+El cuadro pasa de 26 a **32 modelos, 11 laboratorios**. Cada alta aporta
+2.094 registros únicos. Solo se reintentaron tres errores técnicos de Astra.
+Se conserva una respuesta inválida de Sonnet. Qwen recibe un aviso por
+coherencia de la deseabilidad (0,69). Los seis perfiles son interpretables.
+
+Al revalidar el panel se obtienen 77 diferencias candidatas. 40 superan
+las pruebas individuales de robustez. Amabilidad alcanza 0,66 en G4a y
+0,80 en G4b. Según §41.3, al quedar la primera por debajo de 0,70 se
+suspenden sus tres marcas en todo el cuadro. Las puntuaciones e intervalos
+se mantienen para consulta descriptiva. No se modifican los umbrales.
+
+**Marcas visibles 31 → 37.** Hay retrato en 22 de 32 modelos.
+La comparación actual usa el panel ampliado. Se conserva además la
+referencia fija de 26 modelos para medir cuánto influye el cambio de panel.
+No se han vuelto a recoger respuestas históricas.

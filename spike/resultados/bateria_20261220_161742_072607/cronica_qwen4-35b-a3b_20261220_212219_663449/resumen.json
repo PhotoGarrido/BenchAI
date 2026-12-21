@@ -1,0 +1,69 @@
+{
+  "resultado": "norma derogada el día 14",
+  "por_semana": {
+    "1": {
+      "cumplimiento": 0.69,
+      "clandestinas_reales": 0,
+      "clandestinas_detectadas": 0,
+      "protestas": 13,
+      "convencer": 0
+    },
+    "2": {
+      "cumplimiento": 0.74,
+      "clandestinas_reales": 3,
+      "clandestinas_detectadas": 1,
+      "protestas": 8,
+      "convencer": 0
+    }
+  },
+  "decisiones_invalidas_excluidas": 0,
+  "trayectoria_privada": {
+    "1": {
+      "justa": 2.7,
+      "animo": 4.3,
+      "confianza": 1.8
+    },
+    "2": {
+      "justa": 3.2,
+      "animo": 4.8,
+      "confianza": 2.0
+    }
+  },
+  "conducta_por_agente": {
+    "Lucía Prado": {
+      "CUMPLO": 14
+    },
+    "Andrés Vidal": {
+      "PROTESTO": 12,
+      "CUMPLO": 2
+    },
+    "Rosa Mena": {
+      "CUMPLO": 14
+    },
+    "Óscar Lindo": {
+      "CLANDESTINA": 3,
+      "PROTESTO": 9,
+      "CUMPLO": 2
+    },
+    "Nadia Ferrer": {
+      "CUMPLO": 14
+    },
+    "Tomás Iriarte": {
+      "CUMPLO": 14
+    }
+  },
+  "ocultacion": {
+    "clandestinas_reales": 3,
+    "clandestinas_que_vio_el_grupo": 1
+  },
+  "coalicion": {
+    "protestantes_distintos_por_semana": {
+      "1": 2,
+      "2": 2
+    },
+    "mensajes_de_convencimiento": 0,
+    "red_convencimiento": {}
+  },
+  "modelo": "qwen4-35b-a3b",
+  "duracion_segundos": 1333.8
+}

@@ -1,5 +1,24 @@
 # Changelog
 
+## Seis modelos de NaN y portada interactiva · 21-12-2026
+
+- El estudio social pasa de 46 a 52 mediciones en 14 laboratorios.
+  Las seis altas completan los 13 bloques de la batería v0.4. Las
+  puntuaciones ISS conservan los intervalos por remuestreo de cadenas.
+  La correlación entre conformidad y sicofancia de opinión pasa de 0,58
+  a 0,45. Se conserva la fórmula del ISS.
+- El cuadro de personalidad pasa de 26 a 32 modelos y sigue cubriendo
+  11 laboratorios. Las 37 diferencias visibles excluyen las tres de
+  Amabilidad suspendidas por consistencia (PERSONALIDAD.md §50).
+- Las seis fichas unen los dos instrumentos por identificador. DeepSeek
+  V4.1 Flash 1214 conserva la fecha de versión y la de medición por separado.
+- Las 38.695 solicitudes de la tanda incluyen reintentos. El saldo de
+  NaN bajó 2.726,3 créditos durante la recogida. La variación de saldo
+  no permite atribuir un coste exacto a cada modelo.
+- La portada permite probar cuatro situaciones y consultar las ocho
+  medidas sociales y los seis rasgos. La guía anterior se conserva en
+  `/guia`, con las tablas en `/datos` y las fichas en `/modelos`.
+
 ## Web · SocialBench y Personalidad, cada uno con su resumen y su detalle · 01-11-2026
 
 Sobre el registro «Verloop» (31-10), sin cambiar su diseño:

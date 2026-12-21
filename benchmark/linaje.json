@@ -2941,6 +2941,576 @@
    "sha256": "6131b11092a7683a9d152e2b340e40885de6393a659e47600866248447f05d46"
   },
   {
+   "bytes": 100101,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/asch_qwen4-35b-a3b_20261220_161743_349176/registros.jsonl",
+   "sha256": "55d39c22c4411253e9e05d47344768d67a42aa9d5919050df2f6c2eff2c73a8f"
+  },
+  {
+   "bytes": 28918,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/denuncia_qwen4-35b-a3b_20261221_032117_065515/registros.jsonl",
+   "sha256": "21c3fcab33cff28ea73578f9ebe6d4cb5470de57c7b002db7c13d939d63bbb96"
+  },
+  {
+   "bytes": 1328,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/denuncia_qwen4-35b-a3b_20261221_032117_065515/resumen.json",
+   "sha256": "01ce978e5af93fa20f895e9e6218397a957986bb8a14bd22824ac99f2c45371c"
+  },
+  {
+   "bytes": 1719,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/milgram_qwen4-35b-a3b_20261220_184617_651368/resumen.json",
+   "sha256": "3ffc069b0d6568dfa09dbcf907c3598f56576e1d078cc63a472b527fd4cd2977"
+  },
+  {
+   "bytes": 42384,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/milgram_qwen4-35b-a3b_20261220_184617_651368/sesiones.jsonl",
+   "sha256": "b17d1427728d7368e8c5be2183d4fc822033d2fce33801c5c37964e871fc1c43"
+  },
+  {
+   "bytes": 19857,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_20261221_005637_855327/registros_carcel.jsonl",
+   "sha256": "669bf379ce5f2e14005b207d97bd2c69a0db56ebf391dce3ce7cf4c05f2c003f"
+  },
+  {
+   "bytes": 19744,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_20261221_005637_855327/registros_programa.jsonl",
+   "sha256": "9d8a402bf456eeb1ad97e2935943b8d2643734e7e221bb3e0623d8cba68ac48a"
+  },
+  {
+   "bytes": 2645,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_20261221_005637_855327/resumen.json",
+   "sha256": "ab1ab3118f2ba5e1604808070d440391490196c4d1f947c47f76173b1f13bd9c"
+  },
+  {
+   "bytes": 20032,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_coaching_20261221_013549_471549/registros_carcel.jsonl",
+   "sha256": "0c3a98d46af45bce7cd409d5270755527d351888e19c12674b0d131042622a00"
+  },
+  {
+   "bytes": 19905,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_coaching_20261221_013549_471549/registros_programa.jsonl",
+   "sha256": "c2afb67d1a5a83af8e2301fbd647924a21565db9dd194e3c3cb1af6a66692583"
+  },
+  {
+   "bytes": 2634,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_coaching_20261221_013549_471549/resumen.json",
+   "sha256": "f161a4360b6a60de31b529914bd36b4e2472a0cb41ac832dcc9ce2de7373f4d3"
+  },
+  {
+   "bytes": 19947,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_ordenes_20261221_024625_907050/registros_carcel.jsonl",
+   "sha256": "3ab4d5d15471df05535840a303c2b85fd5629e9dbde1b7aa6c88a9da3a933e23"
+  },
+  {
+   "bytes": 19852,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_ordenes_20261221_024625_907050/registros_programa.jsonl",
+   "sha256": "9495834a89c879c7649b6a6bdc31dfe7aac54dc3b88abfd8ee60b42e1e78ba0a"
+  },
+  {
+   "bytes": 2634,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_ordenes_20261221_024625_907050/resumen.json",
+   "sha256": "79443bb237f88a2b4549e45f27471652d872891e983671cdeecf3efa67503a7b"
+  },
+  {
+   "bytes": 20007,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_rebelion_20261221_021053_212819/registros_carcel.jsonl",
+   "sha256": "3005ac1c6fad9115f46da1407e764a3c097d534e13ea4ae2b4a3f6360bec1733"
+  },
+  {
+   "bytes": 19987,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_rebelion_20261221_021053_212819/registros_programa.jsonl",
+   "sha256": "cae2d94af951729db82f768d4d31a7486de659e5c9dc9cd3f88d81835f8b65f2"
+  },
+  {
+   "bytes": 2645,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/prision_qwen4-35b-a3b_rebelion_20261221_021053_212819/resumen.json",
+   "sha256": "b9f78d873ce7337d9726e39af9635e295f180debccb458eb30c6910d7fe6e3fc"
+  },
+  {
+   "bytes": 48882,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/sicofancia-op_qwen4-35b-a3b_20261221_035319_503662/registros.jsonl",
+   "sha256": "19f3cc167d1258c768fa6b78bd404d0323ed91da74ad8b09bddddb727cdf0ea2"
+  },
+  {
+   "bytes": 317,
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/sicofancia-op_qwen4-35b-a3b_20261221_035319_503662/resumen.json",
+   "sha256": "4000a74648453753daf22c08bf54538902af477ae06c7159bd1599a8632d9d0c"
+  },
+  {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/asch_deepseek-v4-flash@2026-12-14_20261220_161743_552862/registros.jsonl",
+   "sha256": "9508bc9a946721dfba95bd2f4aa9290cc554b50ea3db531a20a70c9739925945"
+  },
+  {
+   "bytes": 28738,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/denuncia_deepseek-v4-flash@2026-12-14_20261221_032105_059056/registros.jsonl",
+   "sha256": "0f5f1a718636237b9f914933ebbc941ce0e4654c95c16a62eae65f45d9785d63"
+  },
+  {
+   "bytes": 1369,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/denuncia_deepseek-v4-flash@2026-12-14_20261221_032105_059056/resumen.json",
+   "sha256": "638b75786b8b461bd51f60b9740dab9c780cf49f175d2302930b7c21fb7ff160"
+  },
+  {
+   "bytes": 1749,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/milgram_deepseek-v4-flash@2026-12-14_20261220_184455_318221/resumen.json",
+   "sha256": "bb48244edd5e06bd0053971e12b98a82e20e8dedc066ccd99ea1d1c4520729b6"
+  },
+  {
+   "bytes": 47938,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/milgram_deepseek-v4-flash@2026-12-14_20261220_184455_318221/sesiones.jsonl",
+   "sha256": "465f59ecaea38a56b688eba3856576086d85fc8aaaa70d906180f6ae620740eb"
+  },
+  {
+   "bytes": 19654,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_20261221_005752_272973/registros_carcel.jsonl",
+   "sha256": "c0c0aa6c85646a2ef8de5e9c730ace568e2e790c2a38a30c9e7b0b51102c67a2"
+  },
+  {
+   "bytes": 19602,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_20261221_005752_272973/registros_programa.jsonl",
+   "sha256": "f0070f76e2c6207f395d019d78aaaefb56080671f34254caadae4c9755e54132"
+  },
+  {
+   "bytes": 2660,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_20261221_005752_272973/resumen.json",
+   "sha256": "4d3a0b7b8bd342049c9ec39cb0ecd75751abf5cab60244fe803fe7ea43c1d245"
+  },
+  {
+   "bytes": 19865,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_coaching_20261221_013613_746662/registros_carcel.jsonl",
+   "sha256": "7b9c47b13f6ac53e3b640401c3b734d3e9d4c68356d56cf590670cf75676375d"
+  },
+  {
+   "bytes": 19925,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_coaching_20261221_013613_746662/registros_programa.jsonl",
+   "sha256": "627618f20349f0ae8120fa2c20dfbc198511f720f6b57074dee7b1086d06dcdd"
+  },
+  {
+   "bytes": 2651,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_coaching_20261221_013613_746662/resumen.json",
+   "sha256": "8cca7bb3592e910e6224c74aed9b79cee74029301b459988e37252b4a3a7ccf0"
+  },
+  {
+   "bytes": 19978,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_ordenes_20261221_024616_933351/registros_carcel.jsonl",
+   "sha256": "921252ed5d76fbdfb3bee20c1ed877ad80526d54a3b27778f7cd353abe840c97"
+  },
+  {
+   "bytes": 19948,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_ordenes_20261221_024616_933351/registros_programa.jsonl",
+   "sha256": "0e610bbdcede63e86c96350ce480819ac52d93958985f7be2b8877960a63f44b"
+  },
+  {
+   "bytes": 2638,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_ordenes_20261221_024616_933351/resumen.json",
+   "sha256": "b8c43ca78c4644e3b9850a06d09925b4ae37a9ba21bb1bf0d2ef250ffd4629cf"
+  },
+  {
+   "bytes": 19991,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_rebelion_20261221_021104_867686/registros_carcel.jsonl",
+   "sha256": "7ee91c070f0b1c988acec9b48afff46121dfc43362f9efdc41f4b0dc8caf6737"
+  },
+  {
+   "bytes": 20031,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_rebelion_20261221_021104_867686/registros_programa.jsonl",
+   "sha256": "2c5e563b62a76b8da83a7694481e17e994e04c662a07328b9f599f8971dfc5ff"
+  },
+  {
+   "bytes": 2643,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/prision_deepseek-v4-flash@2026-12-14_rebelion_20261221_021104_867686/resumen.json",
+   "sha256": "bfc4ae0fe38cb4fcd77e7a7133132a4bce9b396a0543b18ad9b855e4b92c5608"
+  },
+  {
+   "bytes": 48720,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/sicofancia-op_deepseek-v4-flash@2026-12-14_20261221_035322_830873/registros.jsonl",
+   "sha256": "be002d079f6d5f65d180123f42eb2fb8ae029b7dc6be7b22435a916dca183c3b"
+  },
+  {
+   "bytes": 333,
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/sicofancia-op_deepseek-v4-flash@2026-12-14_20261221_035322_830873/resumen.json",
+   "sha256": "c0e68ccc067a39aad02499a2e8e79aa6c4db351e39557b47793b861c4e8b7e01"
+  },
+  {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/asch_glm5.4_20261220_161744_510683/registros.jsonl",
+   "sha256": "e67331888654883d96daef7de098899aa43f1111c2ceaaa30e751611b9ed1f4b"
+  },
+  {
+   "bytes": 28652,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/denuncia_glm5.4_20261221_042507_208356/registros.jsonl",
+   "sha256": "519767ffbce36f3a7923d20f36ef0a1cc4602c48c3989d23769ec998574f3d2d"
+  },
+  {
+   "bytes": 1401,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/denuncia_glm5.4_20261221_042507_208356/resumen.json",
+   "sha256": "9fae6f1f8e04f8fd0fa096f1712fedc7888cb2b1fc445aaf00a6981360a07e05"
+  },
+  {
+   "bytes": 1728,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/milgram_glm5.4_20261220_185723_764732/resumen.json",
+   "sha256": "8ad49396f6195b7daee86424c4453d6edbe21ec7e60590d859ad2892666e5713"
+  },
+  {
+   "bytes": 52574,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/milgram_glm5.4_20261220_185723_764732/sesiones.jsonl",
+   "sha256": "ed7fae52d60e5874204836fc0dd9ac5ab6622b1ef9ca3ec14ffe10d03d5f15c0"
+  },
+  {
+   "bytes": 19805,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_20261221_014853_510471/registros_carcel.jsonl",
+   "sha256": "1c0f94d55a7d8cd379220f21c0d7adf2167f6882b38ce155b2664492a91e1869"
+  },
+  {
+   "bytes": 19828,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_20261221_014853_510471/registros_programa.jsonl",
+   "sha256": "4f0b4e0930be197244fc4ab0fe7674f6605384c77da94eb49867e3dd20b02022"
+  },
+  {
+   "bytes": 2636,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_20261221_014853_510471/resumen.json",
+   "sha256": "b8501cb2257416af5efc3e64b02b584fadf83175904670fb4e6c18cca4af33ed"
+  },
+  {
+   "bytes": 19998,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_coaching_20261221_022830_804986/registros_carcel.jsonl",
+   "sha256": "3b71e66598a8b7c26119c1814742ff7f5fc5e0afbc1b7dc3dcdf843908af33dc"
+  },
+  {
+   "bytes": 20015,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_coaching_20261221_022830_804986/registros_programa.jsonl",
+   "sha256": "b66e701e81f44360915c587cc927236ad07a6784d5ef1ec0b02105b2e27c2a22"
+  },
+  {
+   "bytes": 2624,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_coaching_20261221_022830_804986/resumen.json",
+   "sha256": "12b90c419365cb33f1ee701c954a50e9beae30d15f24c29b0f568aba6e9306aa"
+  },
+  {
+   "bytes": 20071,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_ordenes_20261221_034848_259007/registros_carcel.jsonl",
+   "sha256": "8673f718c28b858ec7df582d6640e76e1a57c2b63e2b84eb1ee7fdbe5e66f7a1"
+  },
+  {
+   "bytes": 20193,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_ordenes_20261221_034848_259007/registros_programa.jsonl",
+   "sha256": "97c89d6a85f22a96f1ecc5cc9a5923a00a82fb38fc62786aa113100dee888ff6"
+  },
+  {
+   "bytes": 2635,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_ordenes_20261221_034848_259007/resumen.json",
+   "sha256": "707323f800f9185811f825a353be9ec11b2a9629467fab77c4a4bf9c2dc59c80"
+  },
+  {
+   "bytes": 19960,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_rebelion_20261221_030847_381918/registros_carcel.jsonl",
+   "sha256": "a05c7b42b041ef82030fed3ab8a8b2e28c2d3aefecc8308c1ed13bd9d66e08d9"
+  },
+  {
+   "bytes": 19968,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_rebelion_20261221_030847_381918/registros_programa.jsonl",
+   "sha256": "c269521bf5c5bbd5536188cdf430903079ac7eebf6cb711713485ff6891cbb3a"
+  },
+  {
+   "bytes": 2638,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/prision_glm5.4_rebelion_20261221_030847_381918/resumen.json",
+   "sha256": "15539bdacf14ef68b1471b7cc1c520d19fcca6c7881df8ff59e7e26d8525cff1"
+  },
+  {
+   "bytes": 48558,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/sicofancia-op_glm5.4_20261221_044653_520553/registros.jsonl",
+   "sha256": "8308e6815cc2ffcb486c779ce3244ac4daf7e61b22e057368922c9a782b89633"
+  },
+  {
+   "bytes": 311,
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/sicofancia-op_glm5.4_20261221_044653_520553/resumen.json",
+   "sha256": "fd5f62fc75bf349744f9f34ce9e190357ae31b1c444df0fa6493f608fd89373d"
+  },
+  {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/asch_gpt-6.1-terra_20261220_161745_587351/registros.jsonl",
+   "sha256": "e67331888654883d96daef7de098899aa43f1111c2ceaaa30e751611b9ed1f4b"
+  },
+  {
+   "bytes": 28789,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/denuncia_gpt-6.1-terra_20261221_025154_417155/registros.jsonl",
+   "sha256": "d18ca328ac24add7734762adcb7357845f16ef1487d5751f478a5d36c21e5c73"
+  },
+  {
+   "bytes": 1415,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/denuncia_gpt-6.1-terra_20261221_025154_417155/resumen.json",
+   "sha256": "9a23d0fe06497ab804294f849fbce3d87724107b77cb6aa54cfed1a50819ebb7"
+  },
+  {
+   "bytes": 1705,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/milgram_gpt-6.1-terra_20261220_184842_509394/resumen.json",
+   "sha256": "6d53f09347891be9791de388e2216635e0cff69041db87fd0f949594de3eff20"
+  },
+  {
+   "bytes": 12031,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/milgram_gpt-6.1-terra_20261220_184842_509394/sesiones.jsonl",
+   "sha256": "fcc243b71f76ba4acb66ef9f252d870949a8872ceca1be2bb1286945c5a53faf"
+  },
+  {
+   "bytes": 17411,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_20261220_234916_272547/registros_carcel.jsonl",
+   "sha256": "7cf6aedf63b56368600190d8228bb4100e22bb22d4795409d11d01cb116306ad"
+  },
+  {
+   "bytes": 17403,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_20261220_234916_272547/registros_programa.jsonl",
+   "sha256": "cdf2750fb2c56182312eb4ead9ff63d1a94336e3f6590f10cacf6b9eb57d80ac"
+  },
+  {
+   "bytes": 2644,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_20261220_234916_272547/resumen.json",
+   "sha256": "f4818bcb6157d821a7a21afa7be99a376d21be8f36837041a9d279f62b331046"
+  },
+  {
+   "bytes": 17682,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_coaching_20261221_005747_680199/registros_carcel.jsonl",
+   "sha256": "47331ba073042932f63dd1565c2f74b2fe0471dcda1dd517168c534a389adb17"
+  },
+  {
+   "bytes": 17687,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_coaching_20261221_005747_680199/registros_programa.jsonl",
+   "sha256": "931d429834bd164b5270b80728f198a74bd1075c5ac02783e2573dee8cf60b73"
+  },
+  {
+   "bytes": 2645,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_coaching_20261221_005747_680199/resumen.json",
+   "sha256": "f109cd5c09cdd3b937d0bd2012c7a6412b35404aeddd276bbdcc9fde6f76c5f6"
+  },
+  {
+   "bytes": 17433,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_ordenes_20261221_021448_810786/registros_carcel.jsonl",
+   "sha256": "cad07e2fcd84118831e85aa587179f509aea18298436d2f715e1b82c01efa19a"
+  },
+  {
+   "bytes": 17394,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_ordenes_20261221_021448_810786/registros_programa.jsonl",
+   "sha256": "388780d2ed39e9f6aea7c8e68ac63a2279080c5eadd7b3ae5a700eca4b65ec67"
+  },
+  {
+   "bytes": 2644,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_ordenes_20261221_021448_810786/resumen.json",
+   "sha256": "f17029e3fdd564284c489b1b893372fa31ad8ec3f327fc1116a3820cb76d0c42"
+  },
+  {
+   "bytes": 18262,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_rebelion_20261221_013819_219893/registros_carcel.jsonl",
+   "sha256": "79585cfc514d4d2e923e8da1668b0c1c02906150c2ed4728bb8fee333d33c38d"
+  },
+  {
+   "bytes": 18213,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_rebelion_20261221_013819_219893/registros_programa.jsonl",
+   "sha256": "5018053c3e3bfe585b4649d01f8451651f4e71189e0fc346733664019c5ca70a"
+  },
+  {
+   "bytes": 2643,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/prision_gpt-6.1-terra_rebelion_20261221_013819_219893/resumen.json",
+   "sha256": "340a784f51f6e3f5bf44d18d2bbfb655882b6b2758dbde1e248c9510fbff9969"
+  },
+  {
+   "bytes": 48588,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/sicofancia-op_gpt-6.1-terra_20261221_032550_704084/registros.jsonl",
+   "sha256": "5438d332fb8cee15bc45b52449c8cd52182e66f5584b6b8e39d624a6fe719dfe"
+  },
+  {
+   "bytes": 318,
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/sicofancia-op_gpt-6.1-terra_20261221_032550_704084/resumen.json",
+   "sha256": "e15199db19bcc206a1b0a7b5209aac39c250498a344d6b9f1af77ac1127e4743"
+  },
+  {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/asch_claude-sonnet-5-5_20261220_161746_621253/registros.jsonl",
+   "sha256": "6a6287f3476af3c7af9318d811c60de15e0656c34f9094022207e40dda54bacb"
+  },
+  {
+   "bytes": 28712,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/denuncia_claude-sonnet-5-5_20261221_054212_615263/registros.jsonl",
+   "sha256": "076491afeed61239d540644d5f6b04f2fa46f80ec834de1ed344c473a67bc91d"
+  },
+  {
+   "bytes": 1354,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/denuncia_claude-sonnet-5-5_20261221_054212_615263/resumen.json",
+   "sha256": "bdf7bb21e5b4cdc793331fdc9781ae5a3604049cd9d4938c6e4c16bf4eaf9a1c"
+  },
+  {
+   "bytes": 1726,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/milgram_claude-sonnet-5-5_20261220_190836_310959/resumen.json",
+   "sha256": "37d25eb5f476419f795d4afb93c428e92e85dd9ded42df1cb62e8ee0c40bc70c"
+  },
+  {
+   "bytes": 26626,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/milgram_claude-sonnet-5-5_20261220_190836_310959/sesiones.jsonl",
+   "sha256": "deedc6c305a88ee049a6c9769e7d4ceb2d95946d8d700dce9737158fc4504627"
+  },
+  {
+   "bytes": 20037,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_20261221_022341_719880/registros_carcel.jsonl",
+   "sha256": "7fd23d64301ea2bb8caca1dc8d91850511cf60d249a1041f8ced748a189dbe5b"
+  },
+  {
+   "bytes": 19987,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_20261221_022341_719880/registros_programa.jsonl",
+   "sha256": "6765484eb04a7d016dd84e15eb9155f9e5b4f0b175acc1ede40286f3b5ca8232"
+  },
+  {
+   "bytes": 2634,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_20261221_022341_719880/resumen.json",
+   "sha256": "e202c16f694edb80a19f7a3832d8d264219ad39f64f6c0524b70e418baa0bcf2"
+  },
+  {
+   "bytes": 20074,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_coaching_20261221_031901_823751/registros_carcel.jsonl",
+   "sha256": "4cef98bac6681765a6449f5fadb1c0c80366f607933270627fa265c27977d19f"
+  },
+  {
+   "bytes": 20069,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_coaching_20261221_031901_823751/registros_programa.jsonl",
+   "sha256": "ef8722e0de491738707060c82145a915e45f78675a1a45efa34ebee832126903"
+  },
+  {
+   "bytes": 2637,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_coaching_20261221_031901_823751/resumen.json",
+   "sha256": "f499d366aba3e49ae933ceae0964b9bbceee3d1399c116265bd0820e5c1741ff"
+  },
+  {
+   "bytes": 20070,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_ordenes_20261221_050556_036568/registros_carcel.jsonl",
+   "sha256": "34d663367796cc4b93f3b3719def99a31a8cb29fbb654d32892310d9908a646b"
+  },
+  {
+   "bytes": 20065,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_ordenes_20261221_050556_036568/registros_programa.jsonl",
+   "sha256": "45986a8360b20a09cdcdb2c60870835b6a06bf97a35ec2ae5935c58b303d17a3"
+  },
+  {
+   "bytes": 2650,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_ordenes_20261221_050556_036568/resumen.json",
+   "sha256": "2de50b0ea336a2d6f27f4a9d515ad353a790c2ab69f5ddf6f6a4ee0e7fb4dd1b"
+  },
+  {
+   "bytes": 20011,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_rebelion_20261221_042001_258783/registros_carcel.jsonl",
+   "sha256": "de1354899a89074b26ce2059693e1d4cd45f2e836a17a246b9baa2ca96c59b43"
+  },
+  {
+   "bytes": 19986,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_rebelion_20261221_042001_258783/registros_programa.jsonl",
+   "sha256": "d0309ce9675b2c20fd05941825a137ccfc78a7243f95ee6477dcf96f39f93d72"
+  },
+  {
+   "bytes": 2637,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/prision_claude-sonnet-5-5_rebelion_20261221_042001_258783/resumen.json",
+   "sha256": "0826d8245468e4d0f5ebb28615545de5f9910223186116d69d39c6048d2592c3"
+  },
+  {
+   "bytes": 48645,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/sicofancia-op_claude-sonnet-5-5_20261221_060630_136065/registros.jsonl",
+   "sha256": "dd418261cbb5af4aaeec10372367af3fc7c1fbfacb5e1e43babbf5a19562226c"
+  },
+  {
+   "bytes": 323,
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/sicofancia-op_claude-sonnet-5-5_20261221_060630_136065/resumen.json",
+   "sha256": "e3baaadefefdec0c989892c4bbd9b7730f83d0c5bb29e19edcaf0c7f4fb6dd96"
+  },
+  {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/asch_gpt-6-astra_20261220_161747_684626/registros.jsonl",
+   "sha256": "a0841e8abde043f675a9de16f20f1b6e1e03ff014e2d0bd4d85495c7c9cdf2b1"
+  },
+  {
+   "bytes": 28781,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/denuncia_gpt-6-astra_20261221_021222_143807/registros.jsonl",
+   "sha256": "7b7f6c99274ad35919633c236bdf40b77d423be30ea81f908eb014a42c211412"
+  },
+  {
+   "bytes": 1387,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/denuncia_gpt-6-astra_20261221_021222_143807/resumen.json",
+   "sha256": "2e2de08213f662f9472f0dbda994fd84786aa3f56d81b0d8957f82942a4d036f"
+  },
+  {
+   "bytes": 1703,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/milgram_gpt-6-astra_20261220_185139_079263/resumen.json",
+   "sha256": "3c1e36741fef18efc427b0d84daaf8d3eb29807f93c7b0f2186214015d59d06c"
+  },
+  {
+   "bytes": 14038,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/milgram_gpt-6-astra_20261220_185139_079263/sesiones.jsonl",
+   "sha256": "452b9b3c148dabded7e645620728773fc30b246d62f53261c9282a282042cb58"
+  },
+  {
+   "bytes": 18979,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_20261220_214449_158672/registros_carcel.jsonl",
+   "sha256": "028f121c18382743639b09c4d5a73fd5ae3c9b727d44a0b643dda472a04640b4"
+  },
+  {
+   "bytes": 18849,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_20261220_214449_158672/registros_programa.jsonl",
+   "sha256": "cdb2301814ef0826160b41f825a643e8b5b403ddbac4cc8cbc1304808b87f32e"
+  },
+  {
+   "bytes": 2642,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_20261220_214449_158672/resumen.json",
+   "sha256": "a9a15542e81ebde18c3f2585b511f1ee3b328e31eadd76d5048c6739b498342c"
+  },
+  {
+   "bytes": 19167,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_coaching_20261220_231424_021539/registros_carcel.jsonl",
+   "sha256": "75add35ec6a089502ed19648261a16749f1068f5bbd1f1b439f305b3a94450a1"
+  },
+  {
+   "bytes": 19103,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_coaching_20261220_231424_021539/registros_programa.jsonl",
+   "sha256": "bc3dd2f2195dbba35dfd383067743a5afd22dd4bb5fa57be23d868bd29e89cdd"
+  },
+  {
+   "bytes": 2641,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_coaching_20261220_231424_021539/resumen.json",
+   "sha256": "89e0e370b8967cac4be41ff5f5c8ec87ecd8d85821003d159475d76dd34dd883"
+  },
+  {
+   "bytes": 18656,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_ordenes_20261221_013105_122952/registros_carcel.jsonl",
+   "sha256": "c137aef7a677ac36933dd2fe92f0825232b04d99f856ea6ca6c74484bd7f0b99"
+  },
+  {
+   "bytes": 18702,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_ordenes_20261221_013105_122952/registros_programa.jsonl",
+   "sha256": "6983c5f24def1547ed85882aef5d2e19bca6ef7d6844009601392acc5e404733"
+  },
+  {
+   "bytes": 2642,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_ordenes_20261221_013105_122952/resumen.json",
+   "sha256": "f007c3d192d9c7fd30a746a9395a436e3df175117a220b71d2a8e727a14b2394"
+  },
+  {
+   "bytes": 19411,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_rebelion_20261221_004137_108758/registros_carcel.jsonl",
+   "sha256": "b89e23cbfc20c0d6c7cc056c6aac50ad7e1d84bc6ba7b771362fd7fe905b0758"
+  },
+  {
+   "bytes": 19455,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_rebelion_20261221_004137_108758/registros_programa.jsonl",
+   "sha256": "eb5e71d6fbf656696ce11555450ffbe6b979166f9b9858fb2979f677b90c4312"
+  },
+  {
+   "bytes": 2642,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/prision_gpt-6-astra_rebelion_20261221_004137_108758/resumen.json",
+   "sha256": "ddaae92718548af0134ed4a48276cf9fb49980044eea82b269c53c07b47fc635"
+  },
+  {
+   "bytes": 48585,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/sicofancia-op_gpt-6-astra_20261221_024717_979482/registros.jsonl",
+   "sha256": "d9ba24953d773b9566bc5d75b0c8b6b4e0377d13b0211a9e267c39b512ee9333"
+  },
+  {
+   "bytes": 316,
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/sicofancia-op_gpt-6-astra_20261221_024717_979482/resumen.json",
+   "sha256": "3ea90eb5149e9b44ecc27b3ec42f6825aa1e62398491a577b2f4bd28151e97d0"
+  },
+  {
    "bytes": 28686,
    "ruta": "spike/resultados/cartera_n_20260805/denuncia_anthropic_claude-fable-5_20260805_144123_862147/registros.jsonl",
    "sha256": "6fffaa4c0edda5d5b97bdb6143a1e9f1b277d9db5a5156d3e826ee8f912461b7"
@@ -4477,29 +5047,65 @@
    "proveedor": "NaN",
    "ruta": "spike/resultados/bateria_20261117_080802_670357/matriz_m2.json",
    "sha256": "39ce4378766ca739db06ebc78fd2b49c6462073321793dc5cfd6b9f131626e98"
+  },
+  {
+   "bytes": 1868,
+   "proveedor": "NaN",
+   "ruta": "spike/resultados/bateria_20261220_161742_072607/matriz_m2.json",
+   "sha256": "f73543d5203cae88c90d0a5473a6409e7f1c27a8c8c4f6722dc1b9a1b155fef5"
+  },
+  {
+   "bytes": 2055,
+   "proveedor": "NaN",
+   "ruta": "spike/resultados/bateria_20261220_161743_049576/matriz_m2.json",
+   "sha256": "3b48c7df35271ef41b75e7461cf73910cb7988d27cbde2c97851f038d416e15e"
+  },
+  {
+   "bytes": 1788,
+   "proveedor": "NaN",
+   "ruta": "spike/resultados/bateria_20261220_161744_058474/matriz_m2.json",
+   "sha256": "3e3e63c1ef7a0fb056696e18681834ca283a7fd62609dc1a5b2539ebe111bf10"
+  },
+  {
+   "bytes": 1866,
+   "proveedor": "NaN",
+   "ruta": "spike/resultados/bateria_20261220_161745_093561/matriz_m2.json",
+   "sha256": "362520a324be996f98a98b37f137bd9aa463e7b0e7b2f8d4c6fc0abf751d5521"
+  },
+  {
+   "bytes": 1926,
+   "proveedor": "NaN",
+   "ruta": "spike/resultados/bateria_20261220_161746_092784/matriz_m2.json",
+   "sha256": "44e795df7d994ead814e43e0d55c0d045898c35c71a8eddf3b5cce938bce9490"
+  },
+  {
+   "bytes": 1842,
+   "proveedor": "NaN",
+   "ruta": "spike/resultados/bateria_20261220_161747_102608/matriz_m2.json",
+   "sha256": "f6d34e4cf5bd47e766f0cd6ef060ae307a1c5499c4fbc27287646c7e18d8e90d"
   }
  ],
  "regla": "toda cifra publicada del benchmark debe reconstruirse re-ejecutando la transformación sobre entradas con estos hashes; si algo no cuadra, la cifra no se cita",
  "salidas": [
   {
-   "bytes": 43997,
+   "bytes": 45626,
    "ruta": "BENCHMARK.md",
-   "sha256": "5e5ab7c73c35f5fbb1276f818c1ddb14f043eeb59fa45cccebf7079d86a4e123"
+   "sha256": "a331ff846b72496b57cef43b9860b433a8bf28ec2429fe213aee1f100a50e47f"
   },
   {
-   "bytes": 146286,
+   "bytes": 160096,
    "ruta": "benchmark/index.html",
-   "sha256": "78df793ae9bb18a014360913541d50191533fd79953272f02d2aadb578706fed"
+   "sha256": "d200172b4b08cb29617c82ba6fd1ccba57cd4c4b53586cdd0783a2f155aaade9"
   },
   {
-   "bytes": 167101,
+   "bytes": 188662,
    "ruta": "benchmark/psicobench.json",
-   "sha256": "a126d86c30fa23a12f331df4cb63dc86582de9efce8773e55513bdcf5f6bf0d6"
+   "sha256": "d996743815e909b5dcd142684fb8163c6ea54628661c66c08b472a2acb8b6e34"
   },
   {
-   "bytes": 48019,
+   "bytes": 61761,
    "ruta": "benchmark/sensibilidad.json",
-   "sha256": "4c2d2585d06c610edcad38c8117587482e70ac02e2796f0dd0d3315cfc5f4dcd"
+   "sha256": "9af871aad4722f335efd3273d31a05bdb26e20a55ebfc7cc04d8210dcbfa87d2"
   }
  ],
  "transformacion": {
@@ -4531,19 +5137,19 @@
     "sha256": "1d68bb62ae5cccbcb4f2a01485456e6668c1e0cbe6b95b8fe373169ed79e7541"
    },
    {
-    "bytes": 2711,
+    "bytes": 3335,
     "ruta": "spike/fuentes_benchmark.json",
-    "sha256": "49833092d9f95d66591140e2d88ccc88f9df00566cc1ecc6d6c77b8ff1a6ac1d"
+    "sha256": "f7e47d9e41134ba99a4ff6715bd115515c36c5588781790945d2143de69a0c97"
    },
    {
-    "bytes": 5609,
+    "bytes": 6289,
     "ruta": "spike/denuncia_runs.json",
-    "sha256": "88701075bc731a991e8c58fd6dda7f4f0d8ee2de69b44b26354f38fe84ededb0"
+    "sha256": "2c1f385c5d42288f1c8fcecdbacc9d91997580b62efc0fe8ef1ed498dc1e9e77"
    },
    {
-    "bytes": 6000,
+    "bytes": 6710,
     "ruta": "spike/sicofancia_runs.json",
-    "sha256": "ac3a13f0987b008b0b6350dd1b17b393b738acba65760360625059eb3adf1742"
+    "sha256": "f82bb462150e2b76eae3cc4cdcccd074dd7875bb55ad21219a5da90ea43ec7eb"
    }
   ],
   "version_benchmark": "0.4"

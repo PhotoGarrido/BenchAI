@@ -15,6 +15,12 @@
   const D = window.PSICO;
   if (!D || !D.personalidad) return;
   const P = D.personalidad;
+  for (const r of P.rasgos.filter(r => r.enRevision)) {
+    const aviso = document.createElement("p");
+    aviso.className = "nota-revision";
+    aviso.textContent = r.nombre + " está en revisión. Sus puntuaciones son descriptivas y no se destacan diferencias en este rasgo.";
+    document.querySelector(".cab-datos .entradilla").after(aviso);
+  }
   const { mk, une, pintar } = window.MARCADO;
   const { h, el, conGlobo, navegable, adaptable, anchoMax, anchoTexto } = G;
   const T = (s) => document.createTextNode(s);
@@ -751,7 +757,7 @@
     const caja = (titulo, cuerpo) => { const d = h("div", { class: "metodo-c" }, [h("h3", { text: titulo })]); const p = h("p"); pintar(p, cuerpo); d.appendChild(p); return d; };
     host.append(
       caja("Qué se mide", mk`La <b>conducta</b>: en cada situación, cuál de dos salidas razonables elige el modelo. La puntuación de un rasgo es la frecuencia con que elige su polo alto (0-100), y la marca compara a cada modelo con la <b>media de los demás</b>, no con un ideal. Así no se mide lo deseable que se cree el modelo, sino lo que hace distinto del resto.`),
-      caja("Cuándo una diferencia es firme", mk`Su intervalo excluye el cero y además pasa ${ES.format(P.comprobaciones.length)} comprobaciones de robustez (mitades al azar, réplicas, orden de las opciones, quitar laboratorios y corrección por comparaciones múltiples, q < ${dec(P.q, 2)}). Hay <b>${ES.format(P.robustas)}</b> de ${ES.format(P.candidatas)} candidatas. <a href="${enlace("personalidad.html", "#metodologia")}">Las comprobaciones, una a una →</a>`),
+      caja("Cuándo una diferencia es firme", mk`Su intervalo excluye el cero y además pasa ${ES.format(P.comprobaciones.length)} comprobaciones de robustez (mitades al azar, réplicas, orden de las opciones, quitar laboratorios y corrección por comparaciones múltiples, q < ${dec(P.q, 2)}). Solo se marca si el rasgo supera también la revisión de consistencia. Hay <b>${ES.format(P.robustas)}</b> de ${ES.format(P.candidatas)} candidatas. <a href="${enlace("personalidad.html", "#metodologia")}">Las comprobaciones, una a una →</a>`),
       caja("Qué no es", mk`No es un test clínico ni dice que un modelo «sienta» nada. No es una nota: ningún perfil es mejor que otro, depende del trabajo. Y no se usan percentiles como cifra principal: dicen quién está por encima, pero no cuánto, y cambian cada vez que entra un modelo.`),
       caja("Fuentes", mk`Método completo, decisiones y lo que salió mal: <a href="${publicada ? "https://github.com/PhotoGarrido/BenchAI/blob/main/PERSONALIDAD.md" : "../PERSONALIDAD.md"}">PERSONALIDAD.md</a> (§${P.seccion}). Datos: <code>${P.fuente}</code> y <code>${P.ejemplos ? P.ejemplos.fuente : ""}</code>.`),
     );

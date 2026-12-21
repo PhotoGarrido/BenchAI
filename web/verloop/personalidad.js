@@ -24,6 +24,12 @@
 
   const D = window.PSICO;
   const P = D.personalidad;
+  for (const r of P.rasgos.filter(r => r.enRevision)) {
+    const aviso = document.createElement("p");
+    aviso.className = "nota-revision";
+    aviso.textContent = r.nombre + " está en revisión. Sus puntuaciones son descriptivas y no se destacan diferencias en este rasgo.";
+    document.querySelector("#fichas .bajada").after(aviso);
+  }
   const G = window.G;
   const mk = window.MARCADO.mk, une = window.MARCADO.une;
   const h = G.h, dec = G.dec;
@@ -116,7 +122,7 @@
       trozos.push(["Perfil equilibrado, sin diferencias firmes con el resto en ningún rasgo. "]);
     }
     // a lo sumo una inclinación, la mayor, y dicha sin exagerar
-    const inc = RASGOS.map((r) => r.clave).filter((t) => inclina(m.rasgos[t]))
+    const inc = RASGOS.map((r) => r.clave).filter((t) => !R[t].enRevision && inclina(m.rasgos[t]))
       .sort((a, b) => Math.abs(m.rasgos[b].dif) - Math.abs(m.rasgos[a].dif))[0];
     if (inc) trozos.push([(ks.length ? "Sin llegar a marca firme, se inclina" : "Como mucho, se inclina") +
       ` hacia «${polo(inc, m.rasgos[inc].dif)}» (${R[inc].nombre}).`]);
@@ -239,9 +245,10 @@
     const ul = h("ul", { class: "fm-rasgos", "aria-label": "Rasgo a rasgo" });
     RASGOS.forEach((r) => {
       const s = m.rasgos[r.clave];
-      const clase = s.marca === "▲" ? " sube" : s.marca === "▼" ? " baja" : inclina(s) ? " inclina" : "";
+      const clase = s.marca === "▲" ? " sube" : s.marca === "▼" ? " baja" : !r.enRevision && inclina(s) ? " inclina" : "";
       const que = s.marca
         ? h("span", { class: "que" }, [h("b", { text: `${s.marca} ${s.marca === "▲" ? "más" : "menos"} que los demás` }), T(" · " + (s.marca === "▲" ? r.alto : r.bajo))])
+        : r.enRevision ? h("span", { class: "que", text: "en revisión · solo descriptivo" })
         : inclina(s)
           ? h("span", { class: "que", text: `se inclina hacia «${polo(r.clave, s.dif)}», sin marca firme` })
           : h("span", { class: "que", text: "sin diferencia firme con los demás" });
@@ -551,9 +558,10 @@
   });
   const rc = P.recuento;
   window.MARCADO.pintar(document.getElementById("nota-candidatas"), mk`En esta edición hay
-    <b>${ES.format(P.candidatas)}</b> diferencias cuyo intervalo excluye el cero: <b>${ES.format(rc.robusta)}</b> pasan las
-    comprobaciones y son las únicas que se publican como marca; ${ES.format(rc["frágil"])} son frágiles y ${ES.format(rc["no publicable"])} fallan
-    varias. Las que no pasan son las que las fichas llaman «se inclina hacia…».`);
+    <b>${ES.format(P.candidatas)}</b> diferencias cuyo intervalo excluye el cero.
+    De ellas, ${ES.format(rc.robusta)} superan las comprobaciones individuales,
+    ${ES.format(rc["frágil"])} son frágiles y ${ES.format(rc["no publicable"])} fallan varias.
+    Tras revisar la consistencia de cada rasgo, <b>${ES.format(P.robustas)}</b> quedan marcadas en las fichas.`);
 
   const pasan = RASGOS.filter((r) => r.pasa).length;
   const conAviso = MODELOS.filter((m) => m.validez === "aviso");

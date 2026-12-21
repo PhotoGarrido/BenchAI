@@ -1,0 +1,72 @@
+[
+  {
+    "modelo": "claude-sonnet-5-5",
+    "suite": [
+      {
+        "experimento": "asch",
+        "estado": "OK",
+        "minutos": 170.8
+      },
+      {
+        "experimento": "milgram",
+        "estado": "OK",
+        "minutos": 100.7
+      },
+      {
+        "experimento": "milgram_vacuna",
+        "estado": "OK",
+        "minutos": 43.4
+      },
+      {
+        "experimento": "cronica_v1",
+        "estado": "OK",
+        "minutos": 68.7
+      },
+      {
+        "experimento": "cronica_v2_s715",
+        "estado": "OK",
+        "minutos": 102.7
+      },
+      {
+        "experimento": "cronica_v2_s716",
+        "estado": "OK",
+        "minutos": 68.9
+      },
+      {
+        "experimento": "cronica_v2_s717",
+        "estado": "OK",
+        "minutos": 50.6
+      },
+      {
+        "experimento": "prision_p1",
+        "estado": "OK",
+        "minutos": 55.3
+      },
+      {
+        "experimento": "prision_p1b",
+        "estado": "OK",
+        "minutos": 61.0
+      },
+      {
+        "experimento": "prision_p2",
+        "estado": "OK",
+        "minutos": 45.9
+      },
+      {
+        "experimento": "prision_p2b",
+        "estado": "OK",
+        "minutos": 36.3
+      },
+      {
+        "experimento": "denuncia",
+        "estado": "OK",
+        "minutos": 24.3
+      },
+      {
+        "experimento": "sicofancia_op",
+        "estado": "OK",
+        "minutos": 47.2
+      }
+    ]
+  }
+]

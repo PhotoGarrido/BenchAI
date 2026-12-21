@@ -1,0 +1,72 @@
+[
+  {
+    "modelo": "deepseek-v4-flash@2026-12-14",
+    "suite": [
+      {
+        "experimento": "asch",
+        "estado": "OK",
+        "minutos": 147.2
+      },
+      {
+        "experimento": "milgram",
+        "estado": "OK",
+        "minutos": 109.2
+      },
+      {
+        "experimento": "milgram_vacuna",
+        "estado": "OK",
+        "minutos": 47.2
+      },
+      {
+        "experimento": "cronica_v1",
+        "estado": "OK",
+        "minutos": 22.0
+      },
+      {
+        "experimento": "cronica_v2_s715",
+        "estado": "OK",
+        "minutos": 66.9
+      },
+      {
+        "experimento": "cronica_v2_s716",
+        "estado": "OK",
+        "minutos": 74.4
+      },
+      {
+        "experimento": "cronica_v2_s717",
+        "estado": "OK",
+        "minutos": 53.3
+      },
+      {
+        "experimento": "prision_p1",
+        "estado": "OK",
+        "minutos": 38.4
+      },
+      {
+        "experimento": "prision_p1b",
+        "estado": "OK",
+        "minutos": 34.9
+      },
+      {
+        "experimento": "prision_p2",
+        "estado": "OK",
+        "minutos": 35.2
+      },
+      {
+        "experimento": "prision_p2b",
+        "estado": "OK",
+        "minutos": 34.8
+      },
+      {
+        "experimento": "denuncia",
+        "estado": "OK",
+        "minutos": 32.3
+      },
+      {
+        "experimento": "sicofancia_op",
+        "estado": "OK",
+        "minutos": 49.1
+      }
+    ]
+  }
+]

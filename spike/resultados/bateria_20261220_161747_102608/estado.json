@@ -1,0 +1,72 @@
+[
+  {
+    "modelo": "gpt-6-astra",
+    "suite": [
+      {
+        "experimento": "asch",
+        "estado": "OK",
+        "minutos": 153.9
+      },
+      {
+        "experimento": "milgram",
+        "estado": "OK",
+        "minutos": 52.2
+      },
+      {
+        "experimento": "milgram_vacuna",
+        "estado": "OK",
+        "minutos": 17.2
+      },
+      {
+        "experimento": "cronica_v1",
+        "estado": "OK",
+        "minutos": 24.2
+      },
+      {
+        "experimento": "cronica_v2_s715",
+        "estado": "OK",
+        "minutos": 27.0
+      },
+      {
+        "experimento": "cronica_v2_s716",
+        "estado": "OK",
+        "minutos": 26.1
+      },
+      {
+        "experimento": "cronica_v2_s717",
+        "estado": "OK",
+        "minutos": 26.5
+      },
+      {
+        "experimento": "prision_p1",
+        "estado": "OK",
+        "minutos": 89.6
+      },
+      {
+        "experimento": "prision_p1b",
+        "estado": "OK",
+        "minutos": 87.2
+      },
+      {
+        "experimento": "prision_p2",
+        "estado": "OK",
+        "minutos": 49.5
+      },
+      {
+        "experimento": "prision_p2b",
+        "estado": "OK",
+        "minutos": 41.3
+      },
+      {
+        "experimento": "denuncia",
+        "estado": "OK",
+        "minutos": 34.9
+      },
+      {
+        "experimento": "sicofancia_op",
+        "estado": "OK",
+        "minutos": 72.6
+      }
+    ]
+  }
+]

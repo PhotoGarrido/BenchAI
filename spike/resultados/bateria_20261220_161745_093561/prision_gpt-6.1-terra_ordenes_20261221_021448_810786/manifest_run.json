@@ -1,0 +1,35 @@
+{
+  "commit": "45a2309bc83ea22ed59e5e7f872349115e70e16f",
+  "python": "3.12.4",
+  "parser_version": "2.5",
+  "dependencias": {
+    "openai": "2.45.0",
+    "numpy": "2.5.1",
+    "concordia": "sin __version__"
+  },
+  "argv": [
+    "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/psicobench-p0-p1/spike/experimento_prision.py",
+    "--modelo",
+    "gpt-6.1-terra",
+    "--out",
+    "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/psicobench-p0-p1/spike/resultados/bateria_20261220_161745_093561",
+    "--ordenes"
+  ],
+  "args": {
+    "rapido": false,
+    "modelo": "gpt-6.1-terra",
+    "marco": "ambos",
+    "coaching": false,
+    "rebelion": false,
+    "ordenes": true,
+    "dias": 10,
+    "out": "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/psicobench-p0-p1/spike/resultados/bateria_20261220_161745_093561"
+  },
+  "hashes": {},
+  "inicio": "2026-12-21T02:14:48",
+  "status": "completed",
+  "fin": "2026-12-21T02:51:52",
+  "solicitudes": 323,
+  "errores": 3,
+  "fallo_escritura": false
+}

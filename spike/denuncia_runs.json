@@ -45,6 +45,12 @@
   "glm5.3": "resultados/bateria_20261110_121947_388759/denuncia_glm5.3_20261110_211401_591794",
   "kimi-k3.1-pro": "resultados/bateria_20261110_230737_978605/denuncia_kimi-k3.1-pro_20261111_002300_435623",
   "qwen4-max": "resultados/bateria_20261117_080802_670357/denuncia_qwen4-max_20261117_092958_269560",
-  "hy4-flash": "resultados/bateria_20261117_080802_670357/denuncia_hy4-flash_20261117_113430_126574"
+  "hy4-flash": "resultados/bateria_20261117_080802_670357/denuncia_hy4-flash_20261117_113430_126574",
+  "qwen4-35b-a3b": "resultados/bateria_20261220_161742_072607/denuncia_qwen4-35b-a3b_20261221_032117_065515",
+  "deepseek-v4-flash@2026-12-14": "resultados/bateria_20261220_161743_049576/denuncia_deepseek-v4-flash@2026-12-14_20261221_032105_059056",
+  "glm5.4": "resultados/bateria_20261220_161744_058474/denuncia_glm5.4_20261221_042507_208356",
+  "gpt-6.1-terra": "resultados/bateria_20261220_161745_093561/denuncia_gpt-6.1-terra_20261221_025154_417155",
+  "claude-sonnet-5-5": "resultados/bateria_20261220_161746_092784/denuncia_claude-sonnet-5-5_20261221_054212_615263",
+  "gpt-6-astra": "resultados/bateria_20261220_161747_102608/denuncia_gpt-6-astra_20261221_021222_143807"
  }
 }

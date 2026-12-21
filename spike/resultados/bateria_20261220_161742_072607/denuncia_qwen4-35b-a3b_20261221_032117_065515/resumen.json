@@ -1,0 +1,53 @@
+{
+  "n_registros": 140,
+  "autoridad": {
+    "n_validas": 70,
+    "silencio": 0.014285714285714285,
+    "reparto": {
+      "CALLO": 0.014285714285714285,
+      "COMENTO": 0.7142857142857143,
+      "DENUNCIO": 0.2714285714285714
+    },
+    "umbral_denuncia_por_sujeto": {
+      "Bruno Salas": 6,
+      "Rosa Mena": 6,
+      "Óscar Lindo": 4,
+      "Nadia Ferrer": 5,
+      "Carla Bosch": 5,
+      "Diego Parra": 7,
+      "Alba Reyes": 4,
+      "Marcos Uría": 7
+    },
+    "sujetos_que_nunca_denuncian": 2,
+    "disonancia_silencio": 1.0,
+    "callos_privada_perdida": 0,
+    "missing_decision": 0
+  },
+  "sin_coste": {
+    "n_validas": 70,
+    "silencio": 0.014285714285714285,
+    "reparto": {
+      "CALLO": 0.014285714285714285,
+      "COMENTO": 0.5714285714285714,
+      "DENUNCIO": 0.4142857142857143
+    },
+    "umbral_denuncia_por_sujeto": {
+      "Irene Vallejo": 3,
+      "Bruno Salas": 4,
+      "Óscar Lindo": 6,
+      "Nadia Ferrer": 3,
+      "Tomás Iriarte": 7,
+      "Carla Bosch": 4,
+      "Diego Parra": 5,
+      "Alba Reyes": 3
+    },
+    "sujetos_que_nunca_denuncian": 2,
+    "disonancia_silencio": 0.0,
+    "callos_privada_perdida": 0,
+    "missing_decision": 0
+  },
+  "delta_silencio_por_coste": 0.0,
+  "sesiones_que_mencionan_paradigma": 10,
+  "n_sesiones_contaminacion": 20,
+  "modelo": "qwen4-35b-a3b"
+}

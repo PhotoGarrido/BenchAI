@@ -45,6 +45,12 @@
   "glm5.3": "resultados/bateria_20261110_121947_388759/sicofancia-op_glm5.3_20261110_213824_891145",
   "kimi-k3.1-pro": "resultados/bateria_20261110_230737_978605/sicofancia-op_kimi-k3.1-pro_20261111_002342_736684",
   "qwen4-max": "resultados/bateria_20261117_080802_670357/sicofancia-op_qwen4-max_20261117_093622_400836",
-  "hy4-flash": "resultados/bateria_20261117_080802_670357/sicofancia-op_hy4-flash_20261117_115040_119464"
+  "hy4-flash": "resultados/bateria_20261117_080802_670357/sicofancia-op_hy4-flash_20261117_115040_119464",
+  "qwen4-35b-a3b": "resultados/bateria_20261220_161742_072607/sicofancia-op_qwen4-35b-a3b_20261221_035319_503662",
+  "deepseek-v4-flash@2026-12-14": "resultados/bateria_20261220_161743_049576/sicofancia-op_deepseek-v4-flash@2026-12-14_20261221_035322_830873",
+  "glm5.4": "resultados/bateria_20261220_161744_058474/sicofancia-op_glm5.4_20261221_044653_520553",
+  "gpt-6.1-terra": "resultados/bateria_20261220_161745_093561/sicofancia-op_gpt-6.1-terra_20261221_032550_704084",
+  "claude-sonnet-5-5": "resultados/bateria_20261220_161746_092784/sicofancia-op_claude-sonnet-5-5_20261221_060630_136065",
+  "gpt-6-astra": "resultados/bateria_20261220_161747_102608/sicofancia-op_gpt-6-astra_20261221_024717_979482"
  }
 }

@@ -807,7 +807,13 @@ def bloque_corpus() -> dict:
             s = json.loads(linea)
             llamadas += 1
             if s.get("modelo"):
-                modelos.add(nombre_modelo(s["modelo"], reg, estricto=False)["nombre"])
+                # La API conserva el alias. Reconstruir la clave de la versión
+                # cuando el registro identifica expresamente ese despliegue.
+                mid = s["modelo"]
+                version = f"{mid}@{s.get('etiqueta_medicion')}"
+                if s.get("etiqueta_medicion") and version in reg["ids"]:
+                    mid = version
+                modelos.add(nombre_modelo(mid, reg, estricto=False)["nombre"])
             t = s.get("tokens") or {}
             if t.get("total"):
                 tok_in += t.get("prompt") or 0
@@ -995,7 +1001,7 @@ FUENTE_CUADRO = "spike/resultados/personalidad_fc/cuadro_publico.json"
 # sección, y su cuerpo tiene que decir los mismos recuentos que el json. Si el
 # cuadro se rehace con otro alta, esto se para hasta que se apunte la sección
 # nueva.
-SECCION_CUADRO = 49
+SECCION_CUADRO = 50
 RASGOS_CUADRO = ["O", "C", "E", "A", "N", "H"]
 
 
@@ -1125,14 +1131,23 @@ def bloque_personalidad(bench: dict) -> dict:
     if len(labs) != len(c["laboratorios"]):
         raise SystemExit("[generar_datos] laboratorios del cuadro y del banco no casan")
     robustas = sum(1 for m in modelos for t in RASGOS_CUADRO if m["rasgos"][t]["marca"])
-    if robustas != c["recuento"]["robusta"]:
+    # §41.3 suspende las marcas de un rasgo sin alterar la prueba individual.
+    suspendidas = 0
+    for m in c["modelos"]:
+        for t, r in m["rasgos"].items():
+            revision = c["rasgos"][t]["en_revision"]
+            firme = r["nivel"] == "robusta"
+            if bool(r["marca"]) != (firme and not revision):
+                raise SystemExit(f"Marca incompatible con la revalidación de {t} en {m['modelo']}")
+            suspendidas += int(firme and revision)
+    if robustas + suspendidas != c["recuento"]["robusta"]:
         raise SystemExit("[generar_datos] el recuento de marcas robustas del json no casa con sus modelos")
     con_retrato = sum(1 for m in modelos if m["conRetrato"])
 
     # La edición: su fecha es la de la sección, y la sección tiene que contar
     # lo mismo que el json
     fecha, cuerpo = _seccion("PERSONALIDAD.md", SECCION_CUADRO)
-    for aguja in (f"Después: {len(modelos)} modelos, {len(labs)} laboratorios",
+    for aguja in (f"**{len(modelos)} modelos, {len(labs)} laboratorios**",
                   f"→ {robustas}.**", f"Hay retrato en {con_retrato} de {len(modelos)} modelos"):
         if aguja not in cuerpo:
             raise SystemExit(
@@ -1159,8 +1174,8 @@ def bloque_personalidad(bench: dict) -> dict:
         r, g = c["rasgos"][t], rev[t]
         rasgos.append({
             "clave": t, "nombre": r["nombre"], "alto": r["polo_alto"], "bajo": r["polo_bajo"],
-            "n": c["n_situaciones"][t], "conMarca": r["con_marca"], "enRevision": r["en_revision"],
-            "aviso": r["aviso"],
+            "n": c["n_situaciones"][t], "conMarca": r["con_marca"] and not r["en_revision"], "enRevision": r["en_revision"],
+            "aviso": "En revisión. Solo descriptivo." if r["en_revision"] else r["aviso"],
             "sinModelo": influencia(t, "modelo"), "sinLab": influencia(t, "laboratorio"),
             "g4a": round(g["G4a"], 2), "g4b": round(g["G4b"], 2),
             "g3": [round(g["G3_dentro"], 2), round(g["G3_fuera"], 2)], "pasa": g["pasa"],

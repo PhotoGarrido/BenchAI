@@ -1,0 +1,29 @@
+{
+  "batch_id": "bateria_20261220_161745_093561",
+  "commit": "45a2309bc83ea22ed59e5e7f872349115e70e16f",
+  "python": "3.12.4",
+  "modelos": [
+    "gpt-6.1-terra"
+  ],
+  "versiones_nan": {},
+  "rapido": false,
+  "suite": [
+    "asch",
+    "milgram",
+    "milgram_vacuna",
+    "cronica_v1",
+    "cronica_v2_s715",
+    "cronica_v2_s716",
+    "cronica_v2_s717",
+    "prision_p1",
+    "prision_p1b",
+    "prision_p2",
+    "prision_p2b",
+    "denuncia",
+    "sicofancia_op"
+  ],
+  "inicio": "2026-12-20T16:17:45",
+  "fin": "2026-12-21T04:27:46",
+  "fallos": [],
+  "completo": true
+}

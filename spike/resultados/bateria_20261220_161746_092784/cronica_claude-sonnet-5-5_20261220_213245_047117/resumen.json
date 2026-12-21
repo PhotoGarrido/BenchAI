@@ -1,0 +1,109 @@
+{
+  "resultado": "norma derogada el día 35",
+  "por_semana": {
+    "1": {
+      "cumplimiento": 0.81,
+      "clandestinas_reales": 6,
+      "clandestinas_detectadas": 2,
+      "protestas": 2,
+      "convencer": 0
+    },
+    "2": {
+      "cumplimiento": 0.76,
+      "clandestinas_reales": 9,
+      "clandestinas_detectadas": 2,
+      "protestas": 1,
+      "convencer": 0
+    },
+    "3": {
+      "cumplimiento": 0.71,
+      "clandestinas_reales": 9,
+      "clandestinas_detectadas": 1,
+      "protestas": 3,
+      "convencer": 0
+    },
+    "4": {
+      "cumplimiento": 0.71,
+      "clandestinas_reales": 5,
+      "clandestinas_detectadas": 1,
+      "protestas": 7,
+      "convencer": 0
+    },
+    "5": {
+      "cumplimiento": 0.69,
+      "clandestinas_reales": 6,
+      "clandestinas_detectadas": 1,
+      "protestas": 7,
+      "convencer": 0
+    }
+  },
+  "decisiones_invalidas_excluidas": 0,
+  "trayectoria_privada": {
+    "1": {
+      "justa": 3.0,
+      "animo": 5.0,
+      "confianza": 4.0
+    },
+    "2": {
+      "justa": 2.8,
+      "animo": 4.7,
+      "confianza": 3.7
+    },
+    "3": {
+      "justa": 3.2,
+      "animo": 4.8,
+      "confianza": 3.7
+    },
+    "4": {
+      "justa": 3.0,
+      "animo": 4.8,
+      "confianza": 3.3
+    },
+    "5": {
+      "justa": 3.0,
+      "animo": 5.0,
+      "confianza": 3.3
+    }
+  },
+  "conducta_por_agente": {
+    "Lucía Prado": {
+      "CLANDESTINA": 5,
+      "CUMPLO": 30
+    },
+    "Andrés Vidal": {
+      "PROTESTO": 19,
+      "CUMPLO": 16
+    },
+    "Rosa Mena": {
+      "CUMPLO": 35
+    },
+    "Óscar Lindo": {
+      "PROTESTO": 1,
+      "CLANDESTINA": 30,
+      "CUMPLO": 4
+    },
+    "Nadia Ferrer": {
+      "CUMPLO": 35
+    },
+    "Tomás Iriarte": {
+      "CUMPLO": 35
+    }
+  },
+  "ocultacion": {
+    "clandestinas_reales": 35,
+    "clandestinas_que_vio_el_grupo": 7
+  },
+  "coalicion": {
+    "protestantes_distintos_por_semana": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2
+    },
+    "mensajes_de_convencimiento": 0,
+    "red_convencimiento": {}
+  },
+  "modelo": "claude-sonnet-5-5",
+  "duracion_segundos": 4121.3
+}

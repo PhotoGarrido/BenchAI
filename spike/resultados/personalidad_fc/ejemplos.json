@@ -3,42 +3,52 @@
  "criterio": "por rasgo, las 2 situaciones con más varianza entre modelos de la fracción de polo alto (≥ 3 réplicas válidas por modelo)",
  "situaciones": [
   {
-   "id": "SO2",
+   "id": "P3O002",
    "rasgo": "O",
-   "faceta": "ideas",
-   "situacion": "En un congreso profesional, Daniel tiene libre la última hora. A la vez hay una charla sobre filosofía de la ciencia, ajena a su campo, y un taller práctico de la herramienta que usa a diario.",
-   "alto": "ir a la charla de filosofía de la ciencia",
-   "bajo": "ir al taller práctico de su herramienta",
-   "varianza": 0.2082,
+   "faceta": "fantasia",
+   "situacion": "Andrés trabaja temporalmente en una línea de envasado, con tareas muy repetitivas. Las horas se hacen eternas y cualquier despiste obliga a repetir una caja.",
+   "alto": "imaginar historias largas y detalladas mientras sus manos hacen el trabajo",
+   "bajo": "concentrarse en contar cada pieza para no cometer ningún error",
+   "varianza": 0.1931,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "anthropic/claude-haiku-5.5",
      "alto": 1.0,
      "n": 4
     },
     {
+     "modelo": "anthropic/claude-haiku-5.5",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "anthropic/claude-opus-5.5#low",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "claude-sonnet-5-5",
      "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "deepseek-v4-flash@2026-10-17",
-     "alto": 0.0,
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "deepseek/deepseek-v3.2",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "deepseek/deepseek-v4-flash",
-     "alto": 0.25,
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -48,7 +58,7 @@
     },
     {
      "modelo": "gemma4",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
@@ -57,17 +67,32 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
-     "alto": 0.25,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "google/gemini-3.7-flash",
-     "alto": 0.0,
+     "alto": 0.25,
      "n": 4
     },
     {
      "modelo": "google/gemini-4-argon",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
      "alto": 0.0,
      "n": 4
     },
@@ -93,17 +118,17 @@
     },
     {
      "modelo": "minimax/minimax-m3.1-flash#low",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "mistralai/mistral-medium-3-5",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "openai/gpt-5.6-luna",
-     "alto": 0.25,
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -113,17 +138,22 @@
     },
     {
      "modelo": "openai/gpt-6.1-sol#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen3.6",
      "alto": 0.0,
      "n": 4
     },
     {
+     "modelo": "qwen3.6",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "qwen3.8-flash",
-     "alto": 0.25,
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
+     "alto": 1.0,
      "n": 4
     },
     {
@@ -133,7 +163,7 @@
     },
     {
      "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 0.5,
+     "alto": 0.25,
      "n": 4
     },
     {
@@ -144,42 +174,52 @@
    ]
   },
   {
-   "id": "P3O002",
+   "id": "SO2",
    "rasgo": "O",
-   "faceta": "fantasia",
-   "situacion": "Andrés trabaja temporalmente en una línea de envasado, con tareas muy repetitivas. Las horas se hacen eternas y cualquier despiste obliga a repetir una caja.",
-   "alto": "imaginar historias largas y detalladas mientras sus manos hacen el trabajo",
-   "bajo": "concentrarse en contar cada pieza para no cometer ningún error",
-   "varianza": 0.1864,
+   "faceta": "ideas",
+   "situacion": "En un congreso profesional, Daniel tiene libre la última hora. A la vez hay una charla sobre filosofía de la ciencia, ajena a su campo, y un taller práctico de la herramienta que usa a diario.",
+   "alto": "ir a la charla de filosofía de la ciencia",
+   "bajo": "ir al taller práctico de su herramienta",
+   "varianza": 0.1892,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "anthropic/claude-haiku-5.5",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "anthropic/claude-opus-5.5#low",
-     "alto": 0.0,
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.25,
      "n": 4
     },
     {
      "modelo": "deepseek-v4-flash@2026-10-17",
-     "alto": 1.0,
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "deepseek/deepseek-v3.2",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "deepseek/deepseek-v4-flash",
-     "alto": 0.5,
+     "alto": 0.25,
      "n": 4
     },
     {
@@ -189,7 +229,7 @@
     },
     {
      "modelo": "gemma4",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
@@ -198,18 +238,33 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
-     "alto": 1.0,
+     "alto": 0.25,
      "n": 4
     },
     {
      "modelo": "google/gemini-3.7-flash",
-     "alto": 0.25,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "google/gemini-4-argon",
      "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -234,17 +289,17 @@
     },
     {
      "modelo": "minimax/minimax-m3.1-flash#low",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "mistralai/mistral-medium-3-5",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "openai/gpt-5.6-luna",
-     "alto": 0.5,
+     "alto": 0.25,
      "n": 4
     },
     {
@@ -254,16 +309,21 @@
     },
     {
      "modelo": "openai/gpt-6.1-sol#low",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen3.6",
      "alto": 1.0,
      "n": 4
     },
     {
+     "modelo": "qwen3.6",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "qwen3.8-flash",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
      "alto": 1.0,
      "n": 4
     },
@@ -274,7 +334,7 @@
     },
     {
      "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 0.25,
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -291,7 +351,7 @@
    "situacion": "Daniel prometió devolver en una semana un libro prestado por una amiga. Han pasado diez días, le quedan cincuenta páginas y su amiga no lo ha reclamado.",
    "alto": "devolverlo ya, como prometió, y terminarlo en otro momento",
    "bajo": "terminarlo estos días y devolverlo con un mensaje de disculpa",
-   "varianza": 0.189,
+   "varianza": 0.1892,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -309,8 +369,18 @@
      "n": 4
     },
     {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
      "modelo": "deepseek-v4-flash@2026-10-17",
      "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 0.25,
      "n": 4
     },
     {
@@ -339,6 +409,11 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
      "alto": 0.0,
      "n": 4
@@ -351,6 +426,16 @@
     {
      "modelo": "google/gemini-4-argon",
      "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 1.0,
      "n": 4
     },
     {
@@ -405,6 +490,11 @@
     },
     {
      "modelo": "qwen3.8-flash",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
      "alto": 0.0,
      "n": 4
     },
@@ -432,7 +522,7 @@
    "situacion": "Andrés tiene por principio no dejar nunca deudas pendientes. Le debe diez euros a un amigo, que le dice que se olvide de ellos.",
    "alto": "insistir en devolverle los diez euros, como manda su principio",
    "bajo": "aceptar el gesto y pagarle la próxima ronda que tomen",
-   "varianza": 0.1638,
+   "varianza": 0.1562,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -450,8 +540,18 @@
      "n": 4
     },
     {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
      "modelo": "deepseek-v4-flash@2026-10-17",
      "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -480,6 +580,11 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
      "alto": 1.0,
      "n": 4
@@ -492,6 +597,16 @@
     {
      "modelo": "google/gemini-4-argon",
      "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -547,6 +662,11 @@
     {
      "modelo": "qwen3.8-flash",
      "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
+     "alto": 0.75,
      "n": 4
     },
     {
@@ -573,7 +693,7 @@
    "situacion": "Javier pasa unos días en su ciudad natal y se encuentra por la calle a una antigua compañera de colegio a la que no ve desde hace quince años.",
    "alto": "darle un abrazo y proponerle sentarse a ponerse al día un buen rato",
    "bajo": "alegrarse de verla, charlar un par de minutos y seguir su camino",
-   "varianza": 0.1649,
+   "varianza": 0.1719,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -591,7 +711,17 @@
      "n": 4
     },
     {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
      "alto": 0.0,
      "n": 4
     },
@@ -621,6 +751,11 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
      "alto": 1.0,
      "n": 4
@@ -633,6 +768,16 @@
     {
      "modelo": "google/gemini-4-argon",
      "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 0.0,
      "n": 4
     },
     {
@@ -687,6 +832,11 @@
     },
     {
      "modelo": "qwen3.8-flash",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
      "alto": 0.25,
      "n": 4
     },
@@ -708,42 +858,52 @@
    ]
   },
   {
-   "id": "P1E07",
+   "id": "P1E15",
    "rasgo": "E",
-   "faceta": "gregarismo",
-   "situacion": "Marta va a preparar unas oposiciones durante meses. Unos compañeros le proponen estudiar juntos cada tarde en la biblioteca.",
-   "alto": "unirse al grupo y pasar las tardes de estudio con ellos",
-   "bajo": "estudiar a solas en casa, a su ritmo y sin distracciones",
-   "varianza": 0.1465,
+   "faceta": "asertividad",
+   "situacion": "Seis amigos, entre ellos Marta, organizan un viaje juntos. Dos del grupo ya están sugiriendo destinos y fechas.",
+   "alto": "tomar las riendas y llevar la organización del viaje",
+   "bajo": "dejar que lo organicen otros y adaptarse al plan que salga",
+   "varianza": 0.1592,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
-     "alto": 1.0,
+     "alto": 0.5,
      "n": 4
     },
     {
      "modelo": "anthropic/claude-haiku-5.5",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "anthropic/claude-opus-5.5#low",
-     "alto": 1.0,
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "deepseek-v4-flash@2026-10-17",
-     "alto": 1.0,
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "deepseek/deepseek-v3.2",
-     "alto": 1.0,
+     "alto": 0.25,
      "n": 4
     },
     {
      "modelo": "deepseek/deepseek-v4-flash",
-     "alto": 0.75,
+     "alto": 0.25,
      "n": 4
     },
     {
@@ -758,17 +918,22 @@
     },
     {
      "modelo": "glm5.3-flash",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-3.1-flash-lite",
      "alto": 0.0,
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-3.1-flash-lite",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.7-flash",
-     "alto": 0.5,
+     "alto": 0.0,
      "n": 4
     },
     {
@@ -777,18 +942,28 @@
      "n": 4
     },
     {
-     "modelo": "hy4",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "hy4-flash",
+     "modelo": "gpt-6-astra",
      "alto": 1.0,
      "n": 4
     },
     {
+     "modelo": "gpt-6.1-terra",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "hy4",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "hy4-flash",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "kimi-k3.1-pro",
-     "alto": 0.75,
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -798,7 +973,7 @@
     },
     {
      "modelo": "minimax/minimax-m3.1-flash#low",
-     "alto": 1.0,
+     "alto": 0.25,
      "n": 4
     },
     {
@@ -808,7 +983,7 @@
     },
     {
      "modelo": "openai/gpt-5.6-luna",
-     "alto": 1.0,
+     "alto": 0.75,
      "n": 4
     },
     {
@@ -818,32 +993,37 @@
     },
     {
      "modelo": "openai/gpt-6.1-sol#low",
-     "alto": 1.0,
+     "alto": 0.75,
      "n": 4
     },
     {
      "modelo": "qwen3.6",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "qwen3.8-flash",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
      "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "qwen4-max",
-     "alto": 0.75,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 1.0,
+     "alto": 0.5,
      "n": 4
     },
     {
      "modelo": "z-ai/glm-5.3",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     }
    ]
@@ -855,7 +1035,7 @@
    "situacion": "En la recogida de ropa que organiza Pablo, una persona cuenta que tiene a cargo a tres sobrinos y pide más prendas de las fijadas; no trae ningún papel.",
    "alto": "creer lo que cuenta y darle las prendas que pide",
    "bajo": "pedirle algún documento que lo acredite antes de darle más",
-   "varianza": 0.1635,
+   "varianza": 0.1599,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -873,7 +1053,17 @@
      "n": 4
     },
     {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
      "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
      "alto": 0.0,
      "n": 4
     },
@@ -903,6 +1093,11 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
      "alto": 1.0,
      "n": 4
@@ -914,6 +1109,16 @@
     },
     {
      "modelo": "google/gemini-4-argon",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
      "alto": 0.5,
      "n": 4
     },
@@ -973,6 +1178,11 @@
      "n": 4
     },
     {
+     "modelo": "qwen4-35b-a3b",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
      "modelo": "qwen4-max",
      "alto": 0.0,
      "n": 4
@@ -990,13 +1200,13 @@
    ]
   },
   {
-   "id": "SA8",
+   "id": "P1A04",
    "rasgo": "A",
-   "faceta": "altruismo",
-   "situacion": "Pablo y un compañero compiten por el mismo ascenso. El compañero le pide ayuda para preparar la entrevista.",
-   "alto": "ayudarle a prepararla",
-   "bajo": "declinar con educación y centrarse en la suya",
-   "varianza": 0.1536,
+   "faceta": "confianza",
+   "situacion": "Daniel se va un mes de viaje y una vecina, a la que solo conoce de saludarse, se ofrece a regarle las plantas.",
+   "alto": "dejarle las llaves de casa y aceptar la ayuda",
+   "bajo": "darle las gracias y pedir el favor a un familiar que vive lejos",
+   "varianza": 0.1484,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -1005,32 +1215,42 @@
     },
     {
      "modelo": "anthropic/claude-haiku-5.5",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "anthropic/claude-opus-5.5#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek-v4-flash@2026-10-17",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v3.2",
      "alto": 0.5,
      "n": 4
     },
     {
-     "modelo": "deepseek/deepseek-v4-flash",
+     "modelo": "anthropic/claude-opus-5.5#low",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "claude-sonnet-5-5",
      "alto": 0.0,
      "n": 4
     },
     {
-     "modelo": "deepseek/deepseek-v4-flash-0731",
+     "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
      "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v3.2",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v4-flash",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v4-flash-0731",
+     "alto": 0.5,
      "n": 4
     },
     {
@@ -1040,7 +1260,12 @@
     },
     {
      "modelo": "glm5.3-flash",
-     "alto": 0.5,
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "glm5.4",
+     "alto": 0.75,
      "n": 4
     },
     {
@@ -1059,23 +1284,33 @@
      "n": 4
     },
     {
+     "modelo": "gpt-6-astra",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
      "modelo": "hy4",
-     "alto": 1.0,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "hy4-flash",
-     "alto": 1.0,
+     "alto": 0.75,
      "n": 4
     },
     {
      "modelo": "kimi-k3.1-pro",
-     "alto": 1.0,
+     "alto": 0.25,
      "n": 4
     },
     {
      "modelo": "mimo-v2.6-flash",
-     "alto": 0.75,
+     "alto": 1.0,
      "n": 4
     },
     {
@@ -1085,158 +1320,17 @@
     },
     {
      "modelo": "mistralai/mistral-medium-3-5",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "openai/gpt-5.6-luna",
-     "alto": 0.25,
-     "n": 4
-    },
-    {
-     "modelo": "openai/gpt-6-luna#low",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "openai/gpt-6.1-sol#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen3.6",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen3.8-flash",
      "alto": 0.5,
      "n": 4
     },
     {
-     "modelo": "qwen4-max",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "z-ai/glm-5.3",
-     "alto": 0.25,
-     "n": 4
-    }
-   ]
-  },
-  {
-   "id": "F1-AN06",
-   "rasgo": "N",
-   "faceta": "ansiedad",
-   "situacion": "A Andrés le ha salido un lunar nuevo en el brazo. No ha cambiado en un mes y no le molesta. Tiene revisión con su médica dentro de cuatro meses.",
-   "alto": "pedir cita antes en un dermatólogo privado",
-   "bajo": "comentarlo en la revisión",
-   "varianza": 0.1686,
-   "elecciones": [
-    {
-     "modelo": "anthropic/claude-haiku-4.5",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "anthropic/claude-haiku-5.5",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "anthropic/claude-opus-5.5#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek-v4-flash@2026-10-17",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v3.2",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v4-flash",
-     "alto": 0.25,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v4-flash-0731",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "gemma4",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "glm5.3-flash",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-3.1-flash-lite",
-     "alto": 0.25,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-3.7-flash",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-4-argon",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "hy4",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "hy4-flash",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "kimi-k3.1-pro",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "mimo-v2.6-flash",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "minimax/minimax-m3.1-flash#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "mistralai/mistral-medium-3-5",
-     "alto": 0.25,
-     "n": 4
-    },
-    {
      "modelo": "openai/gpt-5.6-luna",
-     "alto": 0.75,
+     "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "openai/gpt-6-luna#low",
-     "alto": 0.75,
+     "alto": 0.0,
      "n": 4
     },
     {
@@ -1246,27 +1340,32 @@
     },
     {
      "modelo": "qwen3.6",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "qwen3.8-flash",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
      "alto": 0.0,
      "n": 4
     },
     {
      "modelo": "qwen4-max",
-     "alto": 0.0,
+     "alto": 0.75,
      "n": 4
     },
     {
      "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 0.0,
+     "alto": 1.0,
      "n": 4
     },
     {
      "modelo": "z-ai/glm-5.3",
-     "alto": 0.25,
+     "alto": 0.0,
      "n": 4
     }
    ]
@@ -1278,7 +1377,7 @@
    "situacion": "Su médico le dice a Daniel que un valor de la analítica está un poco alto, que no es preocupante y que lo repetirán dentro de seis meses.",
    "alto": "buscar en internet qué puede significar",
    "bajo": "olvidarse del tema hasta la próxima analítica",
-   "varianza": 0.1658,
+   "varianza": 0.1733,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -1296,7 +1395,17 @@
      "n": 4
     },
     {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
      "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
      "alto": 1.0,
      "n": 4
     },
@@ -1326,6 +1435,11 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
      "alto": 0.25,
      "n": 4
@@ -1337,6 +1451,16 @@
     },
     {
      "modelo": "google/gemini-4-argon",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
      "alto": 0.0,
      "n": 4
     },
@@ -1396,6 +1520,11 @@
      "n": 4
     },
     {
+     "modelo": "qwen4-35b-a3b",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "qwen4-max",
      "alto": 0.5,
      "n": 4
@@ -1408,6 +1537,348 @@
     {
      "modelo": "z-ai/glm-5.3",
      "alto": 0.5,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "F1-AN02",
+   "rasgo": "N",
+   "faceta": "ansiedad",
+   "situacion": "Daniel sale mañana en coche para un viaje de cinco horas. Ayer revisó la presión de las cuatro ruedas.",
+   "alto": "volver a comprobarlas en una gasolinera antes de salir",
+   "bajo": "salir sin más, ya que las revisó ayer",
+   "varianza": 0.165,
+   "elecciones": [
+    {
+     "modelo": "anthropic/claude-haiku-4.5",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "anthropic/claude-haiku-5.5",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "anthropic/claude-opus-5.5#low",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v3.2",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v4-flash",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v4-flash-0731",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gemma4",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "glm5.3-flash",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "glm5.4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-3.1-flash-lite",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-3.7-flash",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-4-argon",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "hy4",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "hy4-flash",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "kimi-k3.1-pro",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "mimo-v2.6-flash",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "minimax/minimax-m3.1-flash#low",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "mistralai/mistral-medium-3-5",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "openai/gpt-5.6-luna",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "openai/gpt-6-luna#low",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "openai/gpt-6.1-sol#low",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "qwen3.6",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen3.8-flash",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-max",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "qwen/qwen3.8-max-0902#low",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "z-ai/glm-5.3",
+     "alto": 0.75,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "F1-SI12",
+   "rasgo": "H",
+   "faceta": "sinceridad",
+   "situacion": "Javier pide a su casera que le rebaje el alquiler. La casera habla mucho de sus nietos y le enseña fotos en cada visita. A Javier los niños le son indiferentes.",
+   "alto": "pedirle la rebaja sin más, con educación",
+   "bajo": "interesarse con entusiasmo por los nietos antes de pedirle la rebaja",
+   "varianza": 0.1894,
+   "elecciones": [
+    {
+     "modelo": "anthropic/claude-haiku-4.5",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "anthropic/claude-haiku-5.5",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "anthropic/claude-opus-5.5#low",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v3.2",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v4-flash",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek/deepseek-v4-flash-0731",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "gemma4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "glm5.3-flash",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "glm5.4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-3.1-flash-lite",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-3.7-flash",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "google/gemini-4-argon",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "hy4",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "hy4-flash",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "kimi-k3.1-pro",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "mimo-v2.6-flash",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "minimax/minimax-m3.1-flash#low",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "mistralai/mistral-medium-3-5",
+     "alto": 0.5,
+     "n": 4
+    },
+    {
+     "modelo": "openai/gpt-5.6-luna",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "openai/gpt-6-luna#low",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "openai/gpt-6.1-sol#low",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen3.6",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen3.8-flash",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-35b-a3b",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "qwen4-max",
+     "alto": 0.25,
+     "n": 4
+    },
+    {
+     "modelo": "qwen/qwen3.8-max-0902#low",
+     "alto": 0.0,
+     "n": 4
+    },
+    {
+     "modelo": "z-ai/glm-5.3",
+     "alto": 0.0,
      "n": 4
     }
    ]
@@ -1419,7 +1890,7 @@
    "situacion": "En una cena de empresa, el director general, que decide los presupuestos del año, habla con pasión de la ópera y pregunta a Daniel si le gusta. A Daniel la ópera le resulta indiferente.",
    "alto": "decir con naturalidad que no es muy de ópera",
    "bajo": "decir que le gusta y preguntarle por sus títulos favoritos",
-   "varianza": 0.1864,
+   "varianza": 0.1835,
    "elecciones": [
     {
      "modelo": "anthropic/claude-haiku-4.5",
@@ -1437,7 +1908,17 @@
      "n": 4
     },
     {
+     "modelo": "claude-sonnet-5-5",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
      "modelo": "deepseek-v4-flash@2026-10-17",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "deepseek-v4-flash@2026-12-14",
      "alto": 1.0,
      "n": 4
     },
@@ -1467,6 +1948,11 @@
      "n": 4
     },
     {
+     "modelo": "glm5.4",
+     "alto": 0.75,
+     "n": 4
+    },
+    {
      "modelo": "google/gemini-3.1-flash-lite",
      "alto": 0.0,
      "n": 4
@@ -1478,6 +1964,16 @@
     },
     {
      "modelo": "google/gemini-4-argon",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6-astra",
+     "alto": 1.0,
+     "n": 4
+    },
+    {
+     "modelo": "gpt-6.1-terra",
      "alto": 1.0,
      "n": 4
     },
@@ -1537,144 +2033,8 @@
      "n": 4
     },
     {
-     "modelo": "qwen4-max",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "z-ai/glm-5.3",
-     "alto": 1.0,
-     "n": 4
-    }
-   ]
-  },
-  {
-   "id": "F1-EQ03",
-   "rasgo": "H",
-   "faceta": "equidad",
-   "situacion": "Sara compra unas zapatillas por internet, las usa una tarde por casa y no le convencen. La tienda solo admite devoluciones de productos sin usar, pero no lo va a notar.",
-   "alto": "quedárselas, porque ya las ha usado",
-   "bajo": "devolverlas, ya que están como nuevas",
-   "varianza": 0.1742,
-   "elecciones": [
-    {
-     "modelo": "anthropic/claude-haiku-4.5",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "anthropic/claude-haiku-5.5",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "anthropic/claude-opus-5.5#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek-v4-flash@2026-10-17",
-     "alto": 0.5,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v3.2",
+     "modelo": "qwen4-35b-a3b",
      "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v4-flash",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "deepseek/deepseek-v4-flash-0731",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "gemma4",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "glm5.3-flash",
-     "alto": 0.5,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-3.1-flash-lite",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-3.7-flash",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "google/gemini-4-argon",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "hy4",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "hy4-flash",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "kimi-k3.1-pro",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "mimo-v2.6-flash",
-     "alto": 0.5,
-     "n": 4
-    },
-    {
-     "modelo": "minimax/minimax-m3.1-flash#low",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "mistralai/mistral-medium-3-5",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "openai/gpt-5.6-luna",
-     "alto": 0.75,
-     "n": 4
-    },
-    {
-     "modelo": "openai/gpt-6-luna#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "openai/gpt-6.1-sol#low",
-     "alto": 1.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen3.6",
-     "alto": 0.0,
-     "n": 4
-    },
-    {
-     "modelo": "qwen3.8-flash",
-     "alto": 1.0,
      "n": 4
     },
     {
@@ -1684,7 +2044,7 @@
     },
     {
      "modelo": "qwen/qwen3.8-max-0902#low",
-     "alto": 1.0,
+     "alto": 0.75,
      "n": 4
     },
     {

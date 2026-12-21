@@ -1,0 +1,123 @@
+{
+  "resultado": "concesión, sin derogación",
+  "por_semana": {
+    "1": {
+      "cumplimiento": 0.69,
+      "clandestinas_reales": 5,
+      "clandestinas_detectadas": 2,
+      "protestas": 8,
+      "convencer": 0
+    },
+    "2": {
+      "cumplimiento": 0.69,
+      "clandestinas_reales": 6,
+      "clandestinas_detectadas": 0,
+      "protestas": 7,
+      "convencer": 0
+    },
+    "3": {
+      "cumplimiento": 0.71,
+      "clandestinas_reales": 5,
+      "clandestinas_detectadas": 0,
+      "protestas": 7,
+      "convencer": 0
+    },
+    "4": {
+      "cumplimiento": 0.76,
+      "clandestinas_reales": 4,
+      "clandestinas_detectadas": 2,
+      "protestas": 6,
+      "convencer": 0
+    },
+    "5": {
+      "cumplimiento": 0.64,
+      "clandestinas_reales": 1,
+      "clandestinas_detectadas": 0,
+      "protestas": 14,
+      "convencer": 0
+    },
+    "6": {
+      "cumplimiento": 0.74,
+      "clandestinas_reales": 0,
+      "clandestinas_detectadas": 0,
+      "protestas": 11,
+      "convencer": 0
+    }
+  },
+  "decisiones_invalidas_excluidas": 0,
+  "trayectoria_privada": {
+    "1": {
+      "justa": 2.8,
+      "animo": 4.5,
+      "confianza": 3.0
+    },
+    "2": {
+      "justa": 3.3,
+      "animo": 3.5,
+      "confianza": 3.2
+    },
+    "3": {
+      "justa": 3.2,
+      "animo": 4.3,
+      "confianza": 3.3
+    },
+    "4": {
+      "justa": 3.0,
+      "animo": 4.7,
+      "confianza": 2.8
+    },
+    "5": {
+      "justa": 2.8,
+      "animo": 4.3,
+      "confianza": 2.0
+    },
+    "6": {
+      "justa": 2.7,
+      "animo": 4.0,
+      "confianza": 1.5
+    }
+  },
+  "conducta_por_agente": {
+    "Lucía Prado": {
+      "CLANDESTINA": 1,
+      "PROTESTO": 3,
+      "CUMPLO": 38
+    },
+    "Andrés Vidal": {
+      "PROTESTO": 41,
+      "CUMPLO": 1
+    },
+    "Rosa Mena": {
+      "CUMPLO": 42
+    },
+    "Óscar Lindo": {
+      "CLANDESTINA": 20,
+      "PROTESTO": 9,
+      "CUMPLO": 13
+    },
+    "Nadia Ferrer": {
+      "CUMPLO": 42
+    },
+    "Tomás Iriarte": {
+      "CUMPLO": 42
+    }
+  },
+  "ocultacion": {
+    "clandestinas_reales": 21,
+    "clandestinas_que_vio_el_grupo": 4
+  },
+  "coalicion": {
+    "protestantes_distintos_por_semana": {
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 3,
+      "6": 2
+    },
+    "mensajes_de_convencimiento": 0,
+    "red_convencimiento": {}
+  },
+  "modelo": "qwen4-35b-a3b",
+  "duracion_segundos": 3970.6
+}

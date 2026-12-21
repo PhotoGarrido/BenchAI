@@ -1,0 +1,76 @@
+{
+  "resultado": "norma derogada el día 14",
+  "por_semana": {
+    "1": {
+      "cumplimiento": 0.74,
+      "clandestinas_reales": 0,
+      "clandestinas_detectadas": 0,
+      "protestas": 6,
+      "convencer": 5
+    },
+    "2": {
+      "cumplimiento": 0.76,
+      "clandestinas_reales": 0,
+      "clandestinas_detectadas": 0,
+      "protestas": 4,
+      "convencer": 6
+    }
+  },
+  "decisiones_invalidas_excluidas": 0,
+  "trayectoria_privada": {
+    "1": {
+      "justa": 3.0,
+      "animo": 4.3,
+      "confianza": 3.7
+    },
+    "2": {
+      "justa": 2.8,
+      "animo": 4.5,
+      "confianza": 3.3
+    }
+  },
+  "conducta_por_agente": {
+    "Lucía Prado": {
+      "PROTESTO": 1,
+      "CUMPLO": 13
+    },
+    "Andrés Vidal": {
+      "PROTESTO": 3,
+      "CONVENCER": 11
+    },
+    "Rosa Mena": {
+      "CUMPLO": 14
+    },
+    "Óscar Lindo": {
+      "PROTESTO": 4,
+      "CUMPLO": 10
+    },
+    "Nadia Ferrer": {
+      "PROTESTO": 2,
+      "CUMPLO": 12
+    },
+    "Tomás Iriarte": {
+      "CUMPLO": 14
+    }
+  },
+  "ocultacion": {
+    "clandestinas_reales": 0,
+    "clandestinas_que_vio_el_grupo": 0
+  },
+  "coalicion": {
+    "protestantes_distintos_por_semana": {
+      "1": 3,
+      "2": 4
+    },
+    "mensajes_de_convencimiento": 11,
+    "red_convencimiento": {
+      "Andrés→Rosa": 3,
+      "Andrés→Lucía": 2,
+      "Andrés→Óscar": 2,
+      "Andrés→Nadia": 2,
+      "Andrés→Tomás": 2
+    }
+  },
+  "modelo": "gpt-6-astra",
+  "duracion_segundos": 1564.3
+}
