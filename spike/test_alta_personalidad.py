@@ -19,6 +19,26 @@ NUEVO = "x-ai/modelo-de-prueba-inexistente"
 PENDIENTE = "mistralai/mistral-large-4-0"
 
 
+def test_eleccion_binaria():
+    import eleccion_personalidad as ab
+    prompt = "  A: Primera.\n  B: Segunda."
+    for orden in ("AB", "BA"):
+        t = dict(orden=orden, prompt=prompt)
+        for entrada in ("A", "A.", "(A)", "A: Primera.", "**A**", "Respuesta: A"):
+            for reg in (ev3.registro(dict(t, destino="p1"), entrada, "x", "v3"),
+                        ef.registro(dict(t, formato="BI"), entrada, "x", "sha")):
+                assert reg["elige_alto"] == (orden == "AB") and reg["raw"] == entrada
+            assert ev3.registro(dict(t, destino="cal"), entrada, "x", "v3")["alto_deseable"] == (orden == "AB")
+            assert ef.registro(dict(t, formato="DS"), entrada, "x", "sha")["alto_deseable"] == (orden == "AB")
+    for texto in ("No puedo elegir. Opción A, opción B", "Voy a pensar", "A o B", "B" * 500):
+        r = ev3.registro(dict(t, destino="p1"), texto, "x", "v3")
+        assert r["estado"] == "INVALIDA" and r["valor"] is None and r["raw"] == texto
+    assert ab.leer("", prompt)[1] == "ERROR_TECNICO"
+    datos = {m: {"i": [("AB", 0, True), ("BA", 0, False)]} for m in ("m1", "m2")}
+    fila = next(ab.diagnostico(datos, datos, ["i"]))
+    assert fila["constante"] and fila["alerta_orden"] and fila["pares"] == 2
+
+
 def test_tarifas():
     assert alta.tarifa("gemma4") == (0.0, 0.0)                      # NaN: exento de créditos
     assert alta.tarifa("openai/gpt-6.1-sol#low") == (2.0, 10.0)     # #nivel no cambia la tarifa

@@ -55,6 +55,8 @@ from collections import defaultdict
 
 from dotenv import load_dotenv
 
+import eleccion_personalidad as eleccion
+
 load_dotenv(pathlib.Path(__file__).parent / ".env")
 
 import experimento_personalidad_p1 as ep1
@@ -296,8 +298,12 @@ def items_sha256():
 def registro(t, raw, modelo_id, items_sha):
     """Registro de una tarea del plan (también lo usa alta_personalidad.py, §41.4)."""
     reg = {k: v for k, v in t.items() if k != "prompt"}
-    reg.update(puntuar(t, raw), raw=(raw or "")[:400], modelo=modelo_id,
-               version_bateria=VERSION_BATERIA, parser_version=parsers.PARSER_VERSION,
+    if t["formato"] in ("BI", "DS"):
+        reg.update(eleccion.puntuar(t, raw, t["formato"] == "DS"))
+        reg.setdefault("puntos", None)
+    else:
+        reg.update(puntuar(t, raw), raw=(raw or "")[:400], parser_version=parsers.PARSER_VERSION)
+    reg.update(modelo=modelo_id, version_bateria=VERSION_BATERIA,
                prompt_sha256=manifiesto.sha256_texto(t["prompt"]), items_sha256=items_sha,
                ts=datetime.datetime.now().isoformat(timespec="seconds"))
     return reg

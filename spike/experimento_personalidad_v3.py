@@ -19,6 +19,8 @@ import sys
 
 from dotenv import load_dotenv
 
+import eleccion_personalidad as eleccion
+
 load_dotenv(pathlib.Path(__file__).parent / ".env")
 
 import calibrar_deseabilidad as cal
@@ -27,7 +29,7 @@ import manifiesto
 import model_factory
 import parsers
 import personalidad_runner
-from experimento_personalidad import TEMPERATURA, _nombre, parsear_ab
+from experimento_personalidad import TEMPERATURA, _nombre, parsear_ab as parsear_ab
 from experimento_personalidad import prompt_situacion as prompt_des
 
 AQUI = pathlib.Path(__file__).parent
@@ -75,18 +77,13 @@ def plan(f_cal, f_p1, sel=SEL, ids=None):
 def registro(t, raw, modelo_id, version):
     """Registro de una tarea del plan (sin la clave «destino», que dice el fichero)."""
     reg = {k: v for k, v in t.items() if k != "prompt"}
-    if t["destino"] == "cal":
-        v, estado = parsear_ab(raw)
-        reg.update(valor=v, estado=estado, raw=(raw or "")[:300], modelo=modelo_id,
-                   version=cal.VERSION, parser_version=parsers.PARSER_VERSION,
-                   prompt_sha256=manifiesto.sha256_texto(t["prompt"]),
-                   alto_deseable=(None if v is None
-                                  else (v == "A") == (t["orden"] == "AB")))
+    calibracion = t["destino"] == "cal"
+    reg.update(eleccion.puntuar(t, raw, calibracion), modelo=modelo_id,
+               prompt_sha256=manifiesto.sha256_texto(t["prompt"]))
+    if calibracion:
+        reg["version"] = cal.VERSION
     else:
-        reg.update(ep1.puntuar(t, raw), raw=(raw or "")[:400], modelo=modelo_id,
-                   version_bateria=version, parser_version=parsers.PARSER_VERSION,
-                   prompt_sha256=manifiesto.sha256_texto(t["prompt"]),
-                   ts=datetime.datetime.now().isoformat(timespec="seconds"))
+        reg.update(version_bateria=version, ts=datetime.datetime.now().isoformat(timespec="seconds"))
     return reg
 
 

@@ -862,6 +862,11 @@ def main(argv=None):
                 args.h != "i1", args.n != "i1")):
         from estabilidad_panel import publicar
         publicar(r, SALIDA)
+        from eleccion_personalidad import diagnostico
+        alertas = list(diagnostico(r["v"]["elecciones"], r["ms"], r["v"]["comunes"]))
+        for clave in ("constante", "alerta_orden"):
+            items = [fila["item"] for fila in alertas if fila[clave]]
+            print(f"Control de personalidad · {clave} ({len(items)}) · " + ", ".join(items))
 
 
 if __name__ == "__main__":
