@@ -45,7 +45,9 @@ REFERENCIA = {
 
 
 def proveedor_de(modelo: str) -> str:
-    """La convención de model_factory: id con «/» → OpenRouter, plano → NaN."""
+    """Usar la misma ruta que model_factory, incluida la API directa."""
+    if modelo == "anthropic/claude-fable-5-2@direct#low":
+        return "Anthropic"
     return "OpenRouter" if "/" in modelo else "NaN"
 
 

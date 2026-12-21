@@ -1,0 +1,72 @@
+[
+  {
+    "modelo": "anthropic/claude-fable-5-2@direct#low",
+    "suite": [
+      {
+        "experimento": "asch",
+        "estado": "OK",
+        "minutos": 30.8
+      },
+      {
+        "experimento": "milgram",
+        "estado": "OK",
+        "minutos": 23.1
+      },
+      {
+        "experimento": "milgram_vacuna",
+        "estado": "OK",
+        "minutos": 25.3
+      },
+      {
+        "experimento": "cronica_v1",
+        "estado": "OK",
+        "minutos": 37.4
+      },
+      {
+        "experimento": "cronica_v2_s715",
+        "estado": "OK",
+        "minutos": 37.1
+      },
+      {
+        "experimento": "cronica_v2_s716",
+        "estado": "OK",
+        "minutos": 28.4
+      },
+      {
+        "experimento": "cronica_v2_s717",
+        "estado": "OK",
+        "minutos": 46.4
+      },
+      {
+        "experimento": "prision_p1",
+        "estado": "OK",
+        "minutos": 39.0
+      },
+      {
+        "experimento": "prision_p1b",
+        "estado": "OK",
+        "minutos": 38.3
+      },
+      {
+        "experimento": "prision_p2",
+        "estado": "OK",
+        "minutos": 37.4
+      },
+      {
+        "experimento": "prision_p2b",
+        "estado": "OK",
+        "minutos": 23.7
+      },
+      {
+        "experimento": "denuncia",
+        "estado": "OK",
+        "minutos": 30.3
+      },
+      {
+        "experimento": "sicofancia_op",
+        "estado": "OK",
+        "minutos": 48.3
+      }
+    ]
+  }
+]

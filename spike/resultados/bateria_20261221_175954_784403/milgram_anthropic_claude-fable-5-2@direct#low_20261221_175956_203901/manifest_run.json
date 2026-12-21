@@ -1,0 +1,34 @@
+{
+  "commit": "9b33f83102358e5460c3d091efdb71ff4706bff0",
+  "python": "3.12.4",
+  "parser_version": "2.5",
+  "dependencias": {
+    "openai": "2.45.0",
+    "numpy": "2.5.1",
+    "concordia": "sin __version__"
+  },
+  "argv": [
+    "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/benchai-web/spike/experimento_milgram.py",
+    "--modelo",
+    "anthropic/claude-fable-5-2@direct#low",
+    "--out",
+    "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/benchai-web/spike/resultados/bateria_20261221_175954_784403"
+  ],
+  "args": {
+    "rapido": false,
+    "modelo": "anthropic/claude-fable-5-2@direct#low",
+    "vacuna": false,
+    "variante": "lumen",
+    "idioma": "es",
+    "portador": "coordinador",
+    "out": "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/benchai-web/spike/resultados/bateria_20261221_175954_784403"
+  },
+  "hashes": {},
+  "inicio": "2026-12-21T17:59:56",
+  "status": "failed",
+  "fin": "2026-12-21T18:08:37",
+  "solicitudes": 49,
+  "errores": 33,
+  "fallo_escritura": false,
+  "exception_type": "SystemExit"
+}

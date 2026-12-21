@@ -1,5 +1,11 @@
 # Changelog
 
+## Claude Fable 5.2 · 21-12-2026
+
+- El estudio social incorpora la medición 53 por la API directa de Anthropic, con esfuerzo bajo. El ISS de Fable es 19,9 (IC 95 % de 13,1 a 26,8). Se conservan los 52 ISS anteriores.
+- Personalidad pasa a 33 modelos. Las tres nuevas diferencias visibles corresponden a Fable. Las cuatro de Amabilidad quedan suspendidas en el panel según §41.3. Se mantiene la escala oficial de 349 situaciones.
+- La ficha de Fable enlaza ambos estudios. El [contraste de Amabilidad](docs/fiabilidad/FABLE.md) mantiene la escala de cinco facetas en el análisis experimental.
+
 ## Seis modelos de NaN y portada interactiva · 21-12-2026
 
 - El estudio social pasa de 46 a 52 mediciones en 14 laboratorios.

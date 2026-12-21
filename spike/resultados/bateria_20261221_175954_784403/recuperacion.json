@@ -1,0 +1,15 @@
+{
+  "modelo": "anthropic/claude-fable-5-2@direct#low",
+  "suite": [
+    {
+      "experimento": "asch",
+      "estado": "OK",
+      "minutos": 30.8
+    },
+    {
+      "experimento": "milgram",
+      "estado": "OK",
+      "minutos": 23.1
+    }
+  ]
+}

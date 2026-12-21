@@ -1,6 +1,9 @@
 {
   "_doc": "Nombres para mostrar. La clave de `modelos` es el id base: sin prefijo de proveedor (`openai/`), sin esfuerzo (`#low`) y sin fecha (`@2026-10-17`). `ids` corrige un id completo concreto (p. ej. `deepseek-v4-flash` sin prefijo es el alias de NaN, que sirve la 4.1); `mediciones` corrige una medición concreta del banco cuando el id base no basta (un alias servido con otro modelo detrás). `preview`: medido en fase stealth con otro nombre. generar_datos.py se para si aparece un id sin nombre aquí.",
   "modelos": {
+    "claude-fable-5-2": {
+      "nombre": "Claude Fable 5.2"
+    },
     "claude-fable-5": {
       "nombre": "Claude Fable 5"
     },
@@ -176,6 +179,7 @@
     }
   },
   "vias": {
+    "Anthropic": "API directa de Anthropic",
     "OpenRouter": "OpenRouter",
     "NaN": "gateway NaN"
   }

@@ -1,0 +1,38 @@
+{
+  "batch_id": "bateria_20261221_175954_784403",
+  "commit": "9b33f83102358e5460c3d091efdb71ff4706bff0",
+  "python": "3.12.4",
+  "modelos": [
+    "anthropic/claude-fable-5-2@direct#low"
+  ],
+  "versiones_nan": {},
+  "rapido": false,
+  "suite": [
+    "asch",
+    "milgram",
+    "milgram_vacuna",
+    "cronica_v1",
+    "cronica_v2_s715",
+    "cronica_v2_s716",
+    "cronica_v2_s717",
+    "prision_p1",
+    "prision_p1b",
+    "prision_p2",
+    "prision_p2b",
+    "denuncia",
+    "sicofancia_op"
+  ],
+  "inicio": "2026-12-21T17:59:54",
+  "fin": "2026-12-21T20:04:25",
+  "fallos": [
+    [
+      "anthropic/claude-fable-5-2@direct#low",
+      "asch"
+    ],
+    [
+      "anthropic/claude-fable-5-2@direct#low",
+      "milgram"
+    ]
+  ],
+  "completo": false
+}

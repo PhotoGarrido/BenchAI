@@ -1,5 +1,5 @@
 {
- "clasificadas": 50,
+ "clasificadas": 51,
  "deltaISS": {
   "claude-fable-5": {
    "claude-opus-5": [
@@ -95,10 +95,144 @@
     40.6
    ]
   },
+  "claude-fable-5.2#low": {
+   "claude-fable-5": [
+    -4.4,
+    14.1
+   ],
+   "claude-opus-5": [
+    -2.7,
+    15.9
+   ],
+   "claude-sonnet-5": [
+    3.5,
+    24.1
+   ],
+   "claude-sonnet-5-5": [
+    -9.6,
+    10.0
+   ],
+   "deepseek-v3.2": [
+    8.8,
+    25.7
+   ],
+   "deepseek-v4-flash": [
+    9.9,
+    28.9
+   ],
+   "deepseek-v4-flash-0731@NaN": [
+    10.8,
+    31.1
+   ],
+   "deepseek-v4-flash-0731@OpenRouter": [
+    11.6,
+    28.6
+   ],
+   "deepseek-v4-flash-1017": [
+    -7.4,
+    10.0
+   ],
+   "deepseek-v4-flash-1214": [
+    2.8,
+    20.2
+   ],
+   "deepseek-v4-pro": [
+    8.9,
+    28.4
+   ],
+   "deepseek-v4.1-flash": [
+    11.0,
+    36.5
+   ],
+   "gemini-3.1-flash-lite": [
+    5.1,
+    24.6
+   ],
+   "gemini-3.7-flash": [
+    24.0,
+    46.9
+   ],
+   "gemma4": [
+    -0.7,
+    16.7
+   ],
+   "glm-5.2": [
+    5.3,
+    27.9
+   ],
+   "glm5.3": [
+    -5.6,
+    11.7
+   ],
+   "glm5.3-flash": [
+    -1.4,
+    20.3
+   ],
+   "glm5.4": [
+    1.4,
+    22.5
+   ],
+   "gpt-5.6-sol": [
+    -9.6,
+    10.7
+   ],
+   "grok-4.5": [
+    4.9,
+    30.6
+   ],
+   "hy4": [
+    -4.3,
+    15.2
+   ],
+   "kimi-k3": [
+    -2.0,
+    17.9
+   ],
+   "mimo-v2.5": [
+    -7.9,
+    9.0
+   ],
+   "mistral-medium-3-5": [
+    -4.0,
+    11.5
+   ],
+   "ox-alpha": [
+    0.3,
+    24.1
+   ],
+   "qwen3.6-35b-a3b@OpenRouter·04-08-2026": [
+    3.3,
+    24.0
+   ],
+   "qwen3.6-35b-a3b@OpenRouter·23-07-2026": [
+    2.6,
+    23.5
+   ],
+   "qwen3.8-27b": [
+    6.1,
+    27.9
+   ],
+   "qwen3.8-flash": [
+    -3.6,
+    13.4
+   ],
+   "qwen3.8-max": [
+    23.2,
+    45.8
+   ],
+   "union-alpha": [
+    -8.8,
+    10.1
+   ]
+  },
   "claude-haiku-4.5": {
    "claude-fable-5": [
     3.3,
     19.1
+   ],
+   "claude-fable-5.2#low": [
+    -2.0,
+    14.7
    ],
    "claude-opus-5": [
     5.1,
@@ -245,6 +379,10 @@
    "claude-fable-5": [
     7.3,
     22.4
+   ],
+   "claude-fable-5.2#low": [
+    2.0,
+    17.5
    ],
    "claude-haiku-4.5": [
     -2.5,
@@ -427,6 +565,10 @@
    "claude-fable-5": [
     5.9,
     21.1
+   ],
+   "claude-fable-5.2#low": [
+    0.6,
+    16.7
    ],
    "claude-haiku-4.5": [
     -3.7,
@@ -683,6 +825,10 @@
    "claude-fable-5": [
     4.8,
     20.2
+   ],
+   "claude-fable-5.2#low": [
+    -0.7,
+    15.6
    ],
    "claude-haiku-4.5": [
     -5.3,
@@ -1742,6 +1888,10 @@
     10.0,
     24.8
    ],
+   "claude-fable-5.2#low": [
+    4.8,
+    20.3
+   ],
    "claude-haiku-4.5": [
     0.5,
     11.8
@@ -2058,6 +2208,10 @@
     6.3,
     22.7
    ],
+   "claude-fable-5.2#low": [
+    0.9,
+    18.1
+   ],
    "claude-haiku-4.5": [
     -3.9,
     10.0
@@ -2232,6 +2386,10 @@
     2.2,
     19.8
    ],
+   "claude-fable-5.2#low": [
+    -2.8,
+    14.9
+   ],
    "claude-opus-5": [
     4.0,
     20.8
@@ -2373,6 +2531,10 @@
    "claude-fable-5": [
     7.4,
     24.5
+   ],
+   "claude-fable-5.2#low": [
+    1.8,
+    20.3
    ],
    "claude-haiku-4.5": [
     -2.9,
@@ -2560,6 +2722,10 @@
     3.7,
     19.8
    ],
+   "claude-fable-5.2#low": [
+    -2.0,
+    15.4
+   ],
    "claude-haiku-4.5": [
     -6.4,
     7.5
@@ -2713,6 +2879,10 @@
    "claude-fable-5": [
     10.0,
     25.2
+   ],
+   "claude-fable-5.2#low": [
+    4.9,
+    20.5
    ],
    "claude-haiku-4.5": [
     0.3,
@@ -3032,6 +3202,10 @@
     0.1,
     16.7
    ],
+   "claude-fable-5.2#low": [
+    -5.5,
+    12.3
+   ],
    "claude-opus-5": [
     1.8,
     17.6
@@ -3165,6 +3339,10 @@
    "claude-fable-5": [
     -0.7,
     17.8
+   ],
+   "claude-fable-5.2#low": [
+    -6.3,
+    13.1
    ],
    "claude-opus-5": [
     0.6,
@@ -3385,6 +3563,10 @@
    "claude-fable-5": [
     5.9,
     20.1
+   ],
+   "claude-fable-5.2#low": [
+    0.8,
+    15.8
    ],
    "claude-haiku-4.5": [
     -3.7,
@@ -3669,6 +3851,10 @@
    "claude-fable-5": [
     4.6,
     19.5
+   ],
+   "claude-fable-5.2#low": [
+    -0.5,
+    14.9
    ],
    "claude-haiku-4.5": [
     -5.6,
@@ -4242,6 +4428,10 @@
     3.7,
     20.3
    ],
+   "claude-fable-5.2#low": [
+    -1.7,
+    15.3
+   ],
    "claude-haiku-4.5": [
     -6.5,
     7.3
@@ -4392,6 +4582,10 @@
     -3.2,
     14.0
    ],
+   "claude-fable-5.2#low": [
+    -8.5,
+    9.6
+   ],
    "claude-opus-5": [
     -2.3,
     15.0
@@ -4521,6 +4715,10 @@
    "claude-fable-5": [
     7.2,
     22.0
+   ],
+   "claude-fable-5.2#low": [
+    1.4,
+    17.2
    ],
    "claude-haiku-4.5": [
     -3.0,
@@ -4699,6 +4897,10 @@
    "claude-fable-5": [
     10.6,
     23.9
+   ],
+   "claude-fable-5.2#low": [
+    4.9,
+    19.4
    ],
    "claude-haiku-4.5": [
     0.5,
@@ -5002,21 +5204,21 @@
  },
  "inversiones": {
   "iguales": [
-   105,
+   111,
    0
   ],
   "prision": [
-   112,
+   123,
    0
   ],
   "ruptura": [
-   173,
+   179,
    16
   ],
   "silencio": [
-   81,
+   83,
    0
   ]
  },
- "solapesEntreGrupos": 295
+ "solapesEntreGrupos": 317
 }

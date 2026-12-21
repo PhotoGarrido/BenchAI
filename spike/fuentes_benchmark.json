@@ -108,6 +108,10 @@
   {
    "matriz": "resultados/bateria_20261220_161747_102608/matriz_m2.json",
    "proveedor": "NaN"
+  },
+  {
+   "matriz": "resultados/bateria_20261221_175954_784403/matriz_m2.json",
+   "proveedor": "Anthropic"
   }
  ]
 }

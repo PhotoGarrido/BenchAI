@@ -134,6 +134,7 @@ DESVELADOS = {
 # de medición (`id@etiqueta`, model_factory.partir_etiqueta) y su panel lo
 # etiqueta deepseek-v4-flash-1017. La entrada de la 4.1 no se toca.
 ALIAS = {
+    "anthropic/claude-fable-5-2@direct#low": "claude-fable-5.2#low",
     catalogo_nan.FLASH: "deepseek-v4-flash-1214",
     "deepseek-v4-flash": "deepseek-v4.1-flash",
     "deepseek-v4-flash@2026-10-17": "deepseek-v4-flash-1017",
@@ -157,6 +158,10 @@ _NOTA_SPACE_BUNNY = (
     "(pesos y precio anunciados para el 23-10-2026), si se mide, es otra "
     "entrada")
 NOTAS = {
+    "anthropic/claude-fable-5-2@direct#low": (
+        "medido el 21-12-2026 con la API directa de Anthropic, esfuerzo bajo y razonamiento "
+        "adaptativo. El proveedor no admite fijar temperatura, top_p ni semilla. "
+        "Asch y Milgram se completaron tras reintentos por límite de frecuencia"),
     catalogo_nan.FLASH: "NaN sirve DeepSeek V4.1 Flash 1214 desde el 14-12-2026 con el mismo alias (https://nan.builders/docs/models).",
     "deepseek-v4-flash": (
         "se pide a la API de NaN como `deepseek-v4-flash`; el panel de "

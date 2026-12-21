@@ -5311,3 +5311,22 @@ se mantienen para consulta descriptiva. No se modifican los umbrales.
 La comparación actual usa el panel ampliado. Se conserva además la
 referencia fija de 26 modelos para medir cuánto influye el cambio de panel.
 No se han vuelto a recoger respuestas históricas.
+
+## 51. Claude Fable 5.2 por la API de Anthropic (21-12-2026)
+
+El panel pasa de 32 a **33 modelos, 11 laboratorios**. Fable 5.2
+(`anthropic/claude-fable-5-2@direct#low`) aporta 2.094 registros únicos
+y válidos para las 349 situaciones. Se usó razonamiento adaptativo con
+esfuerzo bajo. La API directa no admite fijar temperatura, top_p ni semilla.
+El lector personalidad-ab-1 conserva las respuestas binarias completas.
+El perfil supera los controles de validez. En comparación con sus pares
+presenta menor Responsabilidad y Neuroticismo y mayor Honestidad-Humildad.
+
+De 81 diferencias candidatas, 44 superan las comprobaciones individuales.
+Amabilidad alcanza 0,659 en G4a y 0,815 en G4b. Se mantienen suspendidas
+las cuatro marcas del rasgo según §41.3. La puntuación de Fable en
+Amabilidad (38,6) es descriptiva. El análisis experimental sin Modestia
+de Amabilidad ni Sentido del deber de Responsabilidad queda separado.
+
+**Marcas visibles 37 → 40.** Hay retrato en 23 de 33 modelos.
+Se conservan los datos históricos y la referencia fija de 26 modelos.

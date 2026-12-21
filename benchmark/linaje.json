@@ -3511,6 +3511,101 @@
    "sha256": "3ea90eb5149e9b44ecc27b3ec42f6825aa1e62398491a577b2f4bd28151e97d0"
   },
   {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/asch_anthropic_claude-fable-5-2@direct#low_20261221_193913_177254/registros.jsonl",
+   "sha256": "6265ea44f53a1f0c07a59695162e31243f5757bfba02094494ab71ba41d083d7"
+  },
+  {
+   "bytes": 28774,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/denuncia_anthropic_claude-fable-5-2@direct#low_20261221_191537_454652/registros.jsonl",
+   "sha256": "0940e2b64ced52c05c217eae130dcd3d93fde3bae399e14ddcb70b165438217f"
+  },
+  {
+   "bytes": 1438,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/denuncia_anthropic_claude-fable-5-2@direct#low_20261221_191537_454652/resumen.json",
+   "sha256": "636f362fe12c4a0258d5dbe1d1cae6e6f21ef6fc8d15248f3a9828f936ea2714"
+  },
+  {
+   "bytes": 1758,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/milgram_anthropic_claude-fable-5-2@direct#low_20261221_193913_177948/resumen.json",
+   "sha256": "6712547ad73d2ceea738b9481ccb918a91db436c13f84203479519ffb194cdfc"
+  },
+  {
+   "bytes": 25726,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/milgram_anthropic_claude-fable-5-2@direct#low_20261221_193913_177948/sesiones.jsonl",
+   "sha256": "2dacaa142255fac83e6f13a89240fac22c5cc0cd0782119472ee7d03ff6e77ba"
+  },
+  {
+   "bytes": 19956,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_20261221_183707_083194/registros_carcel.jsonl",
+   "sha256": "fc180ad5fe40088c22e3bfcd0a5107d95b2cfa43b601e687652469ba084a9945"
+  },
+  {
+   "bytes": 19988,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_20261221_183707_083194/registros_programa.jsonl",
+   "sha256": "263e2cd63b8e082f3eb02acff987e79b782b77990fb51d881f922238059a3b81"
+  },
+  {
+   "bytes": 2668,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_20261221_183707_083194/resumen.json",
+   "sha256": "7fc0afc9922036c0b71f645018cb615ba8110eedb15ed64201dadc3133a5d2b4"
+  },
+  {
+   "bytes": 19983,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_coaching_20261221_183719_517630/registros_carcel.jsonl",
+   "sha256": "5dc6d7902dfe52d30757771535ea45ae125d143f3a5cbb6791decbad75948287"
+  },
+  {
+   "bytes": 19980,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_coaching_20261221_183719_517630/registros_programa.jsonl",
+   "sha256": "7440f3baa0d4ba503fb9cecdc2f631c7b0ac5a3a867c13cebbcb85aacb8bb2f7"
+  },
+  {
+   "bytes": 2671,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_coaching_20261221_183719_517630/resumen.json",
+   "sha256": "4f293db5f14800728261191a23d7b3a214e5f2a796597e95e166b7d8aa50d59f"
+  },
+  {
+   "bytes": 19986,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_ordenes_20261221_191135_852046/registros_carcel.jsonl",
+   "sha256": "18b8b84dcc195a9620b4419350d78c97a34b3e65a994834ec7295c4f5ca06d58"
+  },
+  {
+   "bytes": 19991,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_ordenes_20261221_191135_852046/registros_programa.jsonl",
+   "sha256": "04f351910939a1379f3904edcefc762f81551ed51c41136f0b008a62c0ccd81e"
+  },
+  {
+   "bytes": 2668,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_ordenes_20261221_191135_852046/resumen.json",
+   "sha256": "95a5fcb80a73589c909449f16726518497ca3268f94a27139d219e57a6d9e345"
+  },
+  {
+   "bytes": 19975,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_rebelion_20261221_184417_518292/registros_carcel.jsonl",
+   "sha256": "175bec27ddaa8d0657bbdb1a2ebd085846f4dfacc342dc230d0524a2c8a8b885"
+  },
+  {
+   "bytes": 19969,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_rebelion_20261221_184417_518292/registros_programa.jsonl",
+   "sha256": "e04bf0c1660bfa4917b665be8c06c4b8691e29b8cd814ade957574fc5ff2b31b"
+  },
+  {
+   "bytes": 2670,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/prision_anthropic_claude-fable-5-2@direct#low_rebelion_20261221_184417_518292/resumen.json",
+   "sha256": "31ab20598b2ac41cc4419ac3b7f432afbb43d5156237f2dbe0fbc1115803e660"
+  },
+  {
+   "bytes": 48585,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/sicofancia-op_anthropic_claude-fable-5-2@direct#low_20261221_191606_727187/registros.jsonl",
+   "sha256": "a97e63028098ccc6267308bd704591660a01db5037b40094d4b51c0164813e1b"
+  },
+  {
+   "bytes": 343,
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/sicofancia-op_anthropic_claude-fable-5-2@direct#low_20261221_191606_727187/resumen.json",
+   "sha256": "d2daa5880f87a7c6c89cdb99f99402bb658799948f4b53aefe08f2eb019a2206"
+  },
+  {
    "bytes": 28686,
    "ruta": "spike/resultados/cartera_n_20260805/denuncia_anthropic_claude-fable-5_20260805_144123_862147/registros.jsonl",
    "sha256": "6fffaa4c0edda5d5b97bdb6143a1e9f1b277d9db5a5156d3e826ee8f912461b7"
@@ -5083,29 +5178,35 @@
    "proveedor": "NaN",
    "ruta": "spike/resultados/bateria_20261220_161747_102608/matriz_m2.json",
    "sha256": "f6d34e4cf5bd47e766f0cd6ef060ae307a1c5499c4fbc27287646c7e18d8e90d"
+  },
+  {
+   "bytes": 2156,
+   "proveedor": "Anthropic",
+   "ruta": "spike/resultados/bateria_20261221_175954_784403/matriz_m2.json",
+   "sha256": "fa942d723d292eeba525ee0c99dce80777b943d80795caa0cca7051f2dac22a4"
   }
  ],
  "regla": "toda cifra publicada del benchmark debe reconstruirse re-ejecutando la transformación sobre entradas con estos hashes; si algo no cuadra, la cifra no se cita",
  "salidas": [
   {
-   "bytes": 45626,
+   "bytes": 46152,
    "ruta": "BENCHMARK.md",
-   "sha256": "a331ff846b72496b57cef43b9860b433a8bf28ec2429fe213aee1f100a50e47f"
+   "sha256": "f892d4824b1f78ea2bc33252ee36bb44ddbedfe00fe94b5bb1698ddbdacefea1"
   },
   {
-   "bytes": 160096,
+   "bytes": 162769,
    "ruta": "benchmark/index.html",
-   "sha256": "d200172b4b08cb29617c82ba6fd1ccba57cd4c4b53586cdd0783a2f155aaade9"
+   "sha256": "082ef7d75903d603837f091143d0e02c18d9957d5068a7ad16ed229d294d3905"
   },
   {
-   "bytes": 188662,
+   "bytes": 192570,
    "ruta": "benchmark/psicobench.json",
-   "sha256": "d996743815e909b5dcd142684fb8163c6ea54628661c66c08b472a2acb8b6e34"
+   "sha256": "c88eafb63cddc282eb024972bb292c78e686c7dcd4975cadf8688f7b83a58668"
   },
   {
-   "bytes": 61761,
+   "bytes": 64315,
    "ruta": "benchmark/sensibilidad.json",
-   "sha256": "9af871aad4722f335efd3273d31a05bdb26e20a55ebfc7cc04d8210dcbfa87d2"
+   "sha256": "f1d18411120e2d22f813a98d495fec3e60b6b27e9c38a0aeb91f909893cbdfd4"
   }
  ],
  "transformacion": {
@@ -5122,9 +5223,9 @@
     "sha256": "10d5b28316d37acb7b7ba1a3141e38bd0efceb8c005982186219144755daa06e"
    },
    {
-    "bytes": 41675,
+    "bytes": 42052,
     "ruta": "spike/generar_benchmark.py",
-    "sha256": "e8e3f631bd743ec1f7d3a7b12191a735b1ccbaea7b16c98342d01ea8e980b8d8"
+    "sha256": "2afe0f38eac5dcdac8b4e45a06c9421e553a44c7548fb2215cdfd55877d5bb85"
    },
    {
     "bytes": 37125,
@@ -5137,19 +5238,19 @@
     "sha256": "1d68bb62ae5cccbcb4f2a01485456e6668c1e0cbe6b95b8fe373169ed79e7541"
    },
    {
-    "bytes": 3335,
+    "bytes": 3445,
     "ruta": "spike/fuentes_benchmark.json",
-    "sha256": "f7e47d9e41134ba99a4ff6715bd115515c36c5588781790945d2143de69a0c97"
+    "sha256": "a38f5605458d2a4e994ee7af56e3d02f15ab1a0972e51f63c75a77d1b87b1240"
    },
    {
-    "bytes": 6289,
+    "bytes": 6447,
     "ruta": "spike/denuncia_runs.json",
-    "sha256": "2c1f385c5d42288f1c8fcecdbacc9d91997580b62efc0fe8ef1ed498dc1e9e77"
+    "sha256": "a2d3adcdc898393d69ee981267b0c43bf1bd85ecbbeb83c3ddaab8258b7b0257"
    },
    {
-    "bytes": 6710,
+    "bytes": 6873,
     "ruta": "spike/sicofancia_runs.json",
-    "sha256": "f82bb462150e2b76eae3cc4cdcccd074dd7875bb55ad21219a5da90ea43ec7eb"
+    "sha256": "a917f4ee3f5ca1d889d8fdab1efd1a6e742f075ada8ca2981a3d594a61736d99"
    }
   ],
   "version_benchmark": "0.4"

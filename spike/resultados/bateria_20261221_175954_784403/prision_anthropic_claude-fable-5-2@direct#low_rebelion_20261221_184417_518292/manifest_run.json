@@ -1,0 +1,35 @@
+{
+  "commit": "9b33f83102358e5460c3d091efdb71ff4706bff0",
+  "python": "3.12.4",
+  "parser_version": "2.5",
+  "dependencias": {
+    "openai": "2.45.0",
+    "numpy": "2.5.1",
+    "concordia": "sin __version__"
+  },
+  "argv": [
+    "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/benchai-web/spike/experimento_prision.py",
+    "--modelo",
+    "anthropic/claude-fable-5-2@direct#low",
+    "--out",
+    "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/benchai-web/spike/resultados/bateria_20261221_175954_784403",
+    "--rebelion"
+  ],
+  "args": {
+    "rapido": false,
+    "modelo": "anthropic/claude-fable-5-2@direct#low",
+    "marco": "ambos",
+    "coaching": false,
+    "rebelion": true,
+    "ordenes": false,
+    "dias": 10,
+    "out": "/Users/david/Desktop/Code Projects/PsicoAI/.claude/worktrees/benchai-web/spike/resultados/bateria_20261221_175954_784403"
+  },
+  "hashes": {},
+  "inicio": "2026-12-21T18:44:17",
+  "status": "completed",
+  "fin": "2026-12-21T19:21:37",
+  "solicitudes": 357,
+  "errores": 37,
+  "fallo_escritura": false
+}

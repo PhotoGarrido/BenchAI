@@ -440,6 +440,23 @@ RUTAS.push({
   aserciones2: `document.querySelectorAll("main article").length === 4 ? [] : ["falta la comparación"]`,
 });
 
+RUTAS.push({
+  ruta: "/modelos#s=claude-fable-5.2%23low",
+  aserciones: `(() => {
+    const f = [], id = "claude-fable-5.2#low";
+    const s = PSICO.benchmark.entradas.find(x => x.id === id);
+    const p = PSICO.personalidad.modelos.find(x => x.psicobench === id);
+    if (!p || !s || s.proveedor !== "Anthropic") return ["Fable sin enlace o proveedor directo"];
+    if (document.querySelector("main h1")?.textContent !== s.etiqueta) f.push("ficha equivocada");
+    const texto = document.querySelector("main").textContent;
+    if (![s.via, p.id, id].every(x => texto.includes(x))) f.push("faltan identificadores de Fable");
+    if (document.querySelectorAll(".metric").length !== 15) f.push("faltan medidas de Fable");
+    if (PSICO.personalidad.rasgos.find(r => r.clave === "A").enRevision &&
+        (p.rasgos.A.marca || !texto.includes("Amabilidad (en revisión)"))) f.push("revisión de A");
+    return f;
+  })()`,
+});
+
 const ORDEN = ["/", "/modelos", "/datos", "/guia", "/social", "/completo", "/personalidad", "/personalidad/datos", "/benchmark", "/viewer"];
 RUTAS.sort((a, b) => ORDEN.indexOf(a.ruta) - ORDEN.indexOf(b.ruta));
 

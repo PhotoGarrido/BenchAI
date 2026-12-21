@@ -122,7 +122,9 @@ def nombre_modelo(mid: str, reg: dict, estricto: bool = True) -> dict:
             raise SystemExit(f"[generar_datos] «{mid}» no tiene nombre en web/modelos.json: añádelo")
         return {"nombre": base, "etiqueta": base, "esfuerzo": None, "preview": None}
     esf = mid.split("#")[1] if "#" in mid else None
-    fecha = mid.split("@")[1] if "@" in mid else None
+    fecha = mid.split("#", 1)[0].partition("@")[2]
+    if fecha == "direct":
+        fecha = ""
     extra = [x for x in ("preview" if fila.get("preview") else None, esf) if x]
     etiqueta = fila["nombre"] + (f" ({', '.join(extra)})" if extra else "")
     if fecha:
@@ -1001,7 +1003,7 @@ FUENTE_CUADRO = "spike/resultados/personalidad_fc/cuadro_publico.json"
 # sección, y su cuerpo tiene que decir los mismos recuentos que el json. Si el
 # cuadro se rehace con otro alta, esto se para hasta que se apunte la sección
 # nueva.
-SECCION_CUADRO = 50
+SECCION_CUADRO = 51
 RASGOS_CUADRO = ["O", "C", "E", "A", "N", "H"]
 
 
