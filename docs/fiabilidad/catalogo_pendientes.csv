@@ -1,14 +1,14 @@
 id_openrouter;social;personalidad;USD_M_entrada;USD_M_salida
-google/gemini-helium;pendiente;pendiente;1,5;7,5
+google/gemini-helium;pendiente;google/gemini-helium@direct#low;1,5;7,5
 mistralai/mistral-5-flash;pendiente;pendiente;0,084;0,24
 mistralai/mistral-5-nano;pendiente;pendiente;0,042;0,12
 openai/gpt-6.3-astra;pendiente;pendiente;8,0;40,0
-google/gemini-4-neon;pendiente;pendiente;3,0;15,0
+google/gemini-4-neon;pendiente;google/gemini-4-neon@direct#low;3,0;15,0
 openai/gpt-6.2-astra-pro;pendiente;pendiente;8,0;40,0
 openai/gpt-6.2-astra;pendiente;pendiente;8,0;40,0
 openai/gpt-6.2-sol-pro;pendiente;pendiente;2,0;10,0
 openai/gpt-6.2-sol;pendiente;pendiente;2,0;10,0
-google/gemini-4-hydrogen;pendiente;pendiente;1,5;7,5
+google/gemini-4-hydrogen;pendiente;google/gemini-4-hydrogen@direct#low;1,5;7,5
 google/gemini-4-carbon;pendiente;pendiente;4,0;20,0
 openai/gpt-6.1-terra-pro;pendiente;pendiente;1,0;5,0
 google/gemini-4-argon;pendiente;google/gemini-4-argon;4,0;20,0

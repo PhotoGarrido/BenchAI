@@ -440,6 +440,23 @@ RUTAS.push({
   aserciones2: `document.querySelectorAll("main article").length === 4 ? [] : ["falta la comparación"]`,
 });
 
+for (const modelo of ["gemini-4-hydrogen", "gemini-helium", "gemini-4-neon"]) {
+  const id = "google/" + modelo + "@direct#low";
+  RUTAS.push({
+    ruta: "/modelos#p=" + encodeURIComponent(id),
+    aserciones: `(() => {
+      const p = PSICO.personalidad.modelos.find(x => x.id === ${JSON.stringify(id)});
+      if (!p || p.psicobench || p.iss != null) return ["Gemini sin perfil propio o con cruce social indebido"];
+      const f = [], texto = document.querySelector("main").textContent;
+      if (document.querySelector("main h1")?.textContent !== p.etiqueta || !texto.includes(p.id)) f.push("ficha equivocada");
+      if (document.querySelectorAll(".metric").length !== 6) f.push("faltan rasgos o sobran métricas sociales");
+      if (PSICO.personalidad.rasgos.find(r => r.clave === "A").enRevision &&
+          (p.rasgos.A.marca || !texto.includes("Amabilidad (en revisión)"))) f.push("revisión de A");
+      return f;
+    })()`,
+  });
+}
+
 RUTAS.push({
   ruta: "/modelos#s=claude-fable-5.2%23low",
   aserciones: `(() => {

@@ -198,7 +198,7 @@ class Vigilante:
 
     def sumar(self, evento):
         t = evento.get("tokens") or {}
-        pin, pout = tarifa(str(evento.get("modelo") or ""))
+        pin, pout = tarifa(coste_run.identidad(evento)) if evento.get("modelo") else (None, None)
         if pin is None:
             if evento.get("seco"):
                 with self._lock:

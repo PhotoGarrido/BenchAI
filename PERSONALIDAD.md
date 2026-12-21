@@ -5330,3 +5330,21 @@ de Amabilidad ni Sentido del deber de Responsabilidad queda separado.
 
 **Marcas visibles 37 → 40.** Hay retrato en 23 de 33 modelos.
 Se conservan los datos históricos y la referencia fija de 26 modelos.
+
+## 52. Hydrogen, Helium y Neon por la API directa de Gemini (21-12-2026)
+
+El panel pasa a **36 modelos, 11 laboratorios**. Los tres modelos usaron
+razonamiento bajo, temperatura 0,7 y las semillas del protocolo. Cada uno
+completó 349 situaciones con 1.396 elecciones y 698 juicios de deseabilidad.
+Se verificaron los 6.282 registros contra las respuestas originales. Un fallo
+inicial al identificar la tarifa generó reintentos. Se conservó la primera
+respuesta válida de cada pregunta y semilla, incluidos 34 registros recuperados.
+Los tres perfiles superan la validación. Queda pendiente su medición social.
+
+De 86 diferencias candidatas, 50 superan las comprobaciones individuales.
+Amabilidad alcanza 0,667 en G4a y 0,803 en G4b. Sus cuatro marcas siguen
+suspendidas según §41.3. La [comparación experimental](docs/fiabilidad/GEMINI.md)
+se calcula aparte y mantiene la división histórica en mitades.
+
+**Marcas visibles 40 → 46.** Hay retrato en 25 de 36 modelos.
+Se conserva la referencia fija de 26 modelos.

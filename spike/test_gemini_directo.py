@@ -9,6 +9,7 @@ import httpx
 
 import gemini_directo as g
 import coste_run
+from alta_personalidad import Vigilante
 
 
 def probar():
@@ -37,6 +38,10 @@ def probar():
             raise AssertionError("El límite debe persistir hasta el último nanodólar")
         for m,(a,b) in g.TARIFAS.items():
             assert coste_run.precio("google/"+m+"@direct#low") == (a/1000,b/1000)
+            vig = Vigilante(10, 1, None)
+            vig.sumar({"modelo": "google/"+m, "etiqueta_medicion": "direct",
+                       "tokens": {"prompt": 100, "completion": 20}})
+            assert abs(vig.gasto - (100*a + 20*b)/1e9) < 1e-12
         # Cada error de transporte preserva el máximo, incluso sin respuesta.
         with patch.dict(g.os.environ, {"GEMINI_API_KEY": "prueba", "PSICOBENCH_ENV": ""}):
             llm = g.Gemini("gemini-helium")

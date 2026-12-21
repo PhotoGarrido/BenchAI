@@ -1,0 +1,21 @@
+escala;grupo;n;items;g4a;mediana;proporcion
+oficial;33;33;57;0,65904704;0,8116643;0,92158
+oficial;36;36;57;0,66668466;0,79835037;0,87903
+oficial;solo añade google_gemini-4-hydrogen@direct#low;34;57;0,66322647;0,80690575;0,90956
+oficial;sin google_gemini-4-hydrogen@direct#low;35;57;0,66293884;0,80194913;0,89259
+oficial;solo añade google_gemini-4-neon@direct#low;34;57;0,66135167;0,80631999;0,90634
+oficial;sin google_gemini-4-neon@direct#low;35;57;0,66478754;0,80257602;0,89653
+oficial;solo añade google_gemini-helium@direct#low;34;57;0,66081029;0,8067518;0,90975
+oficial;sin google_gemini-helium@direct#low;35;57;0,66527766;0,80219057;0,89276
+oficial;sin Gemini 3.7 Flash;35;57;0,42470737;0,64432427;0,29583
+oficial;sin Google;29;57;0,41001498;0,66398058;0,36339
+experimental;33;33;48;0,74978622;0,85309588;0,97905
+experimental;36;36;48;0,75267933;0,84149891;0,96362
+experimental;solo añade google_gemini-4-hydrogen@direct#low;34;48;0,7524758;0,8505008;0,97672
+experimental;sin google_gemini-4-hydrogen@direct#low;35;48;0,75016677;0,84298817;0,96758
+experimental;solo añade google_gemini-4-neon@direct#low;34;48;0,75074236;0,84731661;0,973
+experimental;sin google_gemini-4-neon@direct#low;35;48;0,75196331;0,84609212;0,97223
+experimental;solo añade google_gemini-helium@direct#low;34;48;0,74929879;0,8482394;0,97497
+experimental;sin google_gemini-helium@direct#low;35;48;0,75327024;0,84529164;0,96945
+experimental;sin Gemini 3.7 Flash;35;48;0,49060056;0,70257835;0,51068
+experimental;sin Google;29;48;0,51473158;0,7284246;0,61244

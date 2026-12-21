@@ -1,5 +1,11 @@
 # Changelog
 
+## Gemini Hydrogen, Helium y Neon · 21-12-2026
+
+- Personalidad incorpora tres perfiles completos por la API de Gemini. El panel reúne 36 modelos y 11 laboratorios. Las fichas muestran los seis rasgos y dejan pendiente la medición social.
+- [Amabilidad](docs/fiabilidad/GEMINI.md) sigue en revisión. La escala oficial conserva las 57 situaciones. El análisis de 48 situaciones se mantiene separado.
+- El control de coste de personalidad reconoce la etiqueta del proveedor directo al registrar cada solicitud.
+
 ## Claude Fable 5.2 · 21-12-2026
 
 - El estudio social incorpora la medición 53 por la API directa de Anthropic, con esfuerzo bajo. El ISS de Fable es 19,9 (IC 95 % de 13,1 a 26,8). Se conservan los 52 ISS anteriores.

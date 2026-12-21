@@ -46,6 +46,15 @@
     "gemini-4-argon": {
       "nombre": "Gemini 4 Argon"
     },
+    "gemini-4-hydrogen": {
+      "nombre": "Gemini 4 Hydrogen"
+    },
+    "gemini-4-neon": {
+      "nombre": "Gemini 4 Neon"
+    },
+    "gemini-helium": {
+      "nombre": "Gemini Helium"
+    },
     "gemma4": {
       "nombre": "Gemma 4"
     },
