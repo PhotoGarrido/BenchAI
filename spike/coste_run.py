@@ -14,6 +14,7 @@ import json
 import pathlib
 
 PRECIOS = {   # USD por millón de tokens (in, out) — OpenRouter 26-07-2026
+    "anthropic/claude-fable-5-2": (8.0, 40.0),  # API directa, 21-12-2026
     "x-ai/grok-4.5": (2.0, 6.0),
     "anthropic/claude-sonnet-5": (2.0, 10.0),
     "deepseek/deepseek-v3.2": (0.269, 0.4),

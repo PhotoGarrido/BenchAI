@@ -201,7 +201,12 @@ def build_model(dry_run: bool, model_name: str | None = None):
     model_name, etiqueta = partir_etiqueta(model_name)
     # Enrutado por proveedor: los IDs de OpenRouter llevan "/" (org/modelo);
     # los de NaN son planos (qwen3.6, gemma4...).
-    if model_name and "/" in model_name:
+    if etiqueta == "direct":
+        from anthropic_directo import Anthropic, MODELO
+        if model_name != "anthropic/" + MODELO or effort != "low":
+            raise SystemExit("Proveedor directo no configurado para esa condición")
+        model = Anthropic()
+    elif model_name and "/" in model_name:
         base_url = os.environ.get("OPENROUTER_BASE_URL",
                                   "https://openrouter.ai/api/v1")
         api_key = os.environ.get("OPENROUTER_API_KEY")
