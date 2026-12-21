@@ -8,6 +8,8 @@ from pathlib import Path
 import tempfile
 from unittest.mock import patch
 
+import numpy as np
+import revision_fiabilidad as rf
 import alta_personalidad
 import catalogo_nan as nan
 import coste_run
@@ -60,7 +62,24 @@ def verificar():
         assert alta_personalidad.ficheros(anterior, ruta) != alta_personalidad.ficheros(nan.FLASH, ruta)
         salida = cp.SALIDA
         with patch.object(cp, "SALIDA", ruta), contextlib.redirect_stdout(io.StringIO()):
-            cp.main([])
+            with patch.object(cp, "escribir", wraps=cp.escribir) as escritura:
+                cp.main([])
+        r = escritura.call_args.args[0]
+        v = r["v"]
+        archivo_fijo = (rf.SALIDA / "mitades.json").read_bytes()
+        assert hashlib.sha256(archivo_fijo).hexdigest() == "512544728203c592795ce6cac4415980b06bb06af90596457d6cc11403df025f"
+        fijas = json.loads(archivo_fijo)
+        for t, ficha in rf.inventario(v["por_rasgo"], v["faceta_de"]).items():
+            fija = fijas[t + str(len(ficha["faceta"]))]
+            assert ficha == fija
+            medias = [np.array([np.mean([r["a_d"][m][i] for i in fija[lado]]) for m in r["ms"]])
+                      for lado in ("primera", "segunda")]
+            assert math.isclose(rf.sb(*medias), r["revalidacion"][t]["G4a"], abs_tol=1e-9)
+        ejemplo = np.array([[0, 0, 0, 0, 1], [1, 1, 1, 1, 0]], dtype=float)
+        grande, pequena = rf.facetas(ejemplo, ["a"] * 4 + ["b"])
+        assert grande["divisiones"] == 3 and grande["mediana"] == 1
+        assert pequena["divisiones"] == 0 and pequena["mediana"] is None
+        assert rf.resumen(np.array([.70, np.nan]))["proporcion"] == .5
         for archivo in ("cuadro_publico.json", "estabilidad.json"):
             a, b = [json.loads((d / archivo).read_text()) for d in (ruta, salida)]
             if archivo == "estabilidad.json":
