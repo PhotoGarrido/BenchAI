@@ -1,4 +1,8 @@
-# PsicoBench · Revisión local de personalidad
+# PsicoBench · Fiabilidad de personalidad
+
+**Edición vigente · [Amabilidad A39](A39.md)** · [Cuadro de 38 modelos](../../spike/resultados/personalidad_fc/CUADRO_PUBLICO.md) · [Histórico A57](historico/A57-38/CUADRO_PUBLICO.md) · [Conducta y deseabilidad por rasgo](conducta_a39_rasgos.csv)
+
+## Revisión inicial · archivo
 
 [Explorar resultados](informe.html) · [Diseño fijado antes de la comparación](PROTOCOLO.md) · [Mitades por identificador](mitades.json)
 

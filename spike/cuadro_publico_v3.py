@@ -252,8 +252,17 @@ def sustituir_h(v, h):
     return sustituir_rasgo(v, "H", h)
 
 
+def consistencia_a39(a, modelos, items, escala):
+    grupos = [escala[lado] for lado in ("primera", "segunda")]
+    if sorted(sum(grupos, [])) != sorted(items) or len(items) != 39:
+        raise ValueError("A39 requiere las 39 situaciones y sus mitades originales")
+    x, y = [[np.mean([a[m][i] for i in grupo]) for m in modelos] for grupo in grupos]
+    r = np.corrcoef(x, y)[0, 1]
+    return float(2 * r / (1 + r))
+
+
 def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=None, r4_n=None,
-             panel=None, formas=None, corta=None, revalidar=False, rasgos_v3=None):
+             panel=None, formas=None, corta=None, revalidar=False, rasgos_v3=None, referencia_a57=None):
     """escalas: {rasgo: [situaciones]} para limitar un rasgo a una escala
     rescatada (§30-31); None = banco completo, salidas idénticas a §29.
     h: escala de H que sustituye a la del v3 (sustituir_h; §36-37). Su d̄ es
@@ -293,6 +302,13 @@ def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=No
         v["por_rasgo"] = {t: [i for i in v["comunes"] if v["rasgo_de"][i] == t] for t in RASGOS}
         v["facetas"] = sorted({(v["rasgo_de"][i], v["faceta_de"][i]) for i in v["comunes"]})
         v["excluidos"] = {m: c for m, c in v["excluidos"].items() if m not in panel}
+    escala_a = None
+    if referencia_a57 is not None:
+        escala_a = json.loads(pathlib.Path(__file__).with_name("amabilidad_39.json").read_text())
+        if {i: v["faceta_de"][i] for i in v["por_rasgo"]["A"]
+                if v["faceta_de"][i] not in ("modestia", "sensibilidad")} != escala_a["faceta"]:
+            raise ValueError("El banco difiere de la selección A39")
+        escalas = {"A": list(escala_a["faceta"])}
     if escalas:
         for t, its in escalas.items():
             v["por_rasgo"][t] = [i for i in v["por_rasgo"][t] if i in set(its)]
@@ -401,9 +417,6 @@ def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=No
     pval = {k: _ic_p(dif(a, k[0], otros[k[0]], k[1])[1] if hay_cortos
                      else dif_pareada(a, k[0], otros[k[0]], por_rasgo[k[1]]), rng, B_FDR)[3]
             for k in pruebas}
-    q_todas = dict(zip(pruebas, bh([pval[k] for k in pruebas])))
-    sin_n = [k for k in pruebas if k[1] != "N"]
-    q_sin_n = dict(zip(sin_n, bh([pval[k] for k in sin_n])))
     # P1: mitades por faceta
     candidatas = [k for k in pruebas if base[k][0]]
     parts = {t: particiones(por_rasgo[t], v["faceta_de"], rng) for t in RASGOS}
@@ -418,6 +431,24 @@ def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=No
             else dict(zip(*dif(a, m, otros[m], t)))
         p1[(m, t)] = mitades(d, parts[t], base[(m, t)][0], rng)
 
+    # §54. Conservar los sorteos de los otros cinco rasgos antes de aplicar
+    # BH a la familia completa. A39 usa sus propias particiones y réplicas.
+    if referencia_a57 is not None:
+        var0, labs0, pv0, p10 = referencia_a57["_sorteos"]
+        for k in pruebas:
+            if k[1] == "A":
+                continue
+            punt[k], base[k], pval[k] = referencia_a57["punt"][k], referencia_a57["base"][k], pv0[k]
+            for nombre in var:
+                var[nombre][k] = var0[nombre][k]
+            for lab in labs:
+                var_lab[lab][k] = labs0[lab][k]
+            if base[k][0]:
+                p1[k] = p10[k]
+        candidatas = [k for k in pruebas if base[k][0]]
+    q_todas = dict(zip(pruebas, bh([pval[k] for k in pruebas])))
+    sin_n = [k for k in pruebas if k[1] != "N"]
+    q_sin_n = dict(zip(sin_n, bh([pval[k] for k in sin_n])))
     variantes = list(var.items()) + [(f"sin {L}", var_lab[L]) for L in labs]
     filas = {}
     for k in candidatas:
@@ -458,6 +489,8 @@ def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=No
     # modelos de forma corta, sobre los completos (la matriz debe estar llena).
     fac = facetas_score(a_d, completos, comunes, v["rasgo_de"], v["faceta_de"], v["facetas"])
     validez = {"G3": g3_estructura(fac, v["facetas"]), "G4": g4_consistencia(a_d, completos, por_rasgo)}
+    if escala_a:
+        validez["G4"]["A"] = consistencia_a39(a_d, completos, por_rasgo["A"], escala_a)
     revalidacion = revalidar_rasgos(a_d, completos, por_rasgo, v["faceta_de"], validez) if revalidar else None
     revalidacion_corta = None
     if revalidar and hay_cortos:
@@ -507,7 +540,8 @@ def calcular(rutas_sel, escalas=None, h=None, n=None, n_con_marca=False, p3_n=No
 
     retratos_g4 = {m: "; ".join(frase(t, publicable_g4(m, t)) for t in con_marca_g4 if publicable_g4(m, t))
                    or "perfil próximo al de los demás modelos" for m in ms}
-    return {"d_bar": d_bar, "v": v, "ms": ms, "labs": labs, "punt": punt, "base": base, "filas": filas,
+    return {"_sorteos": (var, var_lab, pval, p1), "escala_a": escala_a,
+            "d_bar": d_bar, "v": v, "ms": ms, "labs": labs, "punt": punt, "base": base, "filas": filas,
             "publicable": publicable, "retratos": retratos, "n_pruebas": len(pruebas),
             "validez": validez, "conflictos": conflictos, "con_marca_g4": con_marca_g4,
             "publicable_g4": publicable_g4, "retratos_g4": retratos_g4, "con_marca": con_marca,
@@ -744,6 +778,9 @@ def escribir(r, rutas_sel):
     for m in ms:
         L.append(f"| {_id(m)} | " + " | ".join(
             f"{punt[(m, t)][0]:.0f} [{punt[(m, t)][1]:.0f}, {punt[(m, t)][2]:.0f}]" for t in RASGOS) + " |")
+    if r.get("escala_a"):
+        L[1:1] = ["", "**Amabilidad oficial A39 (§54)** · Altruismo, confianza, cooperación y perdón/paciencia. "
+                  "Puntúan 331 de 349 situaciones. [Histórico A57](../../../docs/fiabilidad/historico/A57-38/CUADRO_PUBLICO.md)."]
     (SALIDA / "CUADRO_PUBLICO.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
     modelos = []
@@ -798,6 +835,7 @@ def escribir(r, rutas_sel):
                        "aviso": "solo descriptivo (§23)" if t not in r.get("con_marca", CON_MARCA) else None,
                        **({"en_revision": t in susp} if pp else {})}
                    for t in RASGOS},
+        **({"escala_A": r["escala_a"]} if r.get("escala_a") else {}),
         **({"escala_N": r["escala_n"]} if r.get("escala_n") else {}),
         "recuento": cnt, "modelos": modelos,
         "validez_s28": {"G3": {t: {"dentro": d, "fuera": f} for t, (d, f) in r["validez"]["G3"].items()},
@@ -850,7 +888,11 @@ def main(argv=None):
         n = anc.n_para_cuadro(rutas_sel=rutas, ms=completos_n, ms_datos=panel)
         if corta and any(f.get("N") == "corta" for f in formas.values()):
             n["extra"] = [i for i in corta.get("N", ()) if i not in n["items"]]
-        r = calcular(rutas, h=h, n=n, n_con_marca=True, r4_n=n["r4"], **comun)
+        opciones = dict(h=h, n=n, n_con_marca=True, r4_n=n["r4"], **comun)
+        r = calcular(rutas, **opciones)
+        if not any((args.seleccion, args.sin_validez, args.sin_revalidar, args.con_forma_corta,
+                    args.h != "i1")):
+            r = calcular(rutas, referencia_a57=r, **opciones)
         r["escala_n"], r["nota_n"] = n["descripcion"], n["nota"]
     else:
         r = calcular(rutas, h=h, **comun)

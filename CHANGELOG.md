@@ -1,5 +1,10 @@
 # Changelog
 
+## Amabilidad A39 · 22-12-2026
+
+- [A39](docs/fiabilidad/A39.md) pasa a ser oficial para los 38 modelos. Las ocho diferencias robustas de Amabilidad elevan el total a 55.
+- [A57](docs/fiabilidad/historico/A57-38/CUADRO_PUBLICO.md) queda como histórico. La web separa ambas escalas. Se conservan las respuestas, los otros cinco rasgos y SocialBench.
+
 ## Opus 5.6 y Sonnet 5.6 · 22-12-2026
 
 - SocialBench llega a 55 mediciones y Personalidad a 38 modelos. Las fichas de los dos Claude enlazan ambos estudios.

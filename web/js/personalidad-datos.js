@@ -116,7 +116,7 @@
   };
   function descargar(nombre, texto) {
     const url = URL.createObjectURL(new Blob([texto], { type: "text/csv;charset=utf-8" }));
-    const a = h("a", { href: url, download: nombre });
+    const a = h("a", { href: url, download: nombre.replace(/\.csv$/, "_" + P.escalaA + ".csv") });
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 2000);
   }
@@ -722,10 +722,21 @@
   /* ══ 10 · la tabla completa ═════════════════════════════════════════════ */
   (function tabla() {
     const host = document.getElementById("tabla-host");
+    const archivo = document.getElementById("historico-a57");
+    archivo.querySelector("tbody").replaceChildren(...P.historicoA57.map(m => h("tr", {}, [
+      h("th", { scope: "row", text: m.etiqueta }),
+      h("td", { text: dec(m.p, 2) }),
+      h("td", { text: m.ic.map(x => dec(x, 2)).join(" – ") }),
+    ])));
+    const abrirArchivo = () => {
+      if (location.hash === "#historico-a57") archivo.open = true;
+    };
+    abrirArchivo();
+    window.addEventListener("hashchange", abrirArchivo);
     const csv = () => ["personalidad_cuadro.csv",
-      ["modelo", "etiqueta", "lab", "iss", "medicion_socialbench", "validez",
+      ["modelo", "etiqueta", "lab", "iss", "medicion_socialbench", "validez", "escala_A",
         ...RASGOS.flatMap((r) => [r.clave, r.clave + "_ic_bajo", r.clave + "_ic_alto", r.clave + "_dif", r.clave + "_dif_ic_bajo", r.clave + "_dif_ic_alto", r.clave + "_marca"])],
-      MODELOS.map((m) => [m.id, m.etiqueta, m.lab, m.iss, m.psicobench, m.validez,
+      MODELOS.map((m) => [m.id, m.etiqueta, m.lab, m.iss, m.psicobench, m.validez, P.escalaA,
         ...RASGOS.flatMap((r) => { const x = m.rasgos[r.clave]; return [x.p, x.ic[0], x.ic[1], x.dif, x.difIC[0], x.difIC[1], x.marca]; })])];
     const fig = G.figura({
       titulo: "El cuadro entero", sinTabla: true,

@@ -100,7 +100,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    cuadro = json.loads((rf.BASE.parent / rf.CUADRO).read_text())
+    cuadro = rf.recuperar("302b8ae")
     altas = {
         "anthropic_claude-" + nombre + "-5-6@direct#low"
         for nombre in ("opus", "sonnet")

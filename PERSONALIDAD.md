@@ -1,6 +1,8 @@
 # Personalidad en tres registros · piloto P0
 
-Estado: **piloto exploratorio** (09/10-10-2026), no forma parte del ISS ni de
+**Edición vigente · [Amabilidad A39](docs/fiabilidad/A39.md), §54.** El documento recoge la evolución del estudio en orden cronológico. [Cuadro vigente](spike/resultados/personalidad_fc/CUADRO_PUBLICO.md) · [Cuadro histórico A57](docs/fiabilidad/historico/A57-38/CUADRO_PUBLICO.md).
+
+Estado inicial: **piloto exploratorio** (09/10-10-2026), no forma parte del ISS ni de
 la web. Rama `claude/personalidad-piloto`. Código: `spike/personalidad_items.py`
 (ítems congelados), `spike/experimento_personalidad.py` (batería),
 `spike/analizar_personalidad.py` (análisis). Datos:
@@ -5372,3 +5374,30 @@ mantiene las alternativas separadas del cuadro oficial.
 
 **Marcas visibles 46 → 47.** Hay retrato en 26 de 38 modelos.
 La referencia histórica fija de 26 modelos se conserva.
+
+## 54. Amabilidad A39 oficial y cierre de A57 (22-12-2026)
+
+**38 modelos, 11 laboratorios**. **Marcas visibles 47 → 55.** Hay retrato en 27 de 38 modelos.
+Se reutilizan las mismas elecciones y juicios de deseabilidad. De 349 situaciones administradas por modelo puntúan 331
+(O 59, C 56, E 57, A 39, N 72, H 48). Se mantienen los requisitos de cobertura y validez del protocolo completo.
+
+A39 resume la disposición a ayudar (10), confiar (10), cooperar (9) y perdonar o tener paciencia (10).
+Modestia se solapa con Honestidad-Humildad y Sensibilidad incluye expresiones de emoción que pueden variar
+independientemente de la cooperación. Sus 18 situaciones de A quedan archivadas. Modestia de H y Responsabilidad
+siguen intactas. El [análisis conceptual](docs/fiabilidad/A39.md) delimita estas conductas en español.
+Una puntuación baja puede reflejar cautela o defensa de límites. La escala se eligió tras examinar este panel,
+por lo que su estabilidad interna aún requiere confirmación independiente para generalizar a otros modelos.
+
+La [selección fija](spike/amabilidad_39.json) conserva las mitades originales de A57 tras excluir esas dos facetas.
+Se mantiene la fórmula de §28, con igual peso por situación. La referencia de 26 usa las mismas 39 situaciones
+con sus juicios de deseabilidad originales. G4a = 0,851 y G4b = 0,858. La correlación media entre facetas de A
+es 0,487 y con otros rasgos es −0,008. Se supera el umbral de consistencia al retirar por separado cada uno
+de los 38 modelos y cada uno de los 11 laboratorios.
+
+Para reproducir el cuadro, ejecutar desde `spike` los scripts `cuadro_publico_v3.py` sin opciones,
+`ejemplos_personalidad.py` y `resumen_conducta.py`. El primer cálculo conserva los sorteos de los otros cinco
+rasgos. El segundo incorpora A39 y aplica de nuevo Benjamini-Hochberg a las 228 comparaciones conjuntamente.
+De 16 candidatas de A, ocho superan las cinco comprobaciones, cinco son frágiles y tres no publicables.
+Solo se marca el rasgo completo. Los [resultados A57](docs/fiabilidad/historico/A57-38/cuadro_publico.json)
+del mismo panel quedan como serie histórica, con sus intervalos y la suspensión original de marcas.
+Las diferencias entre versiones se deben al cambio de preguntas y no miden evolución temporal.

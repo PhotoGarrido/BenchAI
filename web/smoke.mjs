@@ -359,6 +359,8 @@ RUTAS.push({
     if (!document.body.classList.contains("verloop")) f.push("sin el registro Verloop");
     if (!document.querySelector('.nivel a[aria-current="page"]')?.textContent.includes("Detalle")) f.push("el nivel no marca Detalle");
     const n = P.modelos.length;
+    if (P.escalaA !== "A39" || P.puntuadas !== 331 || P.modelos.some(m => m.rasgos.A.pares !== 39)) f.push("escala A39");
+    if (document.querySelectorAll("#historico-a57 tbody tr").length !== 38) f.push("histórico A57");
     if (document.querySelectorAll("table.mapa-p tbody tr").length !== n) f.push("el mapa no tiene un modelo por fila");
     if (document.querySelectorAll("table.mapa-p td.celda.firme").length !== P.robustas) f.push("celdas firmes del mapa: esperaba " + P.robustas);
     if (document.querySelectorAll("#rasgo-host circle.punto-r").length !== n) f.push("la clasificación por rasgo no tiene un punto por modelo");

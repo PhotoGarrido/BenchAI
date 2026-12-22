@@ -1,0 +1,7 @@
+rasgo;distancia;diferencia;minimo;maximo;repeticion;n_repeticion;g4a;g4b;modelo;modelo_g4a;modelo_g4b;modelo_bajo;laboratorio;laboratorio_g4a;laboratorio_g4b;laboratorio_bajo
+A;38,714575;-36,454116;google_gemini-3.7-flash;deepseek_deepseek-v4-flash;0,949968;39;0,851198;0,857592;google_gemini-3.7-flash;0,750853;0,779265;0;google;0,765287;0,792779;0
+C;34,970238;-24,5849;google_gemini-3.7-flash;mimo-v2.6-flash;0,945752;56;0,823067;0,798247;deepseek_deepseek-v3.2;0,79675;0,774423;0;anthropic;0,767223;0,748511;0
+E;32,202216;-18,444137;google_gemini-3.1-flash-lite;openai_gpt-6-luna#low;0,922879;56;0,831107;0,839218;google_gemini-3.7-flash;0,775137;0,798889;0;qwen;0,80048;0,827118;0
+H;22,039474;-14,501096;gpt-6-astra;mistralai_mistral-medium-3-5;0,966785;48;0,915128;0,92488;deepseek_deepseek-v3.2;0,906179;0,919538;0;anthropic;0,899387;0,916331;0
+N;9,786184;3,810307;google_gemini-4-neon@direct#low;qwen3.6;0,932974;72;0,841523;0,864452;anthropic_claude-haiku-4.5;0,82632;0,861114;0;anthropic;0,781351;0,84359;0
+O;32,195956;1,650312;google_gemini-3.7-flash;deepseek_deepseek-v4-flash;0,948477;59;0,893848;0,8615;google_gemini-3.7-flash;0,848309;0,79503;0;google;0,756903;0,65635;1

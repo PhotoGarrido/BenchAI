@@ -52,7 +52,10 @@ def main() -> int:
     import calibrar_deseabilidad as cal  # el índice de nombres del banco v3
     idx = {i[0]: k for k, i in enumerate(cal.banco())}
     fuentes = {}
+    escala = cuadro.get("escala_A")
     for iid, d in sel.items():
+        if escala and d["rasgo"] == "A" and iid not in escala["faceta"]:
+            continue
         fuentes[iid] = dict(rasgo=d["rasgo"], faceta=d["faceta"], situacion=d["situacion"],
                             alto=d["alto"], bajo=d["bajo"], nombre=_nombre(idx[iid])[0],
                             el={c: v["elecciones"].get(c, {}).get(iid, []) for c in carpetas})

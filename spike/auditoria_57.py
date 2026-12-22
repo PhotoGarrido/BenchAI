@@ -118,7 +118,7 @@ def main():
     }
     ms = panels["df97b77"]
     if args.claude56:
-        cuadro = json.loads((rf.BASE.parent / rf.CUADRO).read_text())
+        cuadro = rf.recuperar("302b8ae")
         actual = {m["id"]: m["rasgos"]["A"] for m in cuadro["modelos"]}
         altas = {
             "anthropic_claude-" + nombre + "-5-6@direct#low"

@@ -1003,7 +1003,7 @@ FUENTE_CUADRO = "spike/resultados/personalidad_fc/cuadro_publico.json"
 # sección, y su cuerpo tiene que decir los mismos recuentos que el json. Si el
 # cuadro se rehace con otro alta, esto se para hasta que se apunte la sección
 # nueva.
-SECCION_CUADRO = 53
+SECCION_CUADRO = 54
 RASGOS_CUADRO = ["O", "C", "E", "A", "N", "H"]
 
 
@@ -1172,6 +1172,15 @@ def bloque_personalidad(bench: dict) -> dict:
                 "peor": _nom_pers(id_publico(peor))["etiqueta"] if tipo == "modelo" else lab_de[peor],
                 "g4": filas[peor][t]}
 
+    anterior = json.loads(leer("docs/fiabilidad/historico/A57-38/cuadro_publico.json"))
+    if (c["escala_A"]["version"] != "A39" or c["n_situaciones"]["A"] != 39
+            or anterior["n_situaciones"]["A"] != 57 or len(anterior["modelos"]) != 38):
+        raise SystemExit("Revisar las versiones de Amabilidad y el archivo A57")
+    historia = []
+    for m in anterior["modelos"]:
+        a = m["rasgos"]["A"]
+        historia.append({"id": m["modelo"], **_nom_pers(m["modelo"]),
+                         "p": round(a["puntuacion"], 2), "ic": [round(x, 2) for x in a["ic"]]})
     rev = c["revalidacion"]["banco_completo"]
     rasgos = []
     for t in RASGOS_CUADRO:
@@ -1210,6 +1219,9 @@ def bloque_personalidad(bench: dict) -> dict:
         "rasgos": rasgos, "modelos": modelos, "fuera": fuera,
         "umbrales": {k: list(v) for k, v in val["UMBRALES"].items()},
         "nombreIndice": val["NOMBRE_INDICE"],
+        "escalaA": c["escala_A"]["version"], "historicoA57": historia,
+        "puntuadas": sum(c["n_situaciones"].values()),
+        "administradas": sum(anterior["n_situaciones"].values()),
         "referenciaN": len(referencia["modelos"]),
         "directos": {"n": len(directos), "r": estricta},
         "relacionISS": rel_iss, "correlacionHC": {"r": hc, "n": len(modelos)},

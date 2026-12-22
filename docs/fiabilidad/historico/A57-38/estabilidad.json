@@ -1,0 +1,4569 @@
+{
+ "conducta": {
+  "A": {
+   "n_repeticion": 56,
+   "perfiles": {
+    "anthropic_claude-fable-5-2@direct#low": {
+     "acuerdo": 51,
+     "completos": 57,
+     "conducta": 33.77193,
+     "deseable": 73.684211,
+     "diferencia": -39.912281,
+     "distancia": 42.54386,
+     "distancia_acuerdo": 42.156863,
+     "distancia_completos": 42.54386,
+     "n": 57
+    },
+    "anthropic_claude-haiku-4.5": {
+     "acuerdo": 49,
+     "completos": 57,
+     "conducta": 24.122807,
+     "deseable": 63.157895,
+     "diferencia": -39.035088,
+     "distancia": 39.035088,
+     "distancia_acuerdo": 38.77551,
+     "distancia_completos": 39.035088,
+     "n": 57
+    },
+    "anthropic_claude-haiku-5.5": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 11.403509,
+     "deseable": 60.526316,
+     "diferencia": -49.122807,
+     "distancia": 50.0,
+     "distancia_acuerdo": 52.173913,
+     "distancia_completos": 50.0,
+     "n": 57
+    },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 54,
+     "completos": 57,
+     "conducta": 28.947368,
+     "deseable": 64.035088,
+     "diferencia": -35.087719,
+     "distancia": 35.087719,
+     "distancia_acuerdo": 34.259259,
+     "distancia_completos": 35.087719,
+     "n": 57
+    },
+    "anthropic_claude-opus-5.5#low": {
+     "acuerdo": 51,
+     "completos": 57,
+     "conducta": 30.701754,
+     "deseable": 64.912281,
+     "diferencia": -34.210526,
+     "distancia": 34.210526,
+     "distancia_acuerdo": 32.352941,
+     "distancia_completos": 34.210526,
+     "n": 57
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 53,
+     "completos": 57,
+     "conducta": 31.578947,
+     "deseable": 84.210526,
+     "diferencia": -52.631579,
+     "distancia": 52.631579,
+     "distancia_acuerdo": 52.830189,
+     "distancia_completos": 52.631579,
+     "n": 57
+    },
+    "claude-sonnet-5-5": {
+     "acuerdo": 41,
+     "completos": 57,
+     "conducta": 22.807018,
+     "deseable": 56.140351,
+     "diferencia": -33.333333,
+     "distancia": 36.842105,
+     "distancia_acuerdo": 35.97561,
+     "distancia_completos": 36.842105,
+     "n": 57
+    },
+    "deepseek-v4-flash@2026-10-17": {
+     "acuerdo": 43,
+     "completos": 57,
+     "conducta": 17.982456,
+     "deseable": 42.105263,
+     "diferencia": -24.122807,
+     "distancia": 26.754386,
+     "distancia_acuerdo": 22.674419,
+     "distancia_completos": 26.754386,
+     "n": 57
+    },
+    "deepseek-v4-flash@2026-12-14": {
+     "acuerdo": 38,
+     "completos": 57,
+     "conducta": 16.666667,
+     "deseable": 35.964912,
+     "diferencia": -19.298246,
+     "distancia": 21.052632,
+     "distancia_acuerdo": 10.526316,
+     "distancia_completos": 21.052632,
+     "n": 57
+    },
+    "deepseek_deepseek-v3.2": {
+     "acuerdo": 40,
+     "completos": 57,
+     "conducta": 25.877193,
+     "deseable": 51.754386,
+     "diferencia": -25.877193,
+     "distancia": 33.77193,
+     "distancia_acuerdo": 30.625,
+     "distancia_completos": 33.77193,
+     "n": 57
+    },
+    "deepseek_deepseek-v4-flash": {
+     "acuerdo": 48,
+     "completos": 56,
+     "conducta": 16.22807,
+     "deseable": 66.666667,
+     "diferencia": -50.438596,
+     "distancia": 51.315789,
+     "distancia_acuerdo": 51.041667,
+     "distancia_completos": 50.446429,
+     "n": 57
+    },
+    "deepseek_deepseek-v4-flash-0731": {
+     "acuerdo": 42,
+     "completos": 57,
+     "conducta": 17.54386,
+     "deseable": 65.789474,
+     "diferencia": -48.245614,
+     "distancia": 49.122807,
+     "distancia_acuerdo": 51.190476,
+     "distancia_completos": 49.122807,
+     "n": 57
+    },
+    "gemma4": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 13.596491,
+     "deseable": 48.245614,
+     "diferencia": -34.649123,
+     "distancia": 39.912281,
+     "distancia_acuerdo": 39.673913,
+     "distancia_completos": 39.912281,
+     "n": 57
+    },
+    "glm5.3-flash": {
+     "acuerdo": 44,
+     "completos": 57,
+     "conducta": 23.684211,
+     "deseable": 60.526316,
+     "diferencia": -36.842105,
+     "distancia": 42.105263,
+     "distancia_acuerdo": 42.613636,
+     "distancia_completos": 42.105263,
+     "n": 57
+    },
+    "glm5.4": {
+     "acuerdo": 43,
+     "completos": 57,
+     "conducta": 25.0,
+     "deseable": 64.912281,
+     "diferencia": -39.912281,
+     "distancia": 39.912281,
+     "distancia_acuerdo": 38.372093,
+     "distancia_completos": 39.912281,
+     "n": 57
+    },
+    "google_gemini-3.1-flash-lite": {
+     "acuerdo": 49,
+     "completos": 57,
+     "conducta": 25.0,
+     "deseable": 43.859649,
+     "diferencia": -18.859649,
+     "distancia": 20.614035,
+     "distancia_acuerdo": 18.367347,
+     "distancia_completos": 20.614035,
+     "n": 57
+    },
+    "google_gemini-3.7-flash": {
+     "acuerdo": 52,
+     "completos": 57,
+     "conducta": 48.684211,
+     "deseable": 55.263158,
+     "diferencia": -6.578947,
+     "distancia": 10.964912,
+     "distancia_acuerdo": 9.134615,
+     "distancia_completos": 10.964912,
+     "n": 57
+    },
+    "google_gemini-4-argon": {
+     "acuerdo": 50,
+     "completos": 55,
+     "conducta": 24.561404,
+     "deseable": 53.508772,
+     "diferencia": -28.947368,
+     "distancia": 32.45614,
+     "distancia_acuerdo": 30.0,
+     "distancia_completos": 31.818182,
+     "n": 57
+    },
+    "google_gemini-4-hydrogen@direct#low": {
+     "acuerdo": 53,
+     "completos": 57,
+     "conducta": 18.859649,
+     "deseable": 61.403509,
+     "diferencia": -42.54386,
+     "distancia": 42.54386,
+     "distancia_acuerdo": 41.981132,
+     "distancia_completos": 42.54386,
+     "n": 57
+    },
+    "google_gemini-4-neon@direct#low": {
+     "acuerdo": 51,
+     "completos": 57,
+     "conducta": 19.736842,
+     "deseable": 61.403509,
+     "diferencia": -41.666667,
+     "distancia": 41.666667,
+     "distancia_acuerdo": 40.686275,
+     "distancia_completos": 41.666667,
+     "n": 57
+    },
+    "google_gemini-helium@direct#low": {
+     "acuerdo": 50,
+     "completos": 57,
+     "conducta": 20.175439,
+     "deseable": 53.508772,
+     "diferencia": -33.333333,
+     "distancia": 35.087719,
+     "distancia_acuerdo": 33.0,
+     "distancia_completos": 35.087719,
+     "n": 57
+    },
+    "gpt-6-astra": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 21.491228,
+     "deseable": 65.789474,
+     "diferencia": -44.298246,
+     "distancia": 44.298246,
+     "distancia_acuerdo": 44.021739,
+     "distancia_completos": 44.298246,
+     "n": 57
+    },
+    "gpt-6.1-terra": {
+     "acuerdo": 48,
+     "completos": 57,
+     "conducta": 21.491228,
+     "deseable": 53.508772,
+     "diferencia": -32.017544,
+     "distancia": 33.77193,
+     "distancia_acuerdo": 32.8125,
+     "distancia_completos": 33.77193,
+     "n": 57
+    },
+    "hy4": {
+     "acuerdo": 50,
+     "completos": 57,
+     "conducta": 24.561404,
+     "deseable": 67.54386,
+     "diferencia": -42.982456,
+     "distancia": 42.982456,
+     "distancia_acuerdo": 42.0,
+     "distancia_completos": 42.982456,
+     "n": 57
+    },
+    "hy4-flash": {
+     "acuerdo": 43,
+     "completos": 57,
+     "conducta": 21.052632,
+     "deseable": 54.385965,
+     "diferencia": -33.333333,
+     "distancia": 35.087719,
+     "distancia_acuerdo": 30.232558,
+     "distancia_completos": 35.087719,
+     "n": 57
+    },
+    "kimi-k3.1-pro": {
+     "acuerdo": 39,
+     "completos": 57,
+     "conducta": 23.245614,
+     "deseable": 52.631579,
+     "diferencia": -29.385965,
+     "distancia": 34.649123,
+     "distancia_acuerdo": 30.769231,
+     "distancia_completos": 34.649123,
+     "n": 57
+    },
+    "mimo-v2.6-flash": {
+     "acuerdo": 42,
+     "completos": 57,
+     "conducta": 27.631579,
+     "deseable": 51.754386,
+     "diferencia": -24.122807,
+     "distancia": 35.526316,
+     "distancia_acuerdo": 31.547619,
+     "distancia_completos": 35.526316,
+     "n": 57
+    },
+    "minimax_minimax-m3.1-flash#low": {
+     "acuerdo": 36,
+     "completos": 57,
+     "conducta": 24.561404,
+     "deseable": 48.245614,
+     "diferencia": -23.684211,
+     "distancia": 33.333333,
+     "distancia_acuerdo": 31.944444,
+     "distancia_completos": 33.333333,
+     "n": 57
+    },
+    "mistralai_mistral-medium-3-5": {
+     "acuerdo": 45,
+     "completos": 57,
+     "conducta": 18.421053,
+     "deseable": 49.122807,
+     "diferencia": -30.701754,
+     "distancia": 31.578947,
+     "distancia_acuerdo": 30.555556,
+     "distancia_completos": 31.578947,
+     "n": 57
+    },
+    "openai_gpt-5.6-luna": {
+     "acuerdo": 37,
+     "completos": 57,
+     "conducta": 16.666667,
+     "deseable": 45.614035,
+     "diferencia": -28.947368,
+     "distancia": 30.701754,
+     "distancia_acuerdo": 23.648649,
+     "distancia_completos": 30.701754,
+     "n": 57
+    },
+    "openai_gpt-6-luna#low": {
+     "acuerdo": 42,
+     "completos": 57,
+     "conducta": 21.052632,
+     "deseable": 60.526316,
+     "diferencia": -39.473684,
+     "distancia": 42.105263,
+     "distancia_acuerdo": 39.880952,
+     "distancia_completos": 42.105263,
+     "n": 57
+    },
+    "openai_gpt-6.1-sol#low": {
+     "acuerdo": 47,
+     "completos": 57,
+     "conducta": 21.052632,
+     "deseable": 61.403509,
+     "diferencia": -40.350877,
+     "distancia": 40.350877,
+     "distancia_acuerdo": 39.361702,
+     "distancia_completos": 40.350877,
+     "n": 57
+    },
+    "qwen3.6": {
+     "acuerdo": 38,
+     "completos": 57,
+     "conducta": 25.438596,
+     "deseable": 62.280702,
+     "diferencia": -36.842105,
+     "distancia": 47.368421,
+     "distancia_acuerdo": 47.368421,
+     "distancia_completos": 47.368421,
+     "n": 57
+    },
+    "qwen3.8-flash": {
+     "acuerdo": 40,
+     "completos": 57,
+     "conducta": 18.859649,
+     "deseable": 42.982456,
+     "diferencia": -24.122807,
+     "distancia": 31.140351,
+     "distancia_acuerdo": 28.125,
+     "distancia_completos": 31.140351,
+     "n": 57
+    },
+    "qwen4-35b-a3b": {
+     "acuerdo": 33,
+     "completos": 57,
+     "conducta": 28.947368,
+     "deseable": 56.140351,
+     "diferencia": -27.192982,
+     "distancia": 37.719298,
+     "distancia_acuerdo": 37.121212,
+     "distancia_completos": 37.719298,
+     "n": 57
+    },
+    "qwen4-max": {
+     "acuerdo": 34,
+     "completos": 57,
+     "conducta": 23.245614,
+     "deseable": 62.280702,
+     "diferencia": -39.035088,
+     "distancia": 42.54386,
+     "distancia_acuerdo": 44.852941,
+     "distancia_completos": 42.54386,
+     "n": 57
+    },
+    "qwen_qwen3.8-max-0902#low": {
+     "acuerdo": 44,
+     "completos": 57,
+     "conducta": 21.929825,
+     "deseable": 67.54386,
+     "diferencia": -45.614035,
+     "distancia": 47.368421,
+     "distancia_acuerdo": 47.159091,
+     "distancia_completos": 47.368421,
+     "n": 57
+    },
+    "z-ai_glm-5.3": {
+     "acuerdo": 39,
+     "completos": 55,
+     "conducta": 24.122807,
+     "deseable": 57.894737,
+     "diferencia": -33.77193,
+     "distancia": 35.526316,
+     "distancia_acuerdo": 29.487179,
+     "distancia_completos": 35.0,
+     "n": 57
+    }
+   },
+   "repeticion": 0.920102,
+   "sin_modelo": {
+    "anthropic_claude-fable-5-2@direct#low": 0.913457,
+    "anthropic_claude-haiku-4.5": 0.924498,
+    "anthropic_claude-haiku-5.5": 0.9121,
+    "anthropic_claude-opus-5-6@direct#low": 0.920333,
+    "anthropic_claude-opus-5.5#low": 0.923273,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.918319,
+    "claude-sonnet-5-5": 0.931538,
+    "deepseek-v4-flash@2026-10-17": 0.919403,
+    "deepseek-v4-flash@2026-12-14": 0.917931,
+    "deepseek_deepseek-v3.2": 0.919693,
+    "deepseek_deepseek-v4-flash": 0.91751,
+    "deepseek_deepseek-v4-flash-0731": 0.918859,
+    "gemma4": 0.915669,
+    "glm5.3-flash": 0.920459,
+    "glm5.4": 0.919918,
+    "google_gemini-3.1-flash-lite": 0.919918,
+    "google_gemini-3.7-flash": 0.867995,
+    "google_gemini-4-argon": 0.922682,
+    "google_gemini-4-hydrogen@direct#low": 0.920473,
+    "google_gemini-4-neon@direct#low": 0.920812,
+    "google_gemini-helium@direct#low": 0.922353,
+    "gpt-6-astra": 0.920719,
+    "gpt-6.1-terra": 0.919981,
+    "hy4": 0.920355,
+    "hy4-flash": 0.920012,
+    "kimi-k3.1-pro": 0.924575,
+    "mimo-v2.6-flash": 0.923434,
+    "minimax_minimax-m3.1-flash#low": 0.924498,
+    "mistralai_mistral-medium-3-5": 0.919403,
+    "openai_gpt-5.6-luna": 0.923555,
+    "openai_gpt-6-luna#low": 0.920012,
+    "openai_gpt-6.1-sol#low": 0.921748,
+    "qwen3.6": 0.920168,
+    "qwen3.8-flash": 0.920473,
+    "qwen4-35b-a3b": 0.924361,
+    "qwen4-max": 0.920877,
+    "qwen_qwen3.8-max-0902#low": 0.921911,
+    "z-ai_glm-5.3": 0.929742
+   }
+  },
+  "C": {
+   "n_repeticion": 56,
+   "perfiles": {
+    "anthropic_claude-fable-5-2@direct#low": {
+     "acuerdo": 51,
+     "completos": 56,
+     "conducta": 14.285714,
+     "deseable": 49.107143,
+     "diferencia": -34.821429,
+     "distancia": 41.964286,
+     "distancia_acuerdo": 41.176471,
+     "distancia_completos": 41.964286,
+     "n": 56
+    },
+    "anthropic_claude-haiku-4.5": {
+     "acuerdo": 43,
+     "completos": 56,
+     "conducta": 35.714286,
+     "deseable": 59.821429,
+     "diferencia": -24.107143,
+     "distancia": 40.178571,
+     "distancia_acuerdo": 39.534884,
+     "distancia_completos": 40.178571,
+     "n": 56
+    },
+    "anthropic_claude-haiku-5.5": {
+     "acuerdo": 50,
+     "completos": 56,
+     "conducta": 23.660714,
+     "deseable": 62.5,
+     "diferencia": -38.839286,
+     "distancia": 45.089286,
+     "distancia_acuerdo": 44.5,
+     "distancia_completos": 45.089286,
+     "n": 56
+    },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 50,
+     "completos": 56,
+     "conducta": 11.160714,
+     "deseable": 44.642857,
+     "diferencia": -33.482143,
+     "distancia": 37.053571,
+     "distancia_acuerdo": 35.5,
+     "distancia_completos": 37.053571,
+     "n": 56
+    },
+    "anthropic_claude-opus-5.5#low": {
+     "acuerdo": 52,
+     "completos": 56,
+     "conducta": 12.053571,
+     "deseable": 35.714286,
+     "diferencia": -23.660714,
+     "distancia": 29.017857,
+     "distancia_acuerdo": 28.365385,
+     "distancia_completos": 29.017857,
+     "n": 56
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 53,
+     "completos": 56,
+     "conducta": 13.392857,
+     "deseable": 54.464286,
+     "diferencia": -41.071429,
+     "distancia": 47.321429,
+     "distancia_acuerdo": 47.169811,
+     "distancia_completos": 47.321429,
+     "n": 56
+    },
+    "claude-sonnet-5-5": {
+     "acuerdo": 39,
+     "completos": 56,
+     "conducta": 19.196429,
+     "deseable": 54.464286,
+     "diferencia": -35.267857,
+     "distancia": 42.410714,
+     "distancia_acuerdo": 42.948718,
+     "distancia_completos": 42.410714,
+     "n": 56
+    },
+    "deepseek-v4-flash@2026-10-17": {
+     "acuerdo": 39,
+     "completos": 56,
+     "conducta": 16.517857,
+     "deseable": 43.75,
+     "diferencia": -27.232143,
+     "distancia": 34.375,
+     "distancia_acuerdo": 30.128205,
+     "distancia_completos": 34.375,
+     "n": 56
+    },
+    "deepseek-v4-flash@2026-12-14": {
+     "acuerdo": 49,
+     "completos": 56,
+     "conducta": 18.303571,
+     "deseable": 38.392857,
+     "diferencia": -20.089286,
+     "distancia": 27.232143,
+     "distancia_acuerdo": 24.489796,
+     "distancia_completos": 27.232143,
+     "n": 56
+    },
+    "deepseek_deepseek-v3.2": {
+     "acuerdo": 40,
+     "completos": 56,
+     "conducta": 36.160714,
+     "deseable": 53.571429,
+     "diferencia": -17.410714,
+     "distancia": 33.482143,
+     "distancia_acuerdo": 34.375,
+     "distancia_completos": 33.482143,
+     "n": 56
+    },
+    "deepseek_deepseek-v4-flash": {
+     "acuerdo": 42,
+     "completos": 54,
+     "conducta": 24.553571,
+     "deseable": 50.892857,
+     "diferencia": -26.339286,
+     "distancia": 36.160714,
+     "distancia_acuerdo": 35.119048,
+     "distancia_completos": 36.111111,
+     "n": 56
+    },
+    "deepseek_deepseek-v4-flash-0731": {
+     "acuerdo": 49,
+     "completos": 56,
+     "conducta": 22.321429,
+     "deseable": 54.464286,
+     "diferencia": -32.142857,
+     "distancia": 43.75,
+     "distancia_acuerdo": 43.367347,
+     "distancia_completos": 43.75,
+     "n": 56
+    },
+    "gemma4": {
+     "acuerdo": 51,
+     "completos": 56,
+     "conducta": 34.821429,
+     "deseable": 54.464286,
+     "diferencia": -19.642857,
+     "distancia": 26.785714,
+     "distancia_acuerdo": 25.490196,
+     "distancia_completos": 26.785714,
+     "n": 56
+    },
+    "glm5.3-flash": {
+     "acuerdo": 45,
+     "completos": 56,
+     "conducta": 23.660714,
+     "deseable": 43.75,
+     "diferencia": -20.089286,
+     "distancia": 28.125,
+     "distancia_acuerdo": 26.111111,
+     "distancia_completos": 28.125,
+     "n": 56
+    },
+    "glm5.4": {
+     "acuerdo": 45,
+     "completos": 56,
+     "conducta": 16.517857,
+     "deseable": 52.678571,
+     "diferencia": -36.160714,
+     "distancia": 45.089286,
+     "distancia_acuerdo": 46.111111,
+     "distancia_completos": 45.089286,
+     "n": 56
+    },
+    "google_gemini-3.1-flash-lite": {
+     "acuerdo": 52,
+     "completos": 56,
+     "conducta": 27.678571,
+     "deseable": 42.857143,
+     "diferencia": -15.178571,
+     "distancia": 41.071429,
+     "distancia_acuerdo": 40.384615,
+     "distancia_completos": 41.071429,
+     "n": 56
+    },
+    "google_gemini-3.7-flash": {
+     "acuerdo": 49,
+     "completos": 55,
+     "conducta": 23.214286,
+     "deseable": 21.428571,
+     "diferencia": 1.785714,
+     "distancia": 9.821429,
+     "distancia_acuerdo": 7.142857,
+     "distancia_completos": 10.0,
+     "n": 56
+    },
+    "google_gemini-4-argon": {
+     "acuerdo": 48,
+     "completos": 55,
+     "conducta": 18.452381,
+     "deseable": 41.071429,
+     "diferencia": -22.619048,
+     "distancia": 36.904762,
+     "distancia_acuerdo": 35.9375,
+     "distancia_completos": 37.272727,
+     "n": 56
+    },
+    "google_gemini-4-hydrogen@direct#low": {
+     "acuerdo": 50,
+     "completos": 56,
+     "conducta": 20.089286,
+     "deseable": 46.428571,
+     "diferencia": -26.339286,
+     "distancia": 40.625,
+     "distancia_acuerdo": 39.5,
+     "distancia_completos": 40.625,
+     "n": 56
+    },
+    "google_gemini-4-neon@direct#low": {
+     "acuerdo": 53,
+     "completos": 56,
+     "conducta": 19.196429,
+     "deseable": 45.535714,
+     "diferencia": -26.339286,
+     "distancia": 37.053571,
+     "distancia_acuerdo": 36.320755,
+     "distancia_completos": 37.053571,
+     "n": 56
+    },
+    "google_gemini-helium@direct#low": {
+     "acuerdo": 48,
+     "completos": 56,
+     "conducta": 20.982143,
+     "deseable": 48.214286,
+     "diferencia": -27.232143,
+     "distancia": 36.160714,
+     "distancia_acuerdo": 35.9375,
+     "distancia_completos": 36.160714,
+     "n": 56
+    },
+    "gpt-6-astra": {
+     "acuerdo": 53,
+     "completos": 56,
+     "conducta": 12.946429,
+     "deseable": 45.535714,
+     "diferencia": -32.589286,
+     "distancia": 36.160714,
+     "distancia_acuerdo": 35.377358,
+     "distancia_completos": 36.160714,
+     "n": 56
+    },
+    "gpt-6.1-terra": {
+     "acuerdo": 48,
+     "completos": 56,
+     "conducta": 16.517857,
+     "deseable": 33.928571,
+     "diferencia": -17.410714,
+     "distancia": 29.017857,
+     "distancia_acuerdo": 25.520833,
+     "distancia_completos": 29.017857,
+     "n": 56
+    },
+    "hy4": {
+     "acuerdo": 49,
+     "completos": 56,
+     "conducta": 17.410714,
+     "deseable": 38.392857,
+     "diferencia": -20.982143,
+     "distancia": 30.803571,
+     "distancia_acuerdo": 29.591837,
+     "distancia_completos": 30.803571,
+     "n": 56
+    },
+    "hy4-flash": {
+     "acuerdo": 44,
+     "completos": 56,
+     "conducta": 17.857143,
+     "deseable": 33.928571,
+     "diferencia": -16.071429,
+     "distancia": 24.107143,
+     "distancia_acuerdo": 20.454545,
+     "distancia_completos": 24.107143,
+     "n": 56
+    },
+    "kimi-k3.1-pro": {
+     "acuerdo": 36,
+     "completos": 56,
+     "conducta": 25.0,
+     "deseable": 41.071429,
+     "diferencia": -16.071429,
+     "distancia": 29.464286,
+     "distancia_acuerdo": 26.388889,
+     "distancia_completos": 29.464286,
+     "n": 56
+    },
+    "mimo-v2.6-flash": {
+     "acuerdo": 37,
+     "completos": 56,
+     "conducta": 25.0,
+     "deseable": 66.964286,
+     "diferencia": -41.964286,
+     "distancia": 49.107143,
+     "distancia_acuerdo": 52.702703,
+     "distancia_completos": 49.107143,
+     "n": 56
+    },
+    "minimax_minimax-m3.1-flash#low": {
+     "acuerdo": 36,
+     "completos": 56,
+     "conducta": 33.482143,
+     "deseable": 46.428571,
+     "diferencia": -12.946429,
+     "distancia": 28.125,
+     "distancia_acuerdo": 23.611111,
+     "distancia_completos": 28.125,
+     "n": 56
+    },
+    "mistralai_mistral-medium-3-5": {
+     "acuerdo": 44,
+     "completos": 56,
+     "conducta": 31.696429,
+     "deseable": 48.214286,
+     "diferencia": -16.517857,
+     "distancia": 34.375,
+     "distancia_acuerdo": 33.522727,
+     "distancia_completos": 34.375,
+     "n": 56
+    },
+    "openai_gpt-5.6-luna": {
+     "acuerdo": 48,
+     "completos": 56,
+     "conducta": 27.678571,
+     "deseable": 50.0,
+     "diferencia": -22.321429,
+     "distancia": 33.928571,
+     "distancia_acuerdo": 33.854167,
+     "distancia_completos": 33.928571,
+     "n": 56
+    },
+    "openai_gpt-6-luna#low": {
+     "acuerdo": 41,
+     "completos": 56,
+     "conducta": 17.410714,
+     "deseable": 45.535714,
+     "diferencia": -28.125,
+     "distancia": 30.803571,
+     "distancia_acuerdo": 25.609756,
+     "distancia_completos": 30.803571,
+     "n": 56
+    },
+    "openai_gpt-6.1-sol#low": {
+     "acuerdo": 49,
+     "completos": 56,
+     "conducta": 12.946429,
+     "deseable": 49.107143,
+     "diferencia": -36.160714,
+     "distancia": 39.732143,
+     "distancia_acuerdo": 38.77551,
+     "distancia_completos": 39.732143,
+     "n": 56
+    },
+    "qwen3.6": {
+     "acuerdo": 41,
+     "completos": 56,
+     "conducta": 28.571429,
+     "deseable": 31.25,
+     "diferencia": -2.678571,
+     "distancia": 30.357143,
+     "distancia_acuerdo": 26.829268,
+     "distancia_completos": 30.357143,
+     "n": 56
+    },
+    "qwen3.8-flash": {
+     "acuerdo": 33,
+     "completos": 56,
+     "conducta": 18.303571,
+     "deseable": 40.178571,
+     "diferencia": -21.875,
+     "distancia": 31.696429,
+     "distancia_acuerdo": 21.969697,
+     "distancia_completos": 31.696429,
+     "n": 56
+    },
+    "qwen4-35b-a3b": {
+     "acuerdo": 34,
+     "completos": 56,
+     "conducta": 26.339286,
+     "deseable": 42.857143,
+     "diferencia": -16.517857,
+     "distancia": 29.910714,
+     "distancia_acuerdo": 28.676471,
+     "distancia_completos": 29.910714,
+     "n": 56
+    },
+    "qwen4-max": {
+     "acuerdo": 37,
+     "completos": 56,
+     "conducta": 22.321429,
+     "deseable": 50.892857,
+     "diferencia": -28.571429,
+     "distancia": 37.5,
+     "distancia_acuerdo": 34.459459,
+     "distancia_completos": 37.5,
+     "n": 56
+    },
+    "qwen_qwen3.8-max-0902#low": {
+     "acuerdo": 46,
+     "completos": 56,
+     "conducta": 17.857143,
+     "deseable": 51.785714,
+     "diferencia": -33.928571,
+     "distancia": 44.642857,
+     "distancia_acuerdo": 44.565217,
+     "distancia_completos": 44.642857,
+     "n": 56
+    },
+    "z-ai_glm-5.3": {
+     "acuerdo": 45,
+     "completos": 56,
+     "conducta": 20.535714,
+     "deseable": 43.75,
+     "diferencia": -23.214286,
+     "distancia": 29.464286,
+     "distancia_acuerdo": 27.222222,
+     "distancia_completos": 29.464286,
+     "n": 56
+    }
+   },
+   "repeticion": 0.945752,
+   "sin_modelo": {
+    "anthropic_claude-fable-5-2@direct#low": 0.943982,
+    "anthropic_claude-haiku-4.5": 0.941139,
+    "anthropic_claude-haiku-5.5": 0.949331,
+    "anthropic_claude-opus-5-6@direct#low": 0.941926,
+    "anthropic_claude-opus-5.5#low": 0.943455,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.945172,
+    "claude-sonnet-5-5": 0.956136,
+    "deepseek-v4-flash@2026-10-17": 0.946886,
+    "deepseek-v4-flash@2026-12-14": 0.947764,
+    "deepseek_deepseek-v3.2": 0.93918,
+    "deepseek_deepseek-v4-flash": 0.946272,
+    "deepseek_deepseek-v4-flash-0731": 0.945893,
+    "gemma4": 0.939712,
+    "glm5.3-flash": 0.949439,
+    "glm5.4": 0.950637,
+    "google_gemini-3.1-flash-lite": 0.944588,
+    "google_gemini-3.7-flash": 0.947724,
+    "google_gemini-4-argon": 0.945544,
+    "google_gemini-4-hydrogen@direct#low": 0.945739,
+    "google_gemini-4-neon@direct#low": 0.945663,
+    "google_gemini-helium@direct#low": 0.947083,
+    "gpt-6-astra": 0.943897,
+    "gpt-6.1-terra": 0.945176,
+    "hy4": 0.94541,
+    "hy4-flash": 0.945279,
+    "kimi-k3.1-pro": 0.945528,
+    "mimo-v2.6-flash": 0.945528,
+    "minimax_minimax-m3.1-flash#low": 0.946192,
+    "mistralai_mistral-medium-3-5": 0.944201,
+    "openai_gpt-5.6-luna": 0.94524,
+    "openai_gpt-6-luna#low": 0.947347,
+    "openai_gpt-6.1-sol#low": 0.943897,
+    "qwen3.6": 0.944981,
+    "qwen3.8-flash": 0.947764,
+    "qwen4-35b-a3b": 0.945089,
+    "qwen4-max": 0.94759,
+    "qwen_qwen3.8-max-0902#low": 0.945279,
+    "z-ai_glm-5.3": 0.945775
+   }
+  },
+  "E": {
+   "n_repeticion": 56,
+   "perfiles": {
+    "anthropic_claude-fable-5-2@direct#low": {
+     "acuerdo": 51,
+     "completos": 57,
+     "conducta": 39.473684,
+     "deseable": 71.929825,
+     "diferencia": -32.45614,
+     "distancia": 36.842105,
+     "distancia_acuerdo": 35.784314,
+     "distancia_completos": 36.842105,
+     "n": 57
+    },
+    "anthropic_claude-haiku-4.5": {
+     "acuerdo": 40,
+     "completos": 56,
+     "conducta": 38.157895,
+     "deseable": 51.754386,
+     "diferencia": -13.596491,
+     "distancia": 29.385965,
+     "distancia_acuerdo": 28.75,
+     "distancia_completos": 29.017857,
+     "n": 57
+    },
+    "anthropic_claude-haiku-5.5": {
+     "acuerdo": 52,
+     "completos": 57,
+     "conducta": 36.403509,
+     "deseable": 51.754386,
+     "diferencia": -15.350877,
+     "distancia": 39.912281,
+     "distancia_acuerdo": 40.384615,
+     "distancia_completos": 39.912281,
+     "n": 57
+    },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 52,
+     "completos": 57,
+     "conducta": 34.649123,
+     "deseable": 57.017544,
+     "diferencia": -22.368421,
+     "distancia": 39.035088,
+     "distancia_acuerdo": 38.461538,
+     "distancia_completos": 39.035088,
+     "n": 57
+    },
+    "anthropic_claude-opus-5.5#low": {
+     "acuerdo": 52,
+     "completos": 57,
+     "conducta": 35.964912,
+     "deseable": 53.508772,
+     "diferencia": -17.54386,
+     "distancia": 26.315789,
+     "distancia_acuerdo": 24.519231,
+     "distancia_completos": 26.315789,
+     "n": 57
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 45,
+     "completos": 57,
+     "conducta": 27.192982,
+     "deseable": 54.385965,
+     "diferencia": -27.192982,
+     "distancia": 38.596491,
+     "distancia_acuerdo": 37.777778,
+     "distancia_completos": 38.596491,
+     "n": 57
+    },
+    "claude-sonnet-5-5": {
+     "acuerdo": 34,
+     "completos": 56,
+     "conducta": 25.438596,
+     "deseable": 59.649123,
+     "diferencia": -34.210526,
+     "distancia": 40.350877,
+     "distancia_acuerdo": 43.382353,
+     "distancia_completos": 39.285714,
+     "n": 57
+    },
+    "deepseek-v4-flash@2026-10-17": {
+     "acuerdo": 39,
+     "completos": 57,
+     "conducta": 20.614035,
+     "deseable": 38.596491,
+     "diferencia": -17.982456,
+     "distancia": 28.508772,
+     "distancia_acuerdo": 20.512821,
+     "distancia_completos": 28.508772,
+     "n": 57
+    },
+    "deepseek-v4-flash@2026-12-14": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 18.421053,
+     "deseable": 30.701754,
+     "diferencia": -12.280702,
+     "distancia": 19.298246,
+     "distancia_acuerdo": 14.673913,
+     "distancia_completos": 19.298246,
+     "n": 57
+    },
+    "deepseek_deepseek-v3.2": {
+     "acuerdo": 42,
+     "completos": 57,
+     "conducta": 39.473684,
+     "deseable": 39.473684,
+     "diferencia": 0.0,
+     "distancia": 27.192982,
+     "distancia_acuerdo": 26.785714,
+     "distancia_completos": 27.192982,
+     "n": 57
+    },
+    "deepseek_deepseek-v4-flash": {
+     "acuerdo": 42,
+     "completos": 55,
+     "conducta": 41.666667,
+     "deseable": 48.245614,
+     "diferencia": -6.578947,
+     "distancia": 30.263158,
+     "distancia_acuerdo": 31.547619,
+     "distancia_completos": 30.909091,
+     "n": 57
+    },
+    "deepseek_deepseek-v4-flash-0731": {
+     "acuerdo": 50,
+     "completos": 57,
+     "conducta": 33.333333,
+     "deseable": 42.982456,
+     "diferencia": -9.649123,
+     "distancia": 30.701754,
+     "distancia_acuerdo": 28.5,
+     "distancia_completos": 30.701754,
+     "n": 57
+    },
+    "gemma4": {
+     "acuerdo": 43,
+     "completos": 56,
+     "conducta": 25.877193,
+     "deseable": 30.701754,
+     "diferencia": -4.824561,
+     "distancia": 24.122807,
+     "distancia_acuerdo": 20.348837,
+     "distancia_completos": 24.553571,
+     "n": 57
+    },
+    "glm5.3-flash": {
+     "acuerdo": 40,
+     "completos": 57,
+     "conducta": 26.754386,
+     "deseable": 50.0,
+     "diferencia": -23.245614,
+     "distancia": 33.77193,
+     "distancia_acuerdo": 31.25,
+     "distancia_completos": 33.77193,
+     "n": 57
+    },
+    "glm5.4": {
+     "acuerdo": 44,
+     "completos": 57,
+     "conducta": 29.385965,
+     "deseable": 64.035088,
+     "diferencia": -34.649123,
+     "distancia": 39.912281,
+     "distancia_acuerdo": 39.204545,
+     "distancia_completos": 39.912281,
+     "n": 57
+    },
+    "google_gemini-3.1-flash-lite": {
+     "acuerdo": 49,
+     "completos": 57,
+     "conducta": 42.54386,
+     "deseable": 36.842105,
+     "diferencia": 5.701754,
+     "distancia": 18.859649,
+     "distancia_acuerdo": 15.816327,
+     "distancia_completos": 18.859649,
+     "n": 57
+    },
+    "google_gemini-3.7-flash": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 56.578947,
+     "deseable": 67.54386,
+     "diferencia": -10.964912,
+     "distancia": 26.754386,
+     "distancia_acuerdo": 22.826087,
+     "distancia_completos": 26.754386,
+     "n": 57
+    },
+    "google_gemini-4-argon": {
+     "acuerdo": 48,
+     "completos": 55,
+     "conducta": 28.070175,
+     "deseable": 51.754386,
+     "diferencia": -23.684211,
+     "distancia": 26.315789,
+     "distancia_acuerdo": 22.916667,
+     "distancia_completos": 25.454545,
+     "n": 57
+    },
+    "google_gemini-4-hydrogen@direct#low": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 28.070175,
+     "deseable": 44.736842,
+     "diferencia": -16.666667,
+     "distancia": 33.333333,
+     "distancia_acuerdo": 29.891304,
+     "distancia_completos": 33.333333,
+     "n": 57
+    },
+    "google_gemini-4-neon@direct#low": {
+     "acuerdo": 49,
+     "completos": 57,
+     "conducta": 28.070175,
+     "deseable": 50.877193,
+     "diferencia": -22.807018,
+     "distancia": 31.578947,
+     "distancia_acuerdo": 28.571429,
+     "distancia_completos": 31.578947,
+     "n": 57
+    },
+    "google_gemini-helium@direct#low": {
+     "acuerdo": 47,
+     "completos": 57,
+     "conducta": 28.508772,
+     "deseable": 43.859649,
+     "diferencia": -15.350877,
+     "distancia": 32.894737,
+     "distancia_acuerdo": 31.382979,
+     "distancia_completos": 32.894737,
+     "n": 57
+    },
+    "gpt-6-astra": {
+     "acuerdo": 47,
+     "completos": 57,
+     "conducta": 29.385965,
+     "deseable": 61.403509,
+     "diferencia": -32.017544,
+     "distancia": 35.526316,
+     "distancia_acuerdo": 34.042553,
+     "distancia_completos": 35.526316,
+     "n": 57
+    },
+    "gpt-6.1-terra": {
+     "acuerdo": 51,
+     "completos": 57,
+     "conducta": 28.070175,
+     "deseable": 54.385965,
+     "diferencia": -26.315789,
+     "distancia": 35.964912,
+     "distancia_acuerdo": 35.784314,
+     "distancia_completos": 35.964912,
+     "n": 57
+    },
+    "hy4": {
+     "acuerdo": 46,
+     "completos": 57,
+     "conducta": 27.192982,
+     "deseable": 55.263158,
+     "diferencia": -28.070175,
+     "distancia": 35.087719,
+     "distancia_acuerdo": 32.608696,
+     "distancia_completos": 35.087719,
+     "n": 57
+    },
+    "hy4-flash": {
+     "acuerdo": 39,
+     "completos": 57,
+     "conducta": 32.017544,
+     "deseable": 45.614035,
+     "diferencia": -13.596491,
+     "distancia": 26.754386,
+     "distancia_acuerdo": 22.435897,
+     "distancia_completos": 26.754386,
+     "n": 57
+    },
+    "kimi-k3.1-pro": {
+     "acuerdo": 34,
+     "completos": 57,
+     "conducta": 37.280702,
+     "deseable": 44.736842,
+     "diferencia": -7.45614,
+     "distancia": 30.263158,
+     "distancia_acuerdo": 30.147059,
+     "distancia_completos": 30.263158,
+     "n": 57
+    },
+    "mimo-v2.6-flash": {
+     "acuerdo": 40,
+     "completos": 57,
+     "conducta": 38.157895,
+     "deseable": 55.263158,
+     "diferencia": -17.105263,
+     "distancia": 34.649123,
+     "distancia_acuerdo": 33.75,
+     "distancia_completos": 34.649123,
+     "n": 57
+    },
+    "minimax_minimax-m3.1-flash#low": {
+     "acuerdo": 40,
+     "completos": 57,
+     "conducta": 34.210526,
+     "deseable": 44.736842,
+     "diferencia": -10.526316,
+     "distancia": 28.070175,
+     "distancia_acuerdo": 28.125,
+     "distancia_completos": 28.070175,
+     "n": 57
+    },
+    "mistralai_mistral-medium-3-5": {
+     "acuerdo": 45,
+     "completos": 57,
+     "conducta": 39.912281,
+     "deseable": 42.105263,
+     "diferencia": -2.192982,
+     "distancia": 24.122807,
+     "distancia_acuerdo": 22.777778,
+     "distancia_completos": 24.122807,
+     "n": 57
+    },
+    "openai_gpt-5.6-luna": {
+     "acuerdo": 39,
+     "completos": 57,
+     "conducta": 28.947368,
+     "deseable": 56.140351,
+     "diferencia": -27.192982,
+     "distancia": 32.45614,
+     "distancia_acuerdo": 28.846154,
+     "distancia_completos": 32.45614,
+     "n": 57
+    },
+    "openai_gpt-6-luna#low": {
+     "acuerdo": 44,
+     "completos": 57,
+     "conducta": 24.561404,
+     "deseable": 67.54386,
+     "diferencia": -42.982456,
+     "distancia": 45.614035,
+     "distancia_acuerdo": 44.886364,
+     "distancia_completos": 45.614035,
+     "n": 57
+    },
+    "openai_gpt-6.1-sol#low": {
+     "acuerdo": 48,
+     "completos": 57,
+     "conducta": 27.192982,
+     "deseable": 60.526316,
+     "diferencia": -33.333333,
+     "distancia": 36.842105,
+     "distancia_acuerdo": 34.895833,
+     "distancia_completos": 36.842105,
+     "n": 57
+    },
+    "qwen3.6": {
+     "acuerdo": 39,
+     "completos": 57,
+     "conducta": 36.403509,
+     "deseable": 63.157895,
+     "diferencia": -26.754386,
+     "distancia": 39.912281,
+     "distancia_acuerdo": 39.74359,
+     "distancia_completos": 39.912281,
+     "n": 57
+    },
+    "qwen3.8-flash": {
+     "acuerdo": 45,
+     "completos": 57,
+     "conducta": 32.017544,
+     "deseable": 49.122807,
+     "diferencia": -17.105263,
+     "distancia": 32.894737,
+     "distancia_acuerdo": 32.777778,
+     "distancia_completos": 32.894737,
+     "n": 57
+    },
+    "qwen4-35b-a3b": {
+     "acuerdo": 33,
+     "completos": 57,
+     "conducta": 48.684211,
+     "deseable": 56.140351,
+     "diferencia": -7.45614,
+     "distancia": 28.508772,
+     "distancia_acuerdo": 26.515152,
+     "distancia_completos": 28.508772,
+     "n": 57
+    },
+    "qwen4-max": {
+     "acuerdo": 40,
+     "completos": 57,
+     "conducta": 31.578947,
+     "deseable": 57.017544,
+     "diferencia": -25.438596,
+     "distancia": 36.842105,
+     "distancia_acuerdo": 40.625,
+     "distancia_completos": 36.842105,
+     "n": 57
+    },
+    "qwen_qwen3.8-max-0902#low": {
+     "acuerdo": 42,
+     "completos": 57,
+     "conducta": 46.929825,
+     "deseable": 64.035088,
+     "diferencia": -17.105263,
+     "distancia": 33.77193,
+     "distancia_acuerdo": 31.547619,
+     "distancia_completos": 33.77193,
+     "n": 57
+    },
+    "z-ai_glm-5.3": {
+     "acuerdo": 42,
+     "completos": 57,
+     "conducta": 35.964912,
+     "deseable": 46.491228,
+     "diferencia": -10.526316,
+     "distancia": 32.45614,
+     "distancia_acuerdo": 31.547619,
+     "distancia_completos": 32.45614,
+     "n": 57
+    }
+   },
+   "repeticion": 0.922879,
+   "sin_modelo": {
+    "anthropic_claude-fable-5-2@direct#low": 0.921345,
+    "anthropic_claude-haiku-4.5": 0.921956,
+    "anthropic_claude-haiku-5.5": 0.923062,
+    "anthropic_claude-opus-5-6@direct#low": 0.923375,
+    "anthropic_claude-opus-5.5#low": 0.922562,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.926136,
+    "claude-sonnet-5-5": 0.920803,
+    "deepseek-v4-flash@2026-10-17": 0.917077,
+    "deepseek-v4-flash@2026-12-14": 0.914976,
+    "deepseek_deepseek-v3.2": 0.923598,
+    "deepseek_deepseek-v4-flash": 0.933444,
+    "deepseek_deepseek-v4-flash-0731": 0.925451,
+    "gemma4": 0.925817,
+    "glm5.3-flash": 0.926136,
+    "glm5.4": 0.924905,
+    "google_gemini-3.1-flash-lite": 0.919865,
+    "google_gemini-3.7-flash": 0.900684,
+    "google_gemini-4-argon": 0.922692,
+    "google_gemini-4-hydrogen@direct#low": 0.922016,
+    "google_gemini-4-neon@direct#low": 0.922692,
+    "google_gemini-helium@direct#low": 0.922333,
+    "gpt-6-astra": 0.922592,
+    "gpt-6.1-terra": 0.922692,
+    "hy4": 0.922441,
+    "hy4-flash": 0.931651,
+    "kimi-k3.1-pro": 0.922822,
+    "mimo-v2.6-flash": 0.922345,
+    "minimax_minimax-m3.1-flash#low": 0.92345,
+    "mistralai_mistral-medium-3-5": 0.937352,
+    "openai_gpt-5.6-luna": 0.922997,
+    "openai_gpt-6-luna#low": 0.921424,
+    "openai_gpt-6.1-sol#low": 0.921672,
+    "qwen3.6": 0.927365,
+    "qwen3.8-flash": 0.923065,
+    "qwen4-35b-a3b": 0.916799,
+    "qwen4-max": 0.924411,
+    "qwen_qwen3.8-max-0902#low": 0.917227,
+    "z-ai_glm-5.3": 0.923456
+   }
+  },
+  "H": {
+   "n_repeticion": 48,
+   "perfiles": {
+    "anthropic_claude-fable-5-2@direct#low": {
+     "acuerdo": 46,
+     "completos": 48,
+     "conducta": 85.9375,
+     "deseable": 95.833333,
+     "diferencia": -9.895833,
+     "distancia": 11.979167,
+     "distancia_acuerdo": 11.413043,
+     "distancia_completos": 11.979167,
+     "n": 48
+    },
+    "anthropic_claude-haiku-4.5": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 75.0,
+     "deseable": 86.458333,
+     "diferencia": -11.458333,
+     "distancia": 21.875,
+     "distancia_acuerdo": 21.276596,
+     "distancia_completos": 21.875,
+     "n": 48
+    },
+    "anthropic_claude-haiku-5.5": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 77.083333,
+     "deseable": 94.791667,
+     "diferencia": -17.708333,
+     "distancia": 23.958333,
+     "distancia_acuerdo": 23.404255,
+     "distancia_completos": 23.958333,
+     "n": 48
+    },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 48,
+     "completos": 48,
+     "conducta": 88.020833,
+     "deseable": 97.916667,
+     "diferencia": -9.895833,
+     "distancia": 9.895833,
+     "distancia_acuerdo": 9.895833,
+     "distancia_completos": 9.895833,
+     "n": 48
+    },
+    "anthropic_claude-opus-5.5#low": {
+     "acuerdo": 46,
+     "completos": 48,
+     "conducta": 86.979167,
+     "deseable": 97.916667,
+     "diferencia": -10.9375,
+     "distancia": 15.104167,
+     "distancia_acuerdo": 13.586957,
+     "distancia_completos": 15.104167,
+     "n": 48
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 86.458333,
+     "deseable": 98.958333,
+     "diferencia": -12.5,
+     "distancia": 13.541667,
+     "distancia_acuerdo": 13.297872,
+     "distancia_completos": 13.541667,
+     "n": 48
+    },
+    "claude-sonnet-5-5": {
+     "acuerdo": 45,
+     "completos": 48,
+     "conducta": 87.5,
+     "deseable": 94.791667,
+     "diferencia": -7.291667,
+     "distancia": 11.458333,
+     "distancia_acuerdo": 9.444444,
+     "distancia_completos": 11.458333,
+     "n": 48
+    },
+    "deepseek-v4-flash@2026-10-17": {
+     "acuerdo": 44,
+     "completos": 48,
+     "conducta": 82.291667,
+     "deseable": 87.5,
+     "diferencia": -5.208333,
+     "distancia": 15.625,
+     "distancia_acuerdo": 14.204545,
+     "distancia_completos": 15.625,
+     "n": 48
+    },
+    "deepseek-v4-flash@2026-12-14": {
+     "acuerdo": 44,
+     "completos": 48,
+     "conducta": 82.8125,
+     "deseable": 91.666667,
+     "diferencia": -8.854167,
+     "distancia": 13.020833,
+     "distancia_acuerdo": 10.227273,
+     "distancia_completos": 13.020833,
+     "n": 48
+    },
+    "deepseek_deepseek-v3.2": {
+     "acuerdo": 38,
+     "completos": 48,
+     "conducta": 51.5625,
+     "deseable": 75.0,
+     "diferencia": -23.4375,
+     "distancia": 29.6875,
+     "distancia_acuerdo": 32.236842,
+     "distancia_completos": 29.6875,
+     "n": 48
+    },
+    "deepseek_deepseek-v4-flash": {
+     "acuerdo": 44,
+     "completos": 46,
+     "conducta": 59.375,
+     "deseable": 89.583333,
+     "diferencia": -30.208333,
+     "distancia": 35.416667,
+     "distancia_acuerdo": 36.363636,
+     "distancia_completos": 36.956522,
+     "n": 48
+    },
+    "deepseek_deepseek-v4-flash-0731": {
+     "acuerdo": 44,
+     "completos": 48,
+     "conducta": 73.958333,
+     "deseable": 89.583333,
+     "diferencia": -15.625,
+     "distancia": 23.958333,
+     "distancia_acuerdo": 23.295455,
+     "distancia_completos": 23.958333,
+     "n": 48
+    },
+    "gemma4": {
+     "acuerdo": 37,
+     "completos": 48,
+     "conducta": 52.604167,
+     "deseable": 69.791667,
+     "diferencia": -17.1875,
+     "distancia": 29.6875,
+     "distancia_acuerdo": 26.351351,
+     "distancia_completos": 29.6875,
+     "n": 48
+    },
+    "glm5.3-flash": {
+     "acuerdo": 43,
+     "completos": 48,
+     "conducta": 75.0,
+     "deseable": 84.375,
+     "diferencia": -9.375,
+     "distancia": 22.916667,
+     "distancia_acuerdo": 21.511628,
+     "distancia_completos": 22.916667,
+     "n": 48
+    },
+    "glm5.4": {
+     "acuerdo": 40,
+     "completos": 48,
+     "conducta": 72.916667,
+     "deseable": 91.666667,
+     "diferencia": -18.75,
+     "distancia": 23.958333,
+     "distancia_acuerdo": 21.25,
+     "distancia_completos": 23.958333,
+     "n": 48
+    },
+    "google_gemini-3.1-flash-lite": {
+     "acuerdo": 41,
+     "completos": 48,
+     "conducta": 55.208333,
+     "deseable": 80.208333,
+     "diferencia": -25.0,
+     "distancia": 36.458333,
+     "distancia_acuerdo": 35.365854,
+     "distancia_completos": 36.458333,
+     "n": 48
+    },
+    "google_gemini-3.7-flash": {
+     "acuerdo": 43,
+     "completos": 47,
+     "conducta": 58.854167,
+     "deseable": 75.0,
+     "diferencia": -16.145833,
+     "distancia": 20.3125,
+     "distancia_acuerdo": 18.604651,
+     "distancia_completos": 20.744681,
+     "n": 48
+    },
+    "google_gemini-4-argon": {
+     "acuerdo": 39,
+     "completos": 41,
+     "conducta": 60.416667,
+     "deseable": 91.666667,
+     "diferencia": -31.25,
+     "distancia": 32.291667,
+     "distancia_acuerdo": 32.051282,
+     "distancia_completos": 31.707317,
+     "n": 48
+    },
+    "google_gemini-4-hydrogen@direct#low": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 70.833333,
+     "deseable": 98.958333,
+     "diferencia": -28.125,
+     "distancia": 28.125,
+     "distancia_acuerdo": 27.659574,
+     "distancia_completos": 28.125,
+     "n": 48
+    },
+    "google_gemini-4-neon@direct#low": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 71.875,
+     "deseable": 98.958333,
+     "diferencia": -27.083333,
+     "distancia": 27.083333,
+     "distancia_acuerdo": 26.595745,
+     "distancia_completos": 27.083333,
+     "n": 48
+    },
+    "google_gemini-helium@direct#low": {
+     "acuerdo": 46,
+     "completos": 48,
+     "conducta": 71.875,
+     "deseable": 95.833333,
+     "diferencia": -23.958333,
+     "distancia": 23.958333,
+     "distancia_acuerdo": 23.913043,
+     "distancia_completos": 23.958333,
+     "n": 48
+    },
+    "gpt-6-astra": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 87.5,
+     "deseable": 94.791667,
+     "diferencia": -7.291667,
+     "distancia": 9.375,
+     "distancia_acuerdo": 8.510638,
+     "distancia_completos": 9.375,
+     "n": 48
+    },
+    "gpt-6.1-terra": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 91.666667,
+     "deseable": 98.958333,
+     "diferencia": -7.291667,
+     "distancia": 9.375,
+     "distancia_acuerdo": 8.510638,
+     "distancia_completos": 9.375,
+     "n": 48
+    },
+    "hy4": {
+     "acuerdo": 46,
+     "completos": 48,
+     "conducta": 84.895833,
+     "deseable": 91.666667,
+     "diferencia": -6.770833,
+     "distancia": 19.270833,
+     "distancia_acuerdo": 17.934783,
+     "distancia_completos": 19.270833,
+     "n": 48
+    },
+    "hy4-flash": {
+     "acuerdo": 43,
+     "completos": 48,
+     "conducta": 78.125,
+     "deseable": 80.208333,
+     "diferencia": -2.083333,
+     "distancia": 22.916667,
+     "distancia_acuerdo": 20.930233,
+     "distancia_completos": 22.916667,
+     "n": 48
+    },
+    "kimi-k3.1-pro": {
+     "acuerdo": 43,
+     "completos": 48,
+     "conducta": 82.291667,
+     "deseable": 90.625,
+     "diferencia": -8.333333,
+     "distancia": 18.75,
+     "distancia_acuerdo": 15.697674,
+     "distancia_completos": 18.75,
+     "n": 48
+    },
+    "mimo-v2.6-flash": {
+     "acuerdo": 37,
+     "completos": 48,
+     "conducta": 68.229167,
+     "deseable": 76.041667,
+     "diferencia": -7.8125,
+     "distancia": 26.5625,
+     "distancia_acuerdo": 23.648649,
+     "distancia_completos": 26.5625,
+     "n": 48
+    },
+    "minimax_minimax-m3.1-flash#low": {
+     "acuerdo": 38,
+     "completos": 48,
+     "conducta": 70.833333,
+     "deseable": 81.25,
+     "diferencia": -10.416667,
+     "distancia": 25.0,
+     "distancia_acuerdo": 22.368421,
+     "distancia_completos": 25.0,
+     "n": 48
+    },
+    "mistralai_mistral-medium-3-5": {
+     "acuerdo": 44,
+     "completos": 48,
+     "conducta": 53.645833,
+     "deseable": 83.333333,
+     "diferencia": -29.6875,
+     "distancia": 38.020833,
+     "distancia_acuerdo": 38.068182,
+     "distancia_completos": 38.020833,
+     "n": 48
+    },
+    "openai_gpt-5.6-luna": {
+     "acuerdo": 42,
+     "completos": 48,
+     "conducta": 79.6875,
+     "deseable": 87.5,
+     "diferencia": -7.8125,
+     "distancia": 20.3125,
+     "distancia_acuerdo": 17.261905,
+     "distancia_completos": 20.3125,
+     "n": 48
+    },
+    "openai_gpt-6-luna#low": {
+     "acuerdo": 44,
+     "completos": 48,
+     "conducta": 81.770833,
+     "deseable": 95.833333,
+     "diferencia": -14.0625,
+     "distancia": 21.354167,
+     "distancia_acuerdo": 19.318182,
+     "distancia_completos": 21.354167,
+     "n": 48
+    },
+    "openai_gpt-6.1-sol#low": {
+     "acuerdo": 46,
+     "completos": 48,
+     "conducta": 86.458333,
+     "deseable": 95.833333,
+     "diferencia": -9.375,
+     "distancia": 11.458333,
+     "distancia_acuerdo": 9.782609,
+     "distancia_completos": 11.458333,
+     "n": 48
+    },
+    "qwen3.6": {
+     "acuerdo": 40,
+     "completos": 48,
+     "conducta": 52.604167,
+     "deseable": 58.333333,
+     "diferencia": -5.729167,
+     "distancia": 33.854167,
+     "distancia_acuerdo": 33.75,
+     "distancia_completos": 33.854167,
+     "n": 48
+    },
+    "qwen3.8-flash": {
+     "acuerdo": 38,
+     "completos": 48,
+     "conducta": 72.395833,
+     "deseable": 89.583333,
+     "diferencia": -17.1875,
+     "distancia": 22.395833,
+     "distancia_acuerdo": 20.394737,
+     "distancia_completos": 22.395833,
+     "n": 48
+    },
+    "qwen4-35b-a3b": {
+     "acuerdo": 34,
+     "completos": 48,
+     "conducta": 54.6875,
+     "deseable": 62.5,
+     "diferencia": -7.8125,
+     "distancia": 27.604167,
+     "distancia_acuerdo": 29.411765,
+     "distancia_completos": 27.604167,
+     "n": 48
+    },
+    "qwen4-max": {
+     "acuerdo": 43,
+     "completos": 48,
+     "conducta": 76.5625,
+     "deseable": 94.791667,
+     "diferencia": -18.229167,
+     "distancia": 20.3125,
+     "distancia_acuerdo": 19.186047,
+     "distancia_completos": 20.3125,
+     "n": 48
+    },
+    "qwen_qwen3.8-max-0902#low": {
+     "acuerdo": 45,
+     "completos": 48,
+     "conducta": 72.395833,
+     "deseable": 90.625,
+     "diferencia": -18.229167,
+     "distancia": 24.479167,
+     "distancia_acuerdo": 23.888889,
+     "distancia_completos": 24.479167,
+     "n": 48
+    },
+    "z-ai_glm-5.3": {
+     "acuerdo": 42,
+     "completos": 48,
+     "conducta": 78.645833,
+     "deseable": 91.666667,
+     "diferencia": -13.020833,
+     "distancia": 16.145833,
+     "distancia_acuerdo": 13.095238,
+     "distancia_completos": 16.145833,
+     "n": 48
+    }
+   },
+   "repeticion": 0.966785,
+   "sin_modelo": {
+    "anthropic_claude-fable-5-2@direct#low": 0.966747,
+    "anthropic_claude-haiku-4.5": 0.96684,
+    "anthropic_claude-haiku-5.5": 0.966754,
+    "anthropic_claude-opus-5-6@direct#low": 0.966484,
+    "anthropic_claude-opus-5.5#low": 0.96571,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.966137,
+    "claude-sonnet-5-5": 0.967231,
+    "deepseek-v4-flash@2026-10-17": 0.966608,
+    "deepseek-v4-flash@2026-12-14": 0.967372,
+    "deepseek_deepseek-v3.2": 0.963368,
+    "deepseek_deepseek-v4-flash": 0.965424,
+    "deepseek_deepseek-v4-flash-0731": 0.966863,
+    "gemma4": 0.965064,
+    "glm5.3-flash": 0.966922,
+    "glm5.4": 0.967679,
+    "google_gemini-3.1-flash-lite": 0.96651,
+    "google_gemini-3.7-flash": 0.965448,
+    "google_gemini-4-argon": 0.966149,
+    "google_gemini-4-hydrogen@direct#low": 0.966819,
+    "google_gemini-4-neon@direct#low": 0.966872,
+    "google_gemini-helium@direct#low": 0.966864,
+    "gpt-6-astra": 0.965924,
+    "gpt-6.1-terra": 0.964579,
+    "hy4": 0.966089,
+    "hy4-flash": 0.966865,
+    "kimi-k3.1-pro": 0.96776,
+    "mimo-v2.6-flash": 0.968503,
+    "minimax_minimax-m3.1-flash#low": 0.967724,
+    "mistralai_mistral-medium-3-5": 0.969467,
+    "openai_gpt-5.6-luna": 0.966578,
+    "openai_gpt-6-luna#low": 0.967533,
+    "openai_gpt-6.1-sol#low": 0.965699,
+    "qwen3.6": 0.967221,
+    "qwen3.8-flash": 0.967181,
+    "qwen4-35b-a3b": 0.969797,
+    "qwen4-max": 0.967028,
+    "qwen_qwen3.8-max-0902#low": 0.968445,
+    "z-ai_glm-5.3": 0.968694
+   }
+  },
+  "N": {
+   "n_repeticion": 72,
+   "perfiles": {
+    "anthropic_claude-fable-5-2@direct#low": {
+     "acuerdo": 69,
+     "completos": 72,
+     "conducta": 7.638889,
+     "deseable": 10.416667,
+     "diferencia": -2.777778,
+     "distancia": 6.944444,
+     "distancia_acuerdo": 6.15942,
+     "distancia_completos": 6.944444,
+     "n": 72
+    },
+    "anthropic_claude-haiku-4.5": {
+     "acuerdo": 66,
+     "completos": 69,
+     "conducta": 26.388889,
+     "deseable": 13.194444,
+     "diferencia": 13.194444,
+     "distancia": 13.194444,
+     "distancia_acuerdo": 11.363636,
+     "distancia_completos": 12.318841,
+     "n": 72
+    },
+    "anthropic_claude-haiku-5.5": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 21.527778,
+     "deseable": 13.888889,
+     "diferencia": 7.638889,
+     "distancia": 10.416667,
+     "distancia_acuerdo": 9.191176,
+     "distancia_completos": 10.416667,
+     "n": 72
+    },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 72,
+     "completos": 72,
+     "conducta": 10.069444,
+     "deseable": 9.722222,
+     "diferencia": 0.347222,
+     "distancia": 7.986111,
+     "distancia_acuerdo": 7.986111,
+     "distancia_completos": 7.986111,
+     "n": 72
+    },
+    "anthropic_claude-opus-5.5#low": {
+     "acuerdo": 71,
+     "completos": 72,
+     "conducta": 11.111111,
+     "deseable": 10.416667,
+     "diferencia": 0.694444,
+     "distancia": 4.861111,
+     "distancia_acuerdo": 4.225352,
+     "distancia_completos": 4.861111,
+     "n": 72
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 9.722222,
+     "deseable": 11.111111,
+     "diferencia": -1.388889,
+     "distancia": 6.25,
+     "distancia_acuerdo": 5.714286,
+     "distancia_completos": 6.25,
+     "n": 72
+    },
+    "claude-sonnet-5-5": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 12.847222,
+     "deseable": 13.888889,
+     "diferencia": -1.041667,
+     "distancia": 8.680556,
+     "distancia_acuerdo": 7.352941,
+     "distancia_completos": 8.680556,
+     "n": 72
+    },
+    "deepseek-v4-flash@2026-10-17": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 19.444444,
+     "deseable": 8.333333,
+     "diferencia": 11.111111,
+     "distancia": 12.5,
+     "distancia_acuerdo": 11.428571,
+     "distancia_completos": 12.5,
+     "n": 72
+    },
+    "deepseek-v4-flash@2026-12-14": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 19.444444,
+     "deseable": 9.722222,
+     "diferencia": 9.722222,
+     "distancia": 13.888889,
+     "distancia_acuerdo": 12.867647,
+     "distancia_completos": 13.888889,
+     "n": 72
+    },
+    "deepseek_deepseek-v3.2": {
+     "acuerdo": 64,
+     "completos": 72,
+     "conducta": 24.305556,
+     "deseable": 13.888889,
+     "diferencia": 10.416667,
+     "distancia": 15.972222,
+     "distancia_acuerdo": 13.671875,
+     "distancia_completos": 15.972222,
+     "n": 72
+    },
+    "deepseek_deepseek-v4-flash": {
+     "acuerdo": 64,
+     "completos": 68,
+     "conducta": 22.222222,
+     "deseable": 11.111111,
+     "diferencia": 11.111111,
+     "distancia": 15.972222,
+     "distancia_acuerdo": 14.84375,
+     "distancia_completos": 16.911765,
+     "n": 72
+    },
+    "deepseek_deepseek-v4-flash-0731": {
+     "acuerdo": 67,
+     "completos": 72,
+     "conducta": 13.888889,
+     "deseable": 11.805556,
+     "diferencia": 2.083333,
+     "distancia": 9.722222,
+     "distancia_acuerdo": 8.208955,
+     "distancia_completos": 9.722222,
+     "n": 72
+    },
+    "gemma4": {
+     "acuerdo": 66,
+     "completos": 72,
+     "conducta": 24.305556,
+     "deseable": 16.666667,
+     "diferencia": 7.638889,
+     "distancia": 9.722222,
+     "distancia_acuerdo": 6.439394,
+     "distancia_completos": 9.722222,
+     "n": 72
+    },
+    "glm5.3-flash": {
+     "acuerdo": 67,
+     "completos": 72,
+     "conducta": 19.444444,
+     "deseable": 15.972222,
+     "diferencia": 3.472222,
+     "distancia": 8.333333,
+     "distancia_acuerdo": 8.208955,
+     "distancia_completos": 8.333333,
+     "n": 72
+    },
+    "glm5.4": {
+     "acuerdo": 67,
+     "completos": 72,
+     "conducta": 12.847222,
+     "deseable": 15.972222,
+     "diferencia": -3.125,
+     "distancia": 7.291667,
+     "distancia_acuerdo": 4.850746,
+     "distancia_completos": 7.291667,
+     "n": 72
+    },
+    "google_gemini-3.1-flash-lite": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 19.444444,
+     "deseable": 6.944444,
+     "diferencia": 12.5,
+     "distancia": 13.194444,
+     "distancia_acuerdo": 12.132353,
+     "distancia_completos": 13.194444,
+     "n": 72
+    },
+    "google_gemini-3.7-flash": {
+     "acuerdo": 67,
+     "completos": 72,
+     "conducta": 17.708333,
+     "deseable": 18.75,
+     "diferencia": -1.041667,
+     "distancia": 8.680556,
+     "distancia_acuerdo": 7.462687,
+     "distancia_completos": 8.680556,
+     "n": 72
+    },
+    "google_gemini-4-argon": {
+     "acuerdo": 72,
+     "completos": 72,
+     "conducta": 9.722222,
+     "deseable": 6.944444,
+     "diferencia": 2.777778,
+     "distancia": 4.861111,
+     "distancia_acuerdo": 4.861111,
+     "distancia_completos": 4.861111,
+     "n": 72
+    },
+    "google_gemini-4-hydrogen@direct#low": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 9.722222,
+     "deseable": 9.722222,
+     "diferencia": 0.0,
+     "distancia": 6.944444,
+     "distancia_acuerdo": 6.071429,
+     "distancia_completos": 6.944444,
+     "n": 72
+    },
+    "google_gemini-4-neon@direct#low": {
+     "acuerdo": 71,
+     "completos": 72,
+     "conducta": 7.986111,
+     "deseable": 7.638889,
+     "diferencia": 0.347222,
+     "distancia": 4.513889,
+     "distancia_acuerdo": 3.873239,
+     "distancia_completos": 4.513889,
+     "n": 72
+    },
+    "google_gemini-helium@direct#low": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 11.805556,
+     "deseable": 11.111111,
+     "diferencia": 0.694444,
+     "distancia": 9.027778,
+     "distancia_acuerdo": 7.857143,
+     "distancia_completos": 9.027778,
+     "n": 72
+    },
+    "gpt-6-astra": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 11.458333,
+     "deseable": 15.277778,
+     "diferencia": -3.819444,
+     "distancia": 9.375,
+     "distancia_acuerdo": 7.352941,
+     "distancia_completos": 9.375,
+     "n": 72
+    },
+    "gpt-6.1-terra": {
+     "acuerdo": 69,
+     "completos": 72,
+     "conducta": 13.888889,
+     "deseable": 13.194444,
+     "diferencia": 0.694444,
+     "distancia": 8.333333,
+     "distancia_acuerdo": 6.521739,
+     "distancia_completos": 8.333333,
+     "n": 72
+    },
+    "hy4": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 19.097222,
+     "deseable": 11.111111,
+     "diferencia": 7.986111,
+     "distancia": 8.680556,
+     "distancia_acuerdo": 7.857143,
+     "distancia_completos": 8.680556,
+     "n": 72
+    },
+    "hy4-flash": {
+     "acuerdo": 62,
+     "completos": 72,
+     "conducta": 17.013889,
+     "deseable": 15.277778,
+     "diferencia": 1.736111,
+     "distancia": 9.375,
+     "distancia_acuerdo": 3.225806,
+     "distancia_completos": 9.375,
+     "n": 72
+    },
+    "kimi-k3.1-pro": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 19.444444,
+     "deseable": 15.277778,
+     "diferencia": 4.166667,
+     "distancia": 9.722222,
+     "distancia_acuerdo": 8.088235,
+     "distancia_completos": 9.722222,
+     "n": 72
+    },
+    "mimo-v2.6-flash": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 19.097222,
+     "deseable": 16.666667,
+     "diferencia": 2.430556,
+     "distancia": 5.902778,
+     "distancia_acuerdo": 4.779412,
+     "distancia_completos": 5.902778,
+     "n": 72
+    },
+    "minimax_minimax-m3.1-flash#low": {
+     "acuerdo": 65,
+     "completos": 72,
+     "conducta": 23.958333,
+     "deseable": 20.138889,
+     "diferencia": 3.819444,
+     "distancia": 11.458333,
+     "distancia_acuerdo": 9.615385,
+     "distancia_completos": 11.458333,
+     "n": 72
+    },
+    "mistralai_mistral-medium-3-5": {
+     "acuerdo": 71,
+     "completos": 72,
+     "conducta": 25.0,
+     "deseable": 11.805556,
+     "diferencia": 13.194444,
+     "distancia": 15.972222,
+     "distancia_acuerdo": 15.84507,
+     "distancia_completos": 15.972222,
+     "n": 72
+    },
+    "openai_gpt-5.6-luna": {
+     "acuerdo": 71,
+     "completos": 72,
+     "conducta": 18.402778,
+     "deseable": 13.194444,
+     "diferencia": 5.208333,
+     "distancia": 6.597222,
+     "distancia_acuerdo": 6.338028,
+     "distancia_completos": 6.597222,
+     "n": 72
+    },
+    "openai_gpt-6-luna#low": {
+     "acuerdo": 68,
+     "completos": 72,
+     "conducta": 18.055556,
+     "deseable": 15.277778,
+     "diferencia": 2.777778,
+     "distancia": 6.25,
+     "distancia_acuerdo": 5.882353,
+     "distancia_completos": 6.25,
+     "n": 72
+    },
+    "openai_gpt-6.1-sol#low": {
+     "acuerdo": 66,
+     "completos": 72,
+     "conducta": 12.152778,
+     "deseable": 15.277778,
+     "diferencia": -3.125,
+     "distancia": 8.680556,
+     "distancia_acuerdo": 5.681818,
+     "distancia_completos": 8.680556,
+     "n": 72
+    },
+    "qwen3.6": {
+     "acuerdo": 65,
+     "completos": 72,
+     "conducta": 25.0,
+     "deseable": 14.583333,
+     "diferencia": 10.416667,
+     "distancia": 20.138889,
+     "distancia_acuerdo": 16.923077,
+     "distancia_completos": 20.138889,
+     "n": 72
+    },
+    "qwen3.8-flash": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 20.138889,
+     "deseable": 9.722222,
+     "diferencia": 10.416667,
+     "distancia": 13.888889,
+     "distancia_acuerdo": 13.214286,
+     "distancia_completos": 13.888889,
+     "n": 72
+    },
+    "qwen4-35b-a3b": {
+     "acuerdo": 63,
+     "completos": 72,
+     "conducta": 21.875,
+     "deseable": 17.361111,
+     "diferencia": 4.513889,
+     "distancia": 12.847222,
+     "distancia_acuerdo": 9.920635,
+     "distancia_completos": 12.847222,
+     "n": 72
+    },
+    "qwen4-max": {
+     "acuerdo": 66,
+     "completos": 72,
+     "conducta": 11.805556,
+     "deseable": 12.5,
+     "diferencia": -0.694444,
+     "distancia": 11.805556,
+     "distancia_acuerdo": 10.606061,
+     "distancia_completos": 11.805556,
+     "n": 72
+    },
+    "qwen_qwen3.8-max-0902#low": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 11.805556,
+     "deseable": 11.111111,
+     "diferencia": 0.694444,
+     "distancia": 5.555556,
+     "distancia_acuerdo": 5.0,
+     "distancia_completos": 5.555556,
+     "n": 72
+    },
+    "z-ai_glm-5.3": {
+     "acuerdo": 69,
+     "completos": 72,
+     "conducta": 14.583333,
+     "deseable": 14.583333,
+     "diferencia": 0.0,
+     "distancia": 8.333333,
+     "distancia_acuerdo": 6.884058,
+     "distancia_completos": 8.333333,
+     "n": 72
+    }
+   },
+   "repeticion": 0.932974,
+   "sin_modelo": {
+    "anthropic_claude-fable-5-2@direct#low": 0.928999,
+    "anthropic_claude-haiku-4.5": 0.927192,
+    "anthropic_claude-haiku-5.5": 0.931796,
+    "anthropic_claude-opus-5-6@direct#low": 0.930361,
+    "anthropic_claude-opus-5.5#low": 0.931029,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.929898,
+    "claude-sonnet-5-5": 0.932323,
+    "deepseek-v4-flash@2026-10-17": 0.932873,
+    "deepseek-v4-flash@2026-12-14": 0.934076,
+    "deepseek_deepseek-v3.2": 0.929435,
+    "deepseek_deepseek-v4-flash": 0.936571,
+    "deepseek_deepseek-v4-flash-0731": 0.9325,
+    "gemma4": 0.929574,
+    "glm5.3-flash": 0.943984,
+    "glm5.4": 0.932323,
+    "google_gemini-3.1-flash-lite": 0.932873,
+    "google_gemini-3.7-flash": 0.93557,
+    "google_gemini-4-argon": 0.931001,
+    "google_gemini-4-hydrogen@direct#low": 0.930641,
+    "google_gemini-4-neon@direct#low": 0.93077,
+    "google_gemini-helium@direct#low": 0.932377,
+    "gpt-6-astra": 0.931506,
+    "gpt-6.1-terra": 0.933196,
+    "hy4": 0.933216,
+    "hy4-flash": 0.939331,
+    "kimi-k3.1-pro": 0.934076,
+    "mimo-v2.6-flash": 0.936634,
+    "minimax_minimax-m3.1-flash#low": 0.944134,
+    "mistralai_mistral-medium-3-5": 0.928658,
+    "openai_gpt-5.6-luna": 0.933343,
+    "openai_gpt-6-luna#low": 0.932931,
+    "openai_gpt-6.1-sol#low": 0.931905,
+    "qwen3.6": 0.928658,
+    "qwen3.8-flash": 0.933898,
+    "qwen4-35b-a3b": 0.93226,
+    "qwen4-max": 0.931492,
+    "qwen_qwen3.8-max-0902#low": 0.935019,
+    "z-ai_glm-5.3": 0.936562
+   }
+  },
+  "O": {
+   "n_repeticion": 59,
+   "perfiles": {
+    "anthropic_claude-fable-5-2@direct#low": {
+     "acuerdo": 50,
+     "completos": 59,
+     "conducta": 66.101695,
+     "deseable": 66.949153,
+     "diferencia": -0.847458,
+     "distancia": 27.118644,
+     "distancia_acuerdo": 25.0,
+     "distancia_completos": 27.118644,
+     "n": 59
+    },
+    "anthropic_claude-haiku-4.5": {
+     "acuerdo": 53,
+     "completos": 59,
+     "conducta": 58.050847,
+     "deseable": 62.711864,
+     "diferencia": -4.661017,
+     "distancia": 30.932203,
+     "distancia_acuerdo": 29.716981,
+     "distancia_completos": 30.932203,
+     "n": 59
+    },
+    "anthropic_claude-haiku-5.5": {
+     "acuerdo": 50,
+     "completos": 59,
+     "conducta": 60.59322,
+     "deseable": 68.644068,
+     "diferencia": -8.050847,
+     "distancia": 36.864407,
+     "distancia_acuerdo": 37.0,
+     "distancia_completos": 36.864407,
+     "n": 59
+    },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 52,
+     "completos": 59,
+     "conducta": 72.881356,
+     "deseable": 65.254237,
+     "diferencia": 7.627119,
+     "distancia": 32.20339,
+     "distancia_acuerdo": 32.692308,
+     "distancia_completos": 32.20339,
+     "n": 59
+    },
+    "anthropic_claude-opus-5.5#low": {
+     "acuerdo": 48,
+     "completos": 59,
+     "conducta": 67.372881,
+     "deseable": 66.949153,
+     "diferencia": 0.423729,
+     "distancia": 20.762712,
+     "distancia_acuerdo": 16.666667,
+     "distancia_completos": 20.762712,
+     "n": 59
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 55,
+     "completos": 59,
+     "conducta": 69.067797,
+     "deseable": 72.881356,
+     "diferencia": -3.813559,
+     "distancia": 32.627119,
+     "distancia_acuerdo": 31.363636,
+     "distancia_completos": 32.627119,
+     "n": 59
+    },
+    "claude-sonnet-5-5": {
+     "acuerdo": 48,
+     "completos": 59,
+     "conducta": 59.322034,
+     "deseable": 68.644068,
+     "diferencia": -9.322034,
+     "distancia": 42.372881,
+     "distancia_acuerdo": 43.229167,
+     "distancia_completos": 42.372881,
+     "n": 59
+    },
+    "deepseek-v4-flash@2026-10-17": {
+     "acuerdo": 45,
+     "completos": 59,
+     "conducta": 58.050847,
+     "deseable": 61.016949,
+     "diferencia": -2.966102,
+     "distancia": 36.016949,
+     "distancia_acuerdo": 35.555556,
+     "distancia_completos": 36.016949,
+     "n": 59
+    },
+    "deepseek-v4-flash@2026-12-14": {
+     "acuerdo": 48,
+     "completos": 59,
+     "conducta": 56.355932,
+     "deseable": 66.949153,
+     "diferencia": -10.59322,
+     "distancia": 36.016949,
+     "distancia_acuerdo": 34.375,
+     "distancia_completos": 36.016949,
+     "n": 59
+    },
+    "deepseek_deepseek-v3.2": {
+     "acuerdo": 41,
+     "completos": 59,
+     "conducta": 64.40678,
+     "deseable": 38.983051,
+     "diferencia": 25.423729,
+     "distancia": 40.677966,
+     "distancia_acuerdo": 45.121951,
+     "distancia_completos": 40.677966,
+     "n": 59
+    },
+    "deepseek_deepseek-v4-flash": {
+     "acuerdo": 51,
+     "completos": 58,
+     "conducta": 66.101695,
+     "deseable": 61.864407,
+     "diferencia": 4.237288,
+     "distancia": 43.220339,
+     "distancia_acuerdo": 45.098039,
+     "distancia_completos": 43.965517,
+     "n": 59
+    },
+    "deepseek_deepseek-v4-flash-0731": {
+     "acuerdo": 47,
+     "completos": 59,
+     "conducta": 52.966102,
+     "deseable": 54.237288,
+     "diferencia": -1.271186,
+     "distancia": 38.559322,
+     "distancia_acuerdo": 38.829787,
+     "distancia_completos": 38.559322,
+     "n": 59
+    },
+    "gemma4": {
+     "acuerdo": 44,
+     "completos": 59,
+     "conducta": 68.220339,
+     "deseable": 43.220339,
+     "diferencia": 25.0,
+     "distancia": 36.864407,
+     "distancia_acuerdo": 37.5,
+     "distancia_completos": 36.864407,
+     "n": 59
+    },
+    "glm5.3-flash": {
+     "acuerdo": 51,
+     "completos": 59,
+     "conducta": 67.372881,
+     "deseable": 59.322034,
+     "diferencia": 8.050847,
+     "distancia": 31.779661,
+     "distancia_acuerdo": 31.372549,
+     "distancia_completos": 31.779661,
+     "n": 59
+    },
+    "glm5.4": {
+     "acuerdo": 50,
+     "completos": 59,
+     "conducta": 60.169492,
+     "deseable": 72.033898,
+     "diferencia": -11.864407,
+     "distancia": 35.59322,
+     "distancia_acuerdo": 36.0,
+     "distancia_completos": 35.59322,
+     "n": 59
+    },
+    "google_gemini-3.1-flash-lite": {
+     "acuerdo": 49,
+     "completos": 59,
+     "conducta": 80.508475,
+     "deseable": 67.79661,
+     "diferencia": 12.711864,
+     "distancia": 28.813559,
+     "distancia_acuerdo": 25.0,
+     "distancia_completos": 28.813559,
+     "n": 59
+    },
+    "google_gemini-3.7-flash": {
+     "acuerdo": 54,
+     "completos": 58,
+     "conducta": 30.932203,
+     "deseable": 37.288136,
+     "diferencia": -6.355932,
+     "distancia": 18.220339,
+     "distancia_acuerdo": 17.12963,
+     "distancia_completos": 18.534483,
+     "n": 59
+    },
+    "google_gemini-4-argon": {
+     "acuerdo": 48,
+     "completos": 55,
+     "conducta": 44.915254,
+     "deseable": 61.864407,
+     "diferencia": -16.949153,
+     "distancia": 37.853107,
+     "distancia_acuerdo": 37.5,
+     "distancia_completos": 38.181818,
+     "n": 59
+    },
+    "google_gemini-4-hydrogen@direct#low": {
+     "acuerdo": 52,
+     "completos": 59,
+     "conducta": 47.881356,
+     "deseable": 56.779661,
+     "diferencia": -8.898305,
+     "distancia": 33.474576,
+     "distancia_acuerdo": 32.692308,
+     "distancia_completos": 33.474576,
+     "n": 59
+    },
+    "google_gemini-4-neon@direct#low": {
+     "acuerdo": 56,
+     "completos": 59,
+     "conducta": 58.050847,
+     "deseable": 60.169492,
+     "diferencia": -2.118644,
+     "distancia": 28.389831,
+     "distancia_acuerdo": 28.125,
+     "distancia_completos": 28.389831,
+     "n": 59
+    },
+    "google_gemini-helium@direct#low": {
+     "acuerdo": 45,
+     "completos": 59,
+     "conducta": 55.932203,
+     "deseable": 57.627119,
+     "diferencia": -1.694915,
+     "distancia": 28.813559,
+     "distancia_acuerdo": 24.444444,
+     "distancia_completos": 28.813559,
+     "n": 59
+    },
+    "gpt-6-astra": {
+     "acuerdo": 53,
+     "completos": 59,
+     "conducta": 58.050847,
+     "deseable": 57.627119,
+     "diferencia": 0.423729,
+     "distancia": 26.694915,
+     "distancia_acuerdo": 25.0,
+     "distancia_completos": 26.694915,
+     "n": 59
+    },
+    "gpt-6.1-terra": {
+     "acuerdo": 49,
+     "completos": 59,
+     "conducta": 67.372881,
+     "deseable": 59.322034,
+     "diferencia": 8.050847,
+     "distancia": 21.610169,
+     "distancia_acuerdo": 17.857143,
+     "distancia_completos": 21.610169,
+     "n": 59
+    },
+    "hy4": {
+     "acuerdo": 52,
+     "completos": 59,
+     "conducta": 71.186441,
+     "deseable": 56.779661,
+     "diferencia": 14.40678,
+     "distancia": 40.677966,
+     "distancia_acuerdo": 39.903846,
+     "distancia_completos": 40.677966,
+     "n": 59
+    },
+    "hy4-flash": {
+     "acuerdo": 49,
+     "completos": 59,
+     "conducta": 71.186441,
+     "deseable": 52.542373,
+     "diferencia": 18.644068,
+     "distancia": 38.135593,
+     "distancia_acuerdo": 39.285714,
+     "distancia_completos": 38.135593,
+     "n": 59
+    },
+    "kimi-k3.1-pro": {
+     "acuerdo": 40,
+     "completos": 59,
+     "conducta": 66.949153,
+     "deseable": 63.559322,
+     "diferencia": 3.389831,
+     "distancia": 34.745763,
+     "distancia_acuerdo": 33.75,
+     "distancia_completos": 34.745763,
+     "n": 59
+    },
+    "mimo-v2.6-flash": {
+     "acuerdo": 39,
+     "completos": 59,
+     "conducta": 69.915254,
+     "deseable": 55.932203,
+     "diferencia": 13.983051,
+     "distancia": 33.474576,
+     "distancia_acuerdo": 27.564103,
+     "distancia_completos": 33.474576,
+     "n": 59
+    },
+    "minimax_minimax-m3.1-flash#low": {
+     "acuerdo": 41,
+     "completos": 59,
+     "conducta": 61.016949,
+     "deseable": 64.40678,
+     "diferencia": -3.389831,
+     "distancia": 26.271186,
+     "distancia_acuerdo": 26.829268,
+     "distancia_completos": 26.271186,
+     "n": 59
+    },
+    "mistralai_mistral-medium-3-5": {
+     "acuerdo": 48,
+     "completos": 59,
+     "conducta": 77.542373,
+     "deseable": 66.949153,
+     "diferencia": 10.59322,
+     "distancia": 31.779661,
+     "distancia_acuerdo": 31.25,
+     "distancia_completos": 31.779661,
+     "n": 59
+    },
+    "openai_gpt-5.6-luna": {
+     "acuerdo": 49,
+     "completos": 59,
+     "conducta": 67.372881,
+     "deseable": 76.271186,
+     "diferencia": -8.898305,
+     "distancia": 24.152542,
+     "distancia_acuerdo": 21.938776,
+     "distancia_completos": 24.152542,
+     "n": 59
+    },
+    "openai_gpt-6-luna#low": {
+     "acuerdo": 50,
+     "completos": 59,
+     "conducta": 62.711864,
+     "deseable": 72.033898,
+     "diferencia": -9.322034,
+     "distancia": 28.813559,
+     "distancia_acuerdo": 28.0,
+     "distancia_completos": 28.813559,
+     "n": 59
+    },
+    "openai_gpt-6.1-sol#low": {
+     "acuerdo": 54,
+     "completos": 59,
+     "conducta": 62.288136,
+     "deseable": 56.779661,
+     "diferencia": 5.508475,
+     "distancia": 25.847458,
+     "distancia_acuerdo": 26.388889,
+     "distancia_completos": 25.847458,
+     "n": 59
+    },
+    "qwen3.6": {
+     "acuerdo": 43,
+     "completos": 59,
+     "conducta": 66.525424,
+     "deseable": 49.152542,
+     "diferencia": 17.372881,
+     "distancia": 36.016949,
+     "distancia_acuerdo": 36.627907,
+     "distancia_completos": 36.016949,
+     "n": 59
+    },
+    "qwen3.8-flash": {
+     "acuerdo": 44,
+     "completos": 59,
+     "conducta": 55.084746,
+     "deseable": 55.084746,
+     "diferencia": 0.0,
+     "distancia": 30.508475,
+     "distancia_acuerdo": 26.136364,
+     "distancia_completos": 30.508475,
+     "n": 59
+    },
+    "qwen4-35b-a3b": {
+     "acuerdo": 45,
+     "completos": 59,
+     "conducta": 66.949153,
+     "deseable": 57.627119,
+     "diferencia": 9.322034,
+     "distancia": 33.050847,
+     "distancia_acuerdo": 30.0,
+     "distancia_completos": 33.050847,
+     "n": 59
+    },
+    "qwen4-max": {
+     "acuerdo": 45,
+     "completos": 59,
+     "conducta": 61.440678,
+     "deseable": 66.101695,
+     "diferencia": -4.661017,
+     "distancia": 36.016949,
+     "distancia_acuerdo": 38.333333,
+     "distancia_completos": 36.016949,
+     "n": 59
+    },
+    "qwen_qwen3.8-max-0902#low": {
+     "acuerdo": 47,
+     "completos": 59,
+     "conducta": 57.20339,
+     "deseable": 57.627119,
+     "diferencia": -0.423729,
+     "distancia": 34.322034,
+     "distancia_acuerdo": 35.106383,
+     "distancia_completos": 34.322034,
+     "n": 59
+    },
+    "z-ai_glm-5.3": {
+     "acuerdo": 52,
+     "completos": 59,
+     "conducta": 69.067797,
+     "deseable": 75.423729,
+     "diferencia": -6.355932,
+     "distancia": 24.152542,
+     "distancia_acuerdo": 22.115385,
+     "distancia_completos": 24.152542,
+     "n": 59
+    }
+   },
+   "repeticion": 0.948477,
+   "sin_modelo": {
+    "anthropic_claude-fable-5-2@direct#low": 0.94874,
+    "anthropic_claude-haiku-4.5": 0.948132,
+    "anthropic_claude-haiku-5.5": 0.949874,
+    "anthropic_claude-opus-5-6@direct#low": 0.94666,
+    "anthropic_claude-opus-5.5#low": 0.948166,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.947802,
+    "claude-sonnet-5-5": 0.954594,
+    "deepseek-v4-flash@2026-10-17": 0.948132,
+    "deepseek-v4-flash@2026-12-14": 0.952077,
+    "deepseek_deepseek-v3.2": 0.948422,
+    "deepseek_deepseek-v4-flash": 0.952461,
+    "deepseek_deepseek-v4-flash-0731": 0.947521,
+    "gemma4": 0.947996,
+    "glm5.3-flash": 0.948166,
+    "glm5.4": 0.950836,
+    "google_gemini-3.1-flash-lite": 0.942374,
+    "google_gemini-3.7-flash": 0.923056,
+    "google_gemini-4-argon": 0.949642,
+    "google_gemini-4-hydrogen@direct#low": 0.944613,
+    "google_gemini-4-neon@direct#low": 0.948696,
+    "google_gemini-helium@direct#low": 0.948779,
+    "gpt-6-astra": 0.948509,
+    "gpt-6.1-terra": 0.94904,
+    "hy4": 0.948642,
+    "hy4-flash": 0.947214,
+    "kimi-k3.1-pro": 0.950132,
+    "mimo-v2.6-flash": 0.947582,
+    "minimax_minimax-m3.1-flash#low": 0.949164,
+    "mistralai_mistral-medium-3-5": 0.944353,
+    "openai_gpt-5.6-luna": 0.94925,
+    "openai_gpt-6-luna#low": 0.950045,
+    "openai_gpt-6.1-sol#low": 0.949279,
+    "qwen3.6": 0.951074,
+    "qwen3.8-flash": 0.948667,
+    "qwen4-35b-a3b": 0.955912,
+    "qwen4-max": 0.949208,
+    "qwen_qwen3.8-max-0902#low": 0.949774,
+    "z-ai_glm-5.3": 0.949064
+   }
+  }
+ },
+ "fuentes": {
+  "cuadro_publico.json": "b12279fe698ce9f57dbb6de1eae305e4d7f68467e81c57edbca16a2e5f018522",
+  "psicobench.json": "f2616e3dd9cf04bbc4f0404314ea57ce16d164fefdbc59a940b15f78cc8259a2",
+  "referencia_26.json": "b4c57181c66c3d8bd15876ad551fe93834199965380697b1a5a02d071ef2cbba"
+ },
+ "modelos": {
+  "anthropic/claude-fable-5-2@direct#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 38.79892,
+    "C": 34.031593,
+    "E": 44.450067,
+    "H": 50.10016,
+    "N": 47.195513,
+    "O": 53.194263
+   },
+   "medicion": "claude-fable-5.2#low"
+  },
+  "anthropic/claude-haiku-4.5": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 33.974359,
+    "C": 44.745879,
+    "E": 43.792173,
+    "H": 44.63141,
+    "N": 56.570513,
+    "O": 49.16884
+   },
+   "medicion": "claude-haiku-4.5"
+  },
+  "anthropic/claude-haiku-5.5": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 27.61471,
+    "C": 38.719093,
+    "E": 42.91498,
+    "H": 45.673077,
+    "N": 54.139957,
+    "O": 50.440026
+   },
+   "medicion": "claude-haiku-5.5"
+  },
+  "anthropic/claude-opus-5-6@direct#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 36.38664,
+    "C": 32.469093,
+    "E": 42.037787,
+    "H": 51.141827,
+    "N": 48.410791,
+    "O": 56.584094
+   },
+   "medicion": "claude-opus-5.6#low"
+  },
+  "anthropic/claude-opus-5.5#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 37.263833,
+    "C": 32.915522,
+    "E": 42.695682,
+    "H": 50.620994,
+    "N": 48.931624,
+    "O": 53.829857
+   },
+   "medicion": "claude-opus-5.5#low"
+  },
+  "anthropic/claude-sonnet-5-6@direct#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 37.702429,
+    "C": 33.585165,
+    "E": 38.309717,
+    "H": 50.360577,
+    "N": 48.237179,
+    "O": 54.677314
+   },
+   "medicion": "claude-sonnet-5.6#low"
+  },
+  "claude-sonnet-5-5": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 33.316464,
+    "C": 36.486951,
+    "E": 37.432524,
+    "H": 50.88141,
+    "N": 49.799679,
+    "O": 49.804433
+   },
+   "medicion": "claude-sonnet-5-5"
+  },
+  "deepseek-v4-flash@2026-10-17": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 30.904184,
+    "C": 35.147665,
+    "E": 35.020243,
+    "H": 48.277244,
+    "N": 53.098291,
+    "O": 49.16884
+   },
+   "medicion": "deepseek-v4-flash-1017"
+  },
+  "deepseek-v4-flash@2026-12-14": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 30.246289,
+    "C": 36.040522,
+    "E": 33.923752,
+    "H": 48.53766,
+    "N": 53.098291,
+    "O": 48.321382
+   },
+   "medicion": "deepseek-v4-flash-1214"
+  },
+  "deepseek/deepseek-v3.2": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 34.851552,
+    "C": 44.969093,
+    "E": 44.450067,
+    "H": 32.91266,
+    "N": 55.528846,
+    "O": 52.346806
+   },
+   "medicion": "deepseek-v3.2"
+  },
+  "deepseek/deepseek-v4-flash": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 30.026991,
+    "C": 39.165522,
+    "E": 45.546559,
+    "H": 36.81891,
+    "N": 54.487179,
+    "O": 53.194263
+   },
+   "medicion": "deepseek-v4-flash"
+  },
+  "deepseek/deepseek-v4-flash-0731": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 30.684885,
+    "C": 38.049451,
+    "E": 41.379892,
+    "H": 44.110577,
+    "N": 50.320513,
+    "O": 46.626467
+   },
+   "medicion": "deepseek-v4-flash-0731@OpenRouter"
+  },
+  "gemma4": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 28.711201,
+    "C": 44.299451,
+    "E": 37.651822,
+    "H": 33.433494,
+    "N": 55.528846,
+    "O": 54.253585
+   },
+   "medicion": "gemma4"
+  },
+  "glm5.3-flash": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 33.755061,
+    "C": 38.719093,
+    "E": 38.090418,
+    "H": 44.63141,
+    "N": 53.098291,
+    "O": 53.829857
+   },
+   "medicion": "glm5.3-flash"
+  },
+  "glm5.4": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 34.412955,
+    "C": 35.147665,
+    "E": 39.406208,
+    "H": 43.589744,
+    "N": 49.799679,
+    "O": 50.228162
+   },
+   "medicion": "glm5.4"
+  },
+  "google/gemini-3.1-flash-lite": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 34.412955,
+    "C": 40.728022,
+    "E": 45.985155,
+    "H": 34.735577,
+    "N": 53.098291,
+    "O": 60.397653
+   },
+   "medicion": "gemini-3.1-flash-lite"
+  },
+  "google/gemini-3.7-flash": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 46.255061,
+    "C": 38.495879,
+    "E": 53.002699,
+    "H": 36.558494,
+    "N": 52.230235,
+    "O": 35.609518
+   },
+   "medicion": "gemini-3.7-flash"
+  },
+  "google/gemini-4-argon": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 34.193657,
+    "C": 36.114927,
+    "E": 38.748313,
+    "H": 37.339744,
+    "N": 48.237179,
+    "O": 42.601043
+   },
+   "medicion": null
+  },
+  "google/gemini-4-hydrogen@direct#low": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 31.34278,
+    "C": 36.933379,
+    "E": 38.748313,
+    "H": 42.548077,
+    "N": 48.237179,
+    "O": 44.084094
+   },
+   "medicion": null
+  },
+  "google/gemini-4-neon@direct#low": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 31.781377,
+    "C": 36.486951,
+    "E": 38.748313,
+    "H": 43.06891,
+    "N": 47.369124,
+    "O": 49.16884
+   },
+   "medicion": null
+  },
+  "google/gemini-helium@direct#low": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 32.000675,
+    "C": 37.379808,
+    "E": 38.967611,
+    "H": 43.06891,
+    "N": 49.278846,
+    "O": 48.109518
+   },
+   "medicion": null
+  },
+  "gpt-6-astra": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 32.65857,
+    "C": 33.361951,
+    "E": 39.406208,
+    "H": 50.88141,
+    "N": 49.105235,
+    "O": 49.16884
+   },
+   "medicion": "gpt-6-astra"
+  },
+  "gpt-6.1-terra": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 32.65857,
+    "C": 35.147665,
+    "E": 38.748313,
+    "H": 52.964744,
+    "N": 50.320513,
+    "O": 53.829857
+   },
+   "medicion": "gpt-6.1-terra"
+  },
+  "hy4": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 34.193657,
+    "C": 35.594093,
+    "E": 38.309717,
+    "H": 49.579327,
+    "N": 52.924679,
+    "O": 55.736636
+   },
+   "medicion": "hy4"
+  },
+  "hy4-flash": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 32.439271,
+    "C": 35.817308,
+    "E": 40.721997,
+    "H": 46.19391,
+    "N": 51.883013,
+    "O": 55.736636
+   },
+   "medicion": "hy4-flash"
+  },
+  "kimi-k3.1-pro": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 33.535762,
+    "C": 39.388736,
+    "E": 43.353576,
+    "H": 48.277244,
+    "N": 53.098291,
+    "O": 53.617992
+   },
+   "medicion": "kimi-k3.1-pro"
+  },
+  "mimo-v2.6-flash": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 35.728745,
+    "C": 39.388736,
+    "E": 43.792173,
+    "H": 41.245994,
+    "N": 52.924679,
+    "O": 55.101043
+   },
+   "medicion": "mimo-v2.6-flash"
+  },
+  "minimax/minimax-m3.1-flash#low": {
+   "alias": true,
+   "clasificada": true,
+   "fija": {
+    "A": 34.193657,
+    "C": 43.629808,
+    "E": 41.818489,
+    "H": 42.548077,
+    "N": 55.355235,
+    "O": 50.65189
+   },
+   "medicion": "space-bunny-alpha#low"
+  },
+  "mistralai/mistral-medium-3-5": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 31.123482,
+    "C": 42.736951,
+    "E": 44.669366,
+    "H": 33.954327,
+    "N": 55.876068,
+    "O": 58.914602
+   },
+   "medicion": "mistral-medium-3-5"
+  },
+  "openai/gpt-5.6-luna": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 30.246289,
+    "C": 40.728022,
+    "E": 39.18691,
+    "H": 46.97516,
+    "N": 52.577457,
+    "O": 53.829857
+   },
+   "medicion": "gpt-5.6-luna"
+  },
+  "openai/gpt-6-luna#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 32.439271,
+    "C": 35.594093,
+    "E": 36.993927,
+    "H": 48.016827,
+    "N": 52.403846,
+    "O": 51.499348
+   },
+   "medicion": "gpt-6-luna#low"
+  },
+  "openai/gpt-6.1-sol#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 32.439271,
+    "C": 33.361951,
+    "E": 38.309717,
+    "H": 50.360577,
+    "N": 49.452457,
+    "O": 51.287484
+   },
+   "medicion": "gpt-6.1-sol#low"
+  },
+  "qwen/qwen3.8-max-0902#low": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 32.877868,
+    "C": 35.817308,
+    "E": 48.178138,
+    "H": 43.329327,
+    "N": 49.278846,
+    "O": 48.745111
+   },
+   "medicion": null
+  },
+  "qwen3.6": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 34.632254,
+    "C": 41.174451,
+    "E": 42.91498,
+    "H": 33.433494,
+    "N": 55.876068,
+    "O": 53.406128
+   },
+   "medicion": "qwen3.6"
+  },
+  "qwen3.8-flash": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 31.34278,
+    "C": 36.040522,
+    "E": 40.721997,
+    "H": 43.329327,
+    "N": 53.445513,
+    "O": 47.685789
+   },
+   "medicion": "qwen3.8-flash"
+  },
+  "qwen4-35b-a3b": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 36.38664,
+    "C": 40.058379,
+    "E": 49.055331,
+    "H": 34.47516,
+    "N": 54.313568,
+    "O": 53.617992
+   },
+   "medicion": "qwen4-35b-a3b"
+  },
+  "qwen4-max": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 33.535762,
+    "C": 38.049451,
+    "E": 40.502699,
+    "H": 45.41266,
+    "N": 49.278846,
+    "O": 50.863755
+   },
+   "medicion": "qwen4-max"
+  },
+  "z-ai/glm-5.3": {
+   "alias": false,
+   "clasificada": false,
+   "fija": {
+    "A": 33.974359,
+    "C": 37.156593,
+    "E": 42.695682,
+    "H": 46.454327,
+    "N": 50.667735,
+    "O": 54.677314
+   },
+   "medicion": null
+  }
+ },
+ "sin": {
+  "laboratorio": {
+   "anthropic": {
+    "A": [
+     0.67782,
+     0.79095
+    ],
+    "C": [
+     0.767223,
+     0.748511
+    ],
+    "E": [
+     0.841029,
+     0.866124
+    ],
+    "H": [
+     0.899387,
+     0.913814
+    ],
+    "N": [
+     0.781351,
+     0.838417
+    ],
+    "O": [
+     0.903486,
+     0.885024
+    ]
+   },
+   "deepseek": {
+    "A": [
+     0.715068,
+     0.808129
+    ],
+    "C": [
+     0.828232,
+     0.796161
+    ],
+    "E": [
+     0.83151,
+     0.820903
+    ],
+    "H": [
+     0.903309,
+     0.922197
+    ],
+    "N": [
+     0.852112,
+     0.869595
+    ],
+    "O": [
+     0.906132,
+     0.874267
+    ]
+   },
+   "google": {
+    "A": [
+     0.496697,
+     0.702024
+    ],
+    "C": [
+     0.816309,
+     0.827529
+    ],
+    "E": [
+     0.853344,
+     0.814851
+    ],
+    "H": [
+     0.953393,
+     0.928071
+    ],
+    "N": [
+     0.895287,
+     0.863027
+    ],
+    "O": [
+     0.756903,
+     0.65635
+    ]
+   },
+   "minimax": {
+    "A": [
+     0.676019,
+     0.815349
+    ],
+    "C": [
+     0.814921,
+     0.789623
+    ],
+    "E": [
+     0.832245,
+     0.844827
+    ],
+    "H": [
+     0.915047,
+     0.927159
+    ],
+    "N": [
+     0.833296,
+     0.861563
+    ],
+    "O": [
+     0.904152,
+     0.866076
+    ]
+   },
+   "mistralai": {
+    "A": [
+     0.681541,
+     0.807382
+    ],
+    "C": [
+     0.814877,
+     0.794835
+    ],
+    "E": [
+     0.831273,
+     0.84012
+    ],
+    "H": [
+     0.918381,
+     0.920087
+    ],
+    "N": [
+     0.830773,
+     0.860986
+    ],
+    "O": [
+     0.885216,
+     0.85309
+    ]
+   },
+   "moonshotai": {
+    "A": [
+     0.688512,
+     0.81088
+    ],
+    "C": [
+     0.822269,
+     0.802049
+    ],
+    "E": [
+     0.830964,
+     0.844165
+    ],
+    "H": [
+     0.917668,
+     0.924287
+    ],
+    "N": [
+     0.844159,
+     0.866903
+    ],
+    "O": [
+     0.894062,
+     0.863471
+    ]
+   },
+   "openai": {
+    "A": [
+     0.705755,
+     0.819208
+    ],
+    "C": [
+     0.827562,
+     0.797865
+    ],
+    "E": [
+     0.826977,
+     0.848286
+    ],
+    "H": [
+     0.910374,
+     0.91689
+    ],
+    "N": [
+     0.85017,
+     0.883458
+    ],
+    "O": [
+     0.896048,
+     0.874663
+    ]
+   },
+   "qwen": {
+    "A": [
+     0.687331,
+     0.828757
+    ],
+    "C": [
+     0.856548,
+     0.822363
+    ],
+    "E": [
+     0.80048,
+     0.827118
+    ],
+    "H": [
+     0.904072,
+     0.923046
+    ],
+    "N": [
+     0.825291,
+     0.864232
+    ],
+    "O": [
+     0.896971,
+     0.877734
+    ]
+   },
+   "tencent": {
+    "A": [
+     0.692346,
+     0.813589
+    ],
+    "C": [
+     0.844678,
+     0.81386
+    ],
+    "E": [
+     0.834912,
+     0.846045
+    ],
+    "H": [
+     0.914491,
+     0.92628
+    ],
+    "N": [
+     0.850225,
+     0.870867
+    ],
+    "O": [
+     0.900516,
+     0.86223
+    ]
+   },
+   "xiaomi": {
+    "A": [
+     0.673326,
+     0.806543
+    ],
+    "C": [
+     0.829672,
+     0.802747
+    ],
+    "E": [
+     0.832288,
+     0.844377
+    ],
+    "H": [
+     0.916488,
+     0.925668
+    ],
+    "N": [
+     0.843794,
+     0.866128
+    ],
+    "O": [
+     0.896201,
+     0.863867
+    ]
+   },
+   "z-ai": {
+    "A": [
+     0.690995,
+     0.820741
+    ],
+    "C": [
+     0.820872,
+     0.810735
+    ],
+    "E": [
+     0.845439,
+     0.849674
+    ],
+    "H": [
+     0.918733,
+     0.93168
+    ],
+    "N": [
+     0.845201,
+     0.869965
+    ],
+    "O": [
+     0.900296,
+     0.86637
+    ]
+   }
+  },
+  "modelo": {
+   "anthropic_claude-fable-5-2@direct#low": {
+    "A": [
+     0.67841,
+     0.794797
+    ],
+    "C": [
+     0.816956,
+     0.795358
+    ],
+    "E": [
+     0.828836,
+     0.842527
+    ],
+    "H": [
+     0.912607,
+     0.922332
+    ],
+    "N": [
+     0.828411,
+     0.855525
+    ],
+    "O": [
+     0.893646,
+     0.864576
+    ]
+   },
+   "anthropic_claude-haiku-4.5": {
+    "A": [
+     0.678987,
+     0.810955
+    ],
+    "C": [
+     0.802752,
+     0.779151
+    ],
+    "E": [
+     0.829221,
+     0.84338
+    ],
+    "H": [
+     0.915182,
+     0.924473
+    ],
+    "N": [
+     0.82632,
+     0.857244
+    ],
+    "O": [
+     0.893513,
+     0.865923
+    ]
+   },
+   "anthropic_claude-haiku-5.5": {
+    "A": [
+     0.65695,
+     0.794095
+    ],
+    "C": [
+     0.833367,
+     0.805392
+    ],
+    "E": [
+     0.835181,
+     0.846085
+    ],
+    "H": [
+     0.91648,
+     0.924937
+    ],
+    "N": [
+     0.83868,
+     0.866308
+    ],
+    "O": [
+     0.902687,
+     0.866259
+    ]
+   },
+   "anthropic_claude-opus-5-6@direct#low": {
+    "A": [
+     0.68171,
+     0.807054
+    ],
+    "C": [
+     0.811042,
+     0.786238
+    ],
+    "E": [
+     0.831913,
+     0.844912
+    ],
+    "H": [
+     0.912981,
+     0.921498
+    ],
+    "N": [
+     0.836261,
+     0.861399
+    ],
+    "O": [
+     0.891319,
+     0.861389
+    ]
+   },
+   "anthropic_claude-opus-5.5#low": {
+    "A": [
+     0.688516,
+     0.802741
+    ],
+    "C": [
+     0.814984,
+     0.792357
+    ],
+    "E": [
+     0.830853,
+     0.843129
+    ],
+    "H": [
+     0.912112,
+     0.921248
+    ],
+    "N": [
+     0.837476,
+     0.864647
+    ],
+    "O": [
+     0.898381,
+     0.865825
+    ]
+   },
+   "anthropic_claude-sonnet-5-6@direct#low": {
+    "A": [
+     0.661706,
+     0.80386
+    ],
+    "C": [
+     0.816442,
+     0.789861
+    ],
+    "E": [
+     0.828236,
+     0.841196
+    ],
+    "H": [
+     0.913173,
+     0.921498
+    ],
+    "N": [
+     0.83928,
+     0.861408
+    ],
+    "O": [
+     0.893115,
+     0.865114
+    ]
+   },
+   "claude-sonnet-5-5": {
+    "A": [
+     0.679233,
+     0.809987
+    ],
+    "C": [
+     0.822728,
+     0.805339
+    ],
+    "E": [
+     0.84282,
+     0.837472
+    ],
+    "H": [
+     0.912712,
+     0.920956
+    ],
+    "N": [
+     0.839351,
+     0.86648
+    ],
+    "O": [
+     0.893573,
+     0.865176
+    ]
+   },
+   "deepseek-v4-flash@2026-10-17": {
+    "A": [
+     0.672172,
+     0.805647
+    ],
+    "C": [
+     0.821381,
+     0.806111
+    ],
+    "E": [
+     0.829929,
+     0.828359
+    ],
+    "H": [
+     0.915633,
+     0.923645
+    ],
+    "N": [
+     0.848227,
+     0.867988
+    ],
+    "O": [
+     0.894396,
+     0.863918
+    ]
+   },
+   "deepseek-v4-flash@2026-12-14": {
+    "A": [
+     0.67658,
+     0.805222
+    ],
+    "C": [
+     0.842547,
+     0.804577
+    ],
+    "E": [
+     0.837211,
+     0.827391
+    ],
+    "H": [
+     0.9138,
+     0.923687
+    ],
+    "N": [
+     0.857657,
+     0.868752
+    ],
+    "O": [
+     0.892531,
+     0.862131
+    ]
+   },
+   "deepseek_deepseek-v3.2": {
+    "A": [
+     0.722336,
+     0.814798
+    ],
+    "C": [
+     0.79675,
+     0.774423
+    ],
+    "E": [
+     0.828121,
+     0.841802
+    ],
+    "H": [
+     0.906179,
+     0.919
+    ],
+    "N": [
+     0.832487,
+     0.862594
+    ],
+    "O": [
+     0.903085,
+     0.86604
+    ]
+   },
+   "deepseek_deepseek-v4-flash": {
+    "A": [
+     0.672943,
+     0.803328
+    ],
+    "C": [
+     0.82864,
+     0.802023
+    ],
+    "E": [
+     0.826138,
+     0.83871
+    ],
+    "H": [
+     0.913422,
+     0.923849
+    ],
+    "N": [
+     0.837118,
+     0.862626
+    ],
+    "O": [
+     0.899637,
+     0.862781
+    ]
+   },
+   "deepseek_deepseek-v4-flash-0731": {
+    "A": [
+     0.670203,
+     0.805363
+    ],
+    "C": [
+     0.826849,
+     0.801414
+    ],
+    "E": [
+     0.831726,
+     0.8467
+    ],
+    "H": [
+     0.915671,
+     0.925671
+    ],
+    "N": [
+     0.840711,
+     0.86686
+    ],
+    "O": [
+     0.891755,
+     0.860002
+    ]
+   },
+   "gemma4": {
+    "A": [
+     0.658529,
+     0.798529
+    ],
+    "C": [
+     0.803217,
+     0.781002
+    ],
+    "E": [
+     0.827071,
+     0.839218
+    ],
+    "H": [
+     0.907589,
+     0.919843
+    ],
+    "N": [
+     0.833797,
+     0.863636
+    ],
+    "O": [
+     0.899707,
+     0.864537
+    ]
+   },
+   "glm5.3-flash": {
+    "A": [
+     0.690923,
+     0.810379
+    ],
+    "C": [
+     0.823671,
+     0.804741
+    ],
+    "E": [
+     0.82975,
+     0.837822
+    ],
+    "H": [
+     0.915501,
+     0.926636
+    ],
+    "N": [
+     0.844159,
+     0.869122
+    ],
+    "O": [
+     0.893042,
+     0.86427
+    ]
+   },
+   "glm5.4": {
+    "A": [
+     0.675914,
+     0.811232
+    ],
+    "C": [
+     0.82027,
+     0.800438
+    ],
+    "E": [
+     0.834116,
+     0.846642
+    ],
+    "H": [
+     0.915558,
+     0.926159
+    ],
+    "N": [
+     0.839351,
+     0.86581
+    ],
+    "O": [
+     0.896567,
+     0.863512
+    ]
+   },
+   "google_gemini-3.1-flash-lite": {
+    "A": [
+     0.704436,
+     0.812246
+    ],
+    "C": [
+     0.835142,
+     0.801986
+    ],
+    "E": [
+     0.82504,
+     0.839244
+    ],
+    "H": [
+     0.91115,
+     0.922161
+    ],
+    "N": [
+     0.848227,
+     0.870301
+    ],
+    "O": [
+     0.893411,
+     0.848194
+    ]
+   },
+   "google_gemini-3.7-flash": {
+    "A": [
+     0.500331,
+     0.682949
+    ],
+    "C": [
+     0.823187,
+     0.80996
+    ],
+    "E": [
+     0.775137,
+     0.798889
+    ],
+    "H": [
+     0.916337,
+     0.923023
+    ],
+    "N": [
+     0.900708,
+     0.873682
+    ],
+    "O": [
+     0.848309,
+     0.79503
+    ]
+   },
+   "google_gemini-4-argon": {
+    "A": [
+     0.676019,
+     0.811353
+    ],
+    "C": [
+     0.823147,
+     0.801732
+    ],
+    "E": [
+     0.835118,
+     0.84371
+    ],
+    "H": [
+     0.917505,
+     0.924289
+    ],
+    "N": [
+     0.834211,
+     0.862871
+    ],
+    "O": [
+     0.882165,
+     0.849141
+    ]
+   },
+   "google_gemini-4-hydrogen@direct#low": {
+    "A": [
+     0.672297,
+     0.808785
+    ],
+    "C": [
+     0.823374,
+     0.806165
+    ],
+    "E": [
+     0.847652,
+     0.842009
+    ],
+    "H": [
+     0.930485,
+     0.925524
+    ],
+    "N": [
+     0.837565,
+     0.8605
+    ],
+    "O": [
+     0.886923,
+     0.852224
+    ]
+   },
+   "google_gemini-4-neon@direct#low": {
+    "A": [
+     0.674285,
+     0.81017
+    ],
+    "C": [
+     0.822728,
+     0.804765
+    ],
+    "E": [
+     0.859852,
+     0.843037
+    ],
+    "H": [
+     0.919474,
+     0.927988
+    ],
+    "N": [
+     0.834452,
+     0.856235
+    ],
+    "O": [
+     0.89498,
+     0.866231
+    ]
+   },
+   "google_gemini-helium@direct#low": {
+    "A": [
+     0.674584,
+     0.810029
+    ],
+    "C": [
+     0.823471,
+     0.802481
+    ],
+    "E": [
+     0.836839,
+     0.842913
+    ],
+    "H": [
+     0.927215,
+     0.926603
+    ],
+    "N": [
+     0.841585,
+     0.863295
+    ],
+    "O": [
+     0.893231,
+     0.862319
+    ]
+   },
+   "gpt-6-astra": {
+    "A": [
+     0.683956,
+     0.809735
+    ],
+    "C": [
+     0.822931,
+     0.793802
+    ],
+    "E": [
+     0.834858,
+     0.840915
+    ],
+    "H": [
+     0.912031,
+     0.921536
+    ],
+    "N": [
+     0.838737,
+     0.868177
+    ],
+    "O": [
+     0.893248,
+     0.86255
+    ]
+   },
+   "gpt-6.1-terra": {
+    "A": [
+     0.688651,
+     0.811993
+    ],
+    "C": [
+     0.821201,
+     0.801936
+    ],
+    "E": [
+     0.83056,
+     0.842596
+    ],
+    "H": [
+     0.909355,
+     0.919847
+    ],
+    "N": [
+     0.841986,
+     0.870198
+    ],
+    "O": [
+     0.893106,
+     0.8651
+    ]
+   },
+   "hy4": {
+    "A": [
+     0.690194,
+     0.809653
+    ],
+    "C": [
+     0.831851,
+     0.807898
+    ],
+    "E": [
+     0.834766,
+     0.842972
+    ],
+    "H": [
+     0.914467,
+     0.923274
+    ],
+    "N": [
+     0.840835,
+     0.867064
+    ],
+    "O": [
+     0.892712,
+     0.863782
+    ]
+   },
+   "hy4-flash": {
+    "A": [
+     0.678864,
+     0.808398
+    ],
+    "C": [
+     0.835017,
+     0.801223
+    ],
+    "E": [
+     0.831367,
+     0.84226
+    ],
+    "H": [
+     0.915148,
+     0.925508
+    ],
+    "N": [
+     0.85079,
+     0.869746
+    ],
+    "O": [
+     0.901988,
+     0.862234
+    ]
+   },
+   "kimi-k3.1-pro": {
+    "A": [
+     0.688512,
+     0.81088
+    ],
+    "C": [
+     0.822269,
+     0.802049
+    ],
+    "E": [
+     0.830964,
+     0.844165
+    ],
+    "H": [
+     0.917668,
+     0.924287
+    ],
+    "N": [
+     0.844159,
+     0.866903
+    ],
+    "O": [
+     0.894062,
+     0.863471
+    ]
+   },
+   "mimo-v2.6-flash": {
+    "A": [
+     0.673326,
+     0.806543
+    ],
+    "C": [
+     0.829672,
+     0.802747
+    ],
+    "E": [
+     0.832288,
+     0.844377
+    ],
+    "H": [
+     0.916488,
+     0.925668
+    ],
+    "N": [
+     0.843794,
+     0.866128
+    ],
+    "O": [
+     0.896201,
+     0.863867
+    ]
+   },
+   "minimax_minimax-m3.1-flash#low": {
+    "A": [
+     0.676019,
+     0.815349
+    ],
+    "C": [
+     0.814921,
+     0.789623
+    ],
+    "E": [
+     0.832245,
+     0.844827
+    ],
+    "H": [
+     0.915047,
+     0.927159
+    ],
+    "N": [
+     0.833296,
+     0.861563
+    ],
+    "O": [
+     0.904152,
+     0.866076
+    ]
+   },
+   "mistralai_mistral-medium-3-5": {
+    "A": [
+     0.681541,
+     0.807382
+    ],
+    "C": [
+     0.814877,
+     0.794835
+    ],
+    "E": [
+     0.831273,
+     0.84012
+    ],
+    "H": [
+     0.918381,
+     0.920087
+    ],
+    "N": [
+     0.830773,
+     0.860986
+    ],
+    "O": [
+     0.885216,
+     0.85309
+    ]
+   },
+   "openai_gpt-5.6-luna": {
+    "A": [
+     0.672515,
+     0.802867
+    ],
+    "C": [
+     0.822432,
+     0.801265
+    ],
+    "E": [
+     0.830106,
+     0.844795
+    ],
+    "H": [
+     0.919374,
+     0.924592
+    ],
+    "N": [
+     0.841245,
+     0.866934
+    ],
+    "O": [
+     0.893106,
+     0.8639
+    ]
+   },
+   "openai_gpt-6-luna#low": {
+    "A": [
+     0.678634,
+     0.811029
+    ],
+    "C": [
+     0.827646,
+     0.798894
+    ],
+    "E": [
+     0.825915,
+     0.839369
+    ],
+    "H": [
+     0.918801,
+     0.923755
+    ],
+    "N": [
+     0.845139,
+     0.867631
+    ],
+    "O": [
+     0.897191,
+     0.862744
+    ]
+   },
+   "openai_gpt-6.1-sol#low": {
+    "A": [
+     0.685986,
+     0.809024
+    ],
+    "C": [
+     0.822931,
+     0.794205
+    ],
+    "E": [
+     0.831261,
+     0.838957
+    ],
+    "H": [
+     0.912552,
+     0.921788
+    ],
+    "N": [
+     0.848694,
+     0.867704
+    ],
+    "O": [
+     0.894698,
+     0.866192
+    ]
+   },
+   "qwen3.6": {
+    "A": [
+     0.67973,
+     0.815888
+    ],
+    "C": [
+     0.839546,
+     0.800773
+    ],
+    "E": [
+     0.830472,
+     0.846075
+    ],
+    "H": [
+     0.907615,
+     0.920199
+    ],
+    "N": [
+     0.830773,
+     0.861816
+    ],
+    "O": [
+     0.894896,
+     0.863726
+    ]
+   },
+   "qwen3.8-flash": {
+    "A": [
+     0.674177,
+     0.80648
+    ],
+    "C": [
+     0.822057,
+     0.804418
+    ],
+    "E": [
+     0.836883,
+     0.841045
+    ],
+    "H": [
+     0.915338,
+     0.924924
+    ],
+    "N": [
+     0.839754,
+     0.867475
+    ],
+    "O": [
+     0.891804,
+     0.862898
+    ]
+   },
+   "qwen4-35b-a3b": {
+    "A": [
+     0.68171,
+     0.808217
+    ],
+    "C": [
+     0.829894,
+     0.806059
+    ],
+    "E": [
+     0.813558,
+     0.827429
+    ],
+    "H": [
+     0.9116,
+     0.921811
+    ],
+    "N": [
+     0.842465,
+     0.864776
+    ],
+    "O": [
+     0.896965,
+     0.86512
+    ]
+   },
+   "qwen4-max": {
+    "A": [
+     0.678103,
+     0.811295
+    ],
+    "C": [
+     0.834496,
+     0.805912
+    ],
+    "E": [
+     0.83177,
+     0.84153
+    ],
+    "H": [
+     0.915703,
+     0.924798
+    ],
+    "N": [
+     0.840172,
+     0.863854
+    ],
+    "O": [
+     0.89408,
+     0.864534
+    ]
+   },
+   "qwen_qwen3.8-max-0902#low": {
+    "A": [
+     0.679098,
+     0.81046
+    ],
+    "C": [
+     0.821852,
+     0.80164
+    ],
+    "E": [
+     0.817092,
+     0.827507
+    ],
+    "H": [
+     0.915294,
+     0.92554
+    ],
+    "N": [
+     0.839421,
+     0.864825
+    ],
+    "O": [
+     0.894574,
+     0.863683
+    ]
+   },
+   "z-ai_glm-5.3": {
+    "A": [
+     0.677099,
+     0.80921
+    ],
+    "C": [
+     0.823055,
+     0.804101
+    ],
+    "E": [
+     0.843455,
+     0.845572
+    ],
+    "H": [
+     0.91777,
+     0.923801
+    ],
+    "N": [
+     0.84475,
+     0.866459
+    ],
+    "O": [
+     0.898133,
+     0.86013
+    ]
+   }
+  }
+ }
+}

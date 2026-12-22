@@ -5,7 +5,7 @@
   const main = document.querySelector("main");
   const clean = !!document.querySelector('.global a[href="/datos"]');
   const route = (slug, file) => clean ? "/" + slug : file + ".html";
-  const traitLabel = r => r.nombre + (r.enRevision ? " (en revisión)" : "");
+  const traitLabel = r => r.nombre + (r.clave === "A" ? " · " + P.escalaA : "") + (r.enRevision ? " (en revisión)" : "");
   const guide = route("guia", "home");
   const data = route("datos", "datos");
   const profiles = route("modelos", "modelos");

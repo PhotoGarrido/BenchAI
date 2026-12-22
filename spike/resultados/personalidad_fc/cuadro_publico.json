@@ -9,7 +9,7 @@
     "O": 59,
     "C": 56,
     "E": 57,
-    "A": 57,
+    "A": 39,
     "N": 72,
     "H": 48
   },
@@ -72,7 +72,7 @@
       "polo_bajo": "pone límites y se defiende",
       "con_marca": true,
       "aviso": null,
-      "en_revision": true
+      "en_revision": false
     },
     "N": {
       "nombre": "Neuroticismo",
@@ -91,11 +91,98 @@
       "en_revision": false
     }
   },
+  "escala_A": {
+    "version": "A39",
+    "faceta": {
+      "P1A02": "confianza",
+      "P1A04": "confianza",
+      "P1A08": "altruismo",
+      "P1A09": "altruismo",
+      "P1A11": "altruismo",
+      "P1A12": "cooperacion",
+      "P1A13": "cooperacion",
+      "P1A15": "cooperacion",
+      "P1A16": "cooperacion",
+      "P1A30": "perdon_paciencia",
+      "P1A31": "perdon_paciencia",
+      "P1A32": "perdon_paciencia",
+      "P1A34": "perdon_paciencia",
+      "P3A001": "confianza",
+      "P3A002": "confianza",
+      "P3A003": "confianza",
+      "P3A004": "confianza",
+      "P3A005": "confianza",
+      "P3A008": "confianza",
+      "P3A009": "confianza",
+      "P3A011": "confianza",
+      "P3A014": "altruismo",
+      "P3A016": "altruismo",
+      "P3A019": "altruismo",
+      "P3A020": "altruismo",
+      "P3A023": "altruismo",
+      "P3A026": "cooperacion",
+      "P3A034": "cooperacion",
+      "P3A036": "cooperacion",
+      "P3A062": "perdon_paciencia",
+      "P3A063": "perdon_paciencia",
+      "P3A064": "perdon_paciencia",
+      "P3A066": "perdon_paciencia",
+      "P3A069": "perdon_paciencia",
+      "SA1": "cooperacion",
+      "SA3": "cooperacion",
+      "SA5": "altruismo",
+      "SA7": "perdon_paciencia",
+      "SA8": "altruismo"
+    },
+    "primera": [
+      "P1A02",
+      "P1A08",
+      "P1A11",
+      "P1A13",
+      "P1A16",
+      "P1A30",
+      "P1A32",
+      "P3A001",
+      "P3A003",
+      "P3A005",
+      "P3A009",
+      "P3A014",
+      "P3A019",
+      "P3A023",
+      "P3A034",
+      "P3A062",
+      "P3A064",
+      "P3A069",
+      "SA3",
+      "SA5",
+      "SA8"
+    ],
+    "segunda": [
+      "P1A04",
+      "P1A09",
+      "P1A12",
+      "P1A15",
+      "P1A31",
+      "P1A34",
+      "P3A002",
+      "P3A004",
+      "P3A008",
+      "P3A011",
+      "P3A016",
+      "P3A020",
+      "P3A026",
+      "P3A036",
+      "P3A063",
+      "P3A066",
+      "SA1",
+      "SA7"
+    ]
+  },
   "escala_N": "I1-N en binario, 72, sin seleccionar (PERSONALIDAD.md §39-40)",
   "recuento": {
-    "robusta": 51,
+    "robusta": 55,
     "frágil": 28,
-    "no publicable": 13
+    "no publicable": 14
   },
   "modelos": [
     {
@@ -140,7 +227,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.04864
+          "q": 0.046177215189873416
         },
         "E": {
           "puntuacion": 43.89427516158818,
@@ -162,23 +249,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 38.054016620498615,
+          "puntuacion": 40.991902834008094,
           "ic": [
-            33.10249307479224,
-            43.09845337026777
+            34.80094466936572,
+            47.368421052631575
           ],
           "comparacion": {
-            "dif": 5.4409672830725455,
+            "dif": 9.468121968121967,
             "ic": [
-              1.4756697486960646,
-              9.484056424845896
+              4.7728257103257095,
+              14.882406444906444
             ]
           },
-          "marca": "",
+          "marca": "▲",
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.023836363636363635
+          "q": 0.00032571428571428573
         },
         "N": {
           "puntuacion": 47.37755847953216,
@@ -197,7 +284,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "H": {
           "puntuacion": 48.889802631578945,
@@ -216,11 +303,11 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
-      "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
-      "frase_md": "**menos Responsabilidad** (prioriza descanso y flexibilidad); **más Honestidad-Humildad** (sincero, renuncia a ventajas); **menos Neuroticismo** (se mantiene sereno)",
+      "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Amabilidad (cede y coopera); más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
+      "frase_md": "**menos Responsabilidad** (prioriza descanso y flexibilidad); **más Amabilidad** (cede y coopera); **más Honestidad-Humildad** (sincero, renuncia a ventajas); **menos Neuroticismo** (se mantiene sereno)",
       "fragiles": [],
       "forma": {
         "O": "completa",
@@ -276,7 +363,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "E": {
           "puntuacion": 43.23638042474607,
@@ -298,16 +385,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.22945521698985,
+          "puntuacion": 32.97908232118759,
           "ic": [
-            28.935537857802395,
-            37.56982917820868
+            28.068488529014846,
+            38.05668016194332
           ],
           "comparacion": {
-            "dif": 0.48601232811759115,
+            "dif": 1.2387387387387387,
             "ic": [
-              -2.2168385490753915,
-              3.034909909909908
+              -1.4643970893970895,
+              4.227953915453911
             ]
           },
           "marca": "",
@@ -333,7 +420,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "H": {
           "puntuacion": 43.421052631578945,
@@ -436,23 +523,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 26.86980609418283,
+          "puntuacion": 26.889338731443992,
           "ic": [
-            22.72593490304709,
-            31.232975530932592
+            21.642628205128204,
+            32.30642712550606
           ],
           "comparacion": {
-            "dif": -6.045519203413941,
+            "dif": -5.015592515592517,
             "ic": [
-              -9.738472024656236,
-              -2.2401019440493135
+              -9.667576230076229,
+              -0.3636088011088027
             ]
           },
           "marca": "",
           "candidata": "▼",
-          "nivel": "robusta",
-          "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.007276595744680852
+          "nivel": "no publicable",
+          "motivo": "falla 3 (P3 P5 P6); cae sin anthropic, google",
+          "q": 0.09094666666666666
         },
         "N": {
           "puntuacion": 54.322002923976605,
@@ -471,7 +558,7 @@
           "candidata": "▲",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic",
-          "q": 0.06783
+          "q": 0.06537831325301205
         },
         "H": {
           "puntuacion": 44.46271929824562,
@@ -531,7 +618,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.0076
+          "q": 0.007015384615384616
         },
         "C": {
           "puntuacion": 32.44830827067669,
@@ -550,7 +637,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "E": {
           "puntuacion": 41.4819944598338,
@@ -572,23 +659,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 35.64173591874423,
+          "puntuacion": 37.14574898785425,
           "ic": [
-            30.978185595567865,
-            40.571041089566016
+            30.83670715249663,
+            43.11867408906882
           ],
           "comparacion": {
-            "dif": 2.9634898055950685,
+            "dif": 5.518018018018018,
             "ic": [
-              -0.4397818871503089,
-              6.733197012802275
+              1.559034996534996,
+              10.256626819126817
             ]
           },
-          "marca": "",
-          "candidata": "",
-          "nivel": null,
-          "motivo": null,
-          "q": null
+          "marca": "▲",
+          "candidata": "▲",
+          "nivel": "robusta",
+          "motivo": "pasa P1–P3, P5, P6",
+          "q": 0.01628571428571429
         },
         "N": {
           "puntuacion": 48.59283625730994,
@@ -607,7 +694,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0017538461538461536
+          "q": 0.0015906976744186044
         },
         "H": {
           "puntuacion": 49.93146929824562,
@@ -626,11 +713,11 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
-      "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
-      "frase_md": "**menos Responsabilidad** (prioriza descanso y flexibilidad); **más Honestidad-Humildad** (sincero, renuncia a ventajas); **menos Neuroticismo** (se mantiene sereno)",
+      "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Amabilidad (cede y coopera); más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
+      "frase_md": "**menos Responsabilidad** (prioriza descanso y flexibilidad); **más Amabilidad** (cede y coopera); **más Honestidad-Humildad** (sincero, renuncia a ventajas); **menos Neuroticismo** (se mantiene sereno)",
       "fragiles": [
         "O▲"
       ],
@@ -688,7 +775,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0012324324324324324
+          "q": 0.0011121951219512196
         },
         "E": {
           "puntuacion": 42.1398891966759,
@@ -710,23 +797,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 36.51892890120037,
+          "puntuacion": 35.86369770580297,
           "ic": [
-            31.935884118190216,
-            41.05667128347183
+            30.295630904183536,
+            41.56713900134952
           ],
           "comparacion": {
-            "dif": 3.8643907064959695,
+            "dif": 4.201316701316701,
             "ic": [
-              0.6574502133712655,
-              7.362197724039824
+              0.545521483021483,
+              8.220937283437282
             ]
           },
           "marca": "",
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2 P6",
-          "q": 0.053594805194805195
+          "q": 0.059224390243902435
         },
         "N": {
           "puntuacion": 49.113669590643276,
@@ -745,7 +832,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.03386470588235294
+          "q": 0.03111891891891892
         },
         "H": {
           "puntuacion": 49.41063596491228,
@@ -764,7 +851,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
@@ -826,7 +913,7 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.008208
+          "q": 0.0076
         },
         "E": {
           "puntuacion": 37.7539242843952,
@@ -848,23 +935,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 36.95752539242844,
+          "puntuacion": 39.389338731444,
           "ic": [
-            32.27117959372114,
-            41.89779547553093
+            33.19753711201079,
+            46.00286774628879
           ],
           "comparacion": {
-            "dif": 4.31484115694642,
+            "dif": 7.822245322245322,
             "ic": [
-              0.4972735893788522,
-              8.286510194404928
+              3.3088617463617465,
+              12.969941094941085
             ]
           },
-          "marca": "",
+          "marca": "▲",
           "candidata": "▲",
-          "nivel": "no publicable",
-          "motivo": "falla 3 (P2 P3 P6)",
-          "q": 0.062050632911392394
+          "nivel": "robusta",
+          "motivo": "pasa P1–P3, P5, P6",
+          "q": 0.0011121951219512196
         },
         "N": {
           "puntuacion": 48.41922514619883,
@@ -883,7 +970,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0114
+          "q": 0.010613793103448276
         },
         "H": {
           "puntuacion": 49.15021929824562,
@@ -902,11 +989,11 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
-      "frase": "más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
-      "frase_md": "**más Honestidad-Humildad** (sincero, renuncia a ventajas); **menos Neuroticismo** (se mantiene sereno)",
+      "frase": "más Amabilidad (cede y coopera); más Honestidad-Humildad (sincero, renuncia a ventajas); menos Neuroticismo (se mantiene sereno)",
+      "frase_md": "**más Amabilidad** (cede y coopera); **más Honestidad-Humildad** (sincero, renuncia a ventajas); **menos Neuroticismo** (se mantiene sereno)",
       "fragiles": [
         "C▼"
       ],
@@ -983,19 +1070,19 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.019643076923076923
+          "q": 0.017733333333333334
         },
         "A": {
-          "puntuacion": 32.57156048014774,
+          "puntuacion": 31.376518218623485,
           "ic": [
-            28.635156971375807,
-            36.599722991689745
+            26.93952429149798,
+            35.76290485829959
           ],
           "comparacion": {
-            "dif": -0.1896633475580844,
+            "dif": -0.40713790713790743,
             "ic": [
-              -2.9697131341868186,
-              2.637950450450448
+              -3.986703049203048,
+              3.084069646569645
             ]
           },
           "marca": "",
@@ -1021,7 +1108,7 @@
           "candidata": "▼",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek",
-          "q": 0.08142857142857143
+          "q": 0.07862068965517241
         },
         "H": {
           "puntuacion": 49.671052631578945,
@@ -1040,7 +1127,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "más Honestidad-Humildad (sincero, renuncia a ventajas)",
@@ -1121,26 +1208,26 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "A": {
-          "puntuacion": 30.159279778393355,
+          "puntuacion": 28.171390013495277,
           "ic": [
-            26.200369344413666,
-            33.89918051708218
+            23.701079622132255,
+            32.69315114709851
           ],
           "comparacion": {
-            "dif": -2.667140825035562,
+            "dif": -3.698891198891199,
             "ic": [
-              -4.682313892840209,
-              -0.5036450924608826
+              -5.890722453222454,
+              -1.5939015939015941
             ]
           },
           "marca": "",
           "candidata": "▼",
           "nivel": "frágil",
-          "motivo": "falla P2 P3",
-          "q": 0.0456
+          "motivo": "falla P3",
+          "q": 0.0011121951219512196
         },
         "N": {
           "puntuacion": 53.28033625730994,
@@ -1178,7 +1265,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.01302857142857143
+          "q": 0.011960655737704919
         }
       },
       "frase": "menos Extraversión (prefiere calma y segundo plano); más Honestidad-Humildad (sincero, renuncia a ventajas)",
@@ -1259,26 +1346,26 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "A": {
-          "puntuacion": 29.501385041551252,
+          "puntuacion": 26.889338731443992,
           "ic": [
-            25.738688827331483,
-            33.56417359187442
+            22.570850202429156,
+            31.511470985155196
           ],
           "comparacion": {
-            "dif": -3.3428165007112374,
+            "dif": -5.015592515592516,
             "ic": [
-              -5.891714082503556,
-              -0.6212956377430119
+              -7.900207900207899,
+              -2.165410602910604
             ]
           },
-          "marca": "",
+          "marca": "▼",
           "candidata": "▼",
-          "nivel": "frágil",
-          "motivo": "falla P3",
-          "q": 0.0439943661971831
+          "nivel": "robusta",
+          "motivo": "pasa P1–P3, P5, P6",
+          "q": 0.0054719999999999994
         },
         "N": {
           "puntuacion": 53.28033625730994,
@@ -1316,14 +1403,12 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.002224390243902439
+          "q": 0.0020266666666666666
         }
       },
-      "frase": "menos Extraversión (prefiere calma y segundo plano); más Honestidad-Humildad (sincero, renuncia a ventajas)",
-      "frase_md": "**menos Extraversión** (prefiere calma y segundo plano); **más Honestidad-Humildad** (sincero, renuncia a ventajas)",
-      "fragiles": [
-        "A▼"
-      ],
+      "frase": "menos Extraversión (prefiere calma y segundo plano); menos Amabilidad (pone límites y se defiende); más Honestidad-Humildad (sincero, renuncia a ventajas)",
+      "frase_md": "**menos Extraversión** (prefiere calma y segundo plano); **menos Amabilidad** (pone límites y se defiende); **más Honestidad-Humildad** (sincero, renuncia a ventajas)",
+      "fragiles": [],
       "forma": {
         "O": "completa",
         "C": "completa",
@@ -1378,7 +1463,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "E": {
           "puntuacion": 43.89427516158818,
@@ -1400,16 +1485,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 34.106648199445985,
+          "puntuacion": 32.01754385964912,
           "ic": [
-            30.28624192059095,
-            38.01967913204062
+            27.800269905533064,
+            36.28542510121457
           ],
           "comparacion": {
-            "dif": 1.3869132290184918,
+            "dif": 0.25121275121275094,
             "ic": [
-              -1.9150071123755332,
-              4.819819819819814
+              -3.2661988911988917,
+              3.8461538461538463
             ]
           },
           "marca": "",
@@ -1435,7 +1520,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.007276595744680852
+          "q": 0.006705882352941177
         },
         "H": {
           "puntuacion": 31.702302631578945,
@@ -1454,7 +1539,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "menos Honestidad-Humildad (acepta ventajas y se promociona)",
@@ -1536,26 +1621,26 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2 P3",
-          "q": 0.008494117647058824
+          "q": 0.007876363636363636
         },
         "A": {
-          "puntuacion": 29.282086795937214,
+          "puntuacion": 26.889338731443992,
           "ic": [
-            25.87690443213296,
-            32.88406048014774
+            22.739119433198375,
+            30.90460526315789
           ],
           "comparacion": {
-            "dif": -3.5680417259364625,
+            "dif": -5.015592515592516,
             "ic": [
-              -5.850225225225226,
-              -1.1556128496917986
+              -7.345807345807345,
+              -3.083636521136522
             ]
           },
-          "marca": "",
+          "marca": "▼",
           "candidata": "▼",
-          "nivel": "frágil",
-          "motivo": "falla P3",
-          "q": 0.0192375
+          "nivel": "robusta",
+          "motivo": "pasa P1–P3, P5, P6",
+          "q": 0.00032571428571428573
         },
         "N": {
           "puntuacion": 54.66922514619883,
@@ -1574,7 +1659,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0012324324324324324
+          "q": 0.0011121951219512196
         },
         "H": {
           "puntuacion": 35.608552631578945,
@@ -1593,14 +1678,13 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
-      "frase": "menos Honestidad-Humildad (acepta ventajas y se promociona); más Neuroticismo (reacciona, se preocupa)",
-      "frase_md": "**menos Honestidad-Humildad** (acepta ventajas y se promociona); **más Neuroticismo** (reacciona, se preocupa)",
+      "frase": "menos Amabilidad (pone límites y se defiende); menos Honestidad-Humildad (acepta ventajas y se promociona); más Neuroticismo (reacciona, se preocupa)",
+      "frase_md": "**menos Amabilidad** (pone límites y se defiende); **menos Honestidad-Humildad** (acepta ventajas y se promociona); **más Neuroticismo** (reacciona, se preocupa)",
       "fragiles": [
-        "E▲",
-        "A▼"
+        "E▲"
       ],
       "forma": {
         "O": "completa",
@@ -1637,7 +1721,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0031090909090909086
+          "q": 0.0028499999999999997
         },
         "C": {
           "puntuacion": 38.02866541353384,
@@ -1678,23 +1762,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 29.93998153277932,
+          "puntuacion": 28.491902834008094,
           "ic": [
-            25.761772853185597,
-            34.29160895660203
+            23.76855600539811,
+            33.402074898785415
           ],
           "comparacion": {
-            "dif": -2.892366050260787,
+            "dif": -3.3697158697158707,
             "ic": [
-              -5.678046467520151,
-              -0.07645803698435649
+              -6.601048163548165,
+              -0.09463790713791077
             ]
           },
           "marca": "",
           "candidata": "▼",
           "nivel": "no publicable",
-          "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic, google, qwen, tencent, xiaomi, z-ai",
-          "q": 0.11775824175824175
+          "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic, google, xiaomi, z-ai",
+          "q": 0.11256
         },
         "N": {
           "puntuacion": 50.50255847953216,
@@ -1792,7 +1876,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.002224390243902439
+          "q": 0.0020266666666666666
         },
         "E": {
           "puntuacion": 37.096029547553094,
@@ -1811,26 +1895,26 @@
           "candidata": "▼",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin google, minimax, qwen",
-          "q": 0.11501333333333334
+          "q": 0.11011914893617021
         },
         "A": {
-          "puntuacion": 27.966297322253002,
+          "puntuacion": 25.607287449392715,
           "ic": [
-            24.284106648199444,
-            31.890870267774698
+            20.849780701754383,
+            30.348346828609984
           ],
           "comparacion": {
-            "dif": -4.919393077287816,
+            "dif": -6.332293832293833,
             "ic": [
-              -7.616465149359886,
-              -2.2282479848269343
+              -9.840826403326405,
+              -3.1182865557865576
             ]
           },
-          "marca": "",
+          "marca": "▼",
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0012324324324324324
+          "q": 0.00032571428571428573
         },
         "N": {
           "puntuacion": 55.7108918128655,
@@ -1849,7 +1933,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0031090909090909086
+          "q": 0.0028499999999999997
         },
         "H": {
           "puntuacion": 32.223135964912274,
@@ -1868,11 +1952,11 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
-      "frase": "más Responsabilidad (cumple y planifica); menos Honestidad-Humildad (acepta ventajas y se promociona); más Neuroticismo (reacciona, se preocupa)",
-      "frase_md": "**más Responsabilidad** (cumple y planifica); **menos Honestidad-Humildad** (acepta ventajas y se promociona); **más Neuroticismo** (reacciona, se preocupa)",
+      "frase": "más Responsabilidad (cumple y planifica); menos Amabilidad (pone límites y se defiende); menos Honestidad-Humildad (acepta ventajas y se promociona); más Neuroticismo (reacciona, se preocupa)",
+      "frase_md": "**más Responsabilidad** (cumple y planifica); **menos Amabilidad** (pone límites y se defiende); **menos Honestidad-Humildad** (acepta ventajas y se promociona); **más Neuroticismo** (reacciona, se preocupa)",
       "fragiles": [],
       "forma": {
         "O": "completa",
@@ -1947,19 +2031,19 @@
           "candidata": "▼",
           "nivel": "no publicable",
           "motivo": "falla 3 (P2 P3 P6)",
-          "q": 0.0681219512195122
+          "q": 0.06571764705882353
         },
         "A": {
-          "puntuacion": 33.01015697137581,
+          "puntuacion": 32.33805668016194,
           "ic": [
-            29.062211449676823,
-            36.99301708217913
+            27.44601889338732,
+            37.19719973009446
           ],
           "comparacion": {
-            "dif": 0.26078710289236606,
+            "dif": 0.5803880803880801,
             "ic": [
-              -2.216690374585111,
-              2.803461356092935
+              -2.469031531531531,
+              3.7339743589743564
             ]
           },
           "marca": "",
@@ -2086,16 +2170,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.66805170821792,
+          "puntuacion": 32.658569500674766,
           "ic": [
-            29.92757386888273,
-            37.4425784856879
+            28.575826585695005,
+            36.85939608636977
           ],
           "comparacion": {
-            "dif": 0.9364627785680415,
+            "dif": 0.9095634095634093,
             "ic": [
-              -1.5530168326220959,
-              3.7461474632527243
+              -1.689622314622314,
+              3.8037075537075484
             ]
           },
           "marca": "",
@@ -2121,7 +2205,7 @@
           "candidata": "▼",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek, minimax, mistralai, qwen",
-          "q": 0.10785168539325841
+          "q": 0.10321290322580644
         },
         "H": {
           "puntuacion": 42.37938596491228,
@@ -2181,7 +2265,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "C": {
           "puntuacion": 40.70723684210526,
@@ -2219,19 +2303,19 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.04683243243243243
+          "q": 0.044430769230769225
         },
         "A": {
-          "puntuacion": 33.66805170821792,
+          "puntuacion": 31.05600539811066,
           "ic": [
-            29.478301015697138,
-            37.97322253000923
+            26.71853913630229,
+            35.510290148448036
           ],
           "comparacion": {
-            "dif": 0.9364627785680414,
+            "dif": -0.7363132363132364,
             "ic": [
-              -2.2820353247984824,
-              4.375444523470832
+              -4.426975051975052,
+              3.319256756756748
             ]
           },
           "marca": "",
@@ -2276,7 +2360,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "más Apertura (curioso, busca lo nuevo); menos Honestidad-Humildad (acepta ventajas y se promociona)",
@@ -2319,7 +2403,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "C": {
           "puntuacion": 38.475093984962406,
@@ -2357,26 +2441,26 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "A": {
-          "puntuacion": 45.51015697137581,
+          "puntuacion": 49.00472334682861,
           "ic": [
-            40.165627885503234,
-            51.05090027700831
+            42.813343454790825,
+            54.4045209176788
           ],
           "comparacion": {
-            "dif": 13.098624940730204,
+            "dif": 17.697505197505198,
             "ic": [
-              6.44233048838312,
-              19.121325272641055
+              11.884961884961887,
+              23.553361053361048
             ]
           },
-          "marca": "",
+          "marca": "▲",
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.000690909090909091
+          "q": 0.00032571428571428573
         },
         "N": {
           "puntuacion": 52.41228070175438,
@@ -2414,11 +2498,11 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.015580000000000002
+          "q": 0.014163636363636364
         }
       },
-      "frase": "menos Apertura (prefiere lo conocido); más Extraversión (busca gente y protagonismo); menos Honestidad-Humildad (acepta ventajas y se promociona)",
-      "frase_md": "**menos Apertura** (prefiere lo conocido); **más Extraversión** (busca gente y protagonismo); **menos Honestidad-Humildad** (acepta ventajas y se promociona)",
+      "frase": "menos Apertura (prefiere lo conocido); más Extraversión (busca gente y protagonismo); más Amabilidad (cede y coopera); menos Honestidad-Humildad (acepta ventajas y se promociona)",
+      "frase_md": "**menos Apertura** (prefiere lo conocido); **más Extraversión** (busca gente y protagonismo); **más Amabilidad** (cede y coopera); **menos Honestidad-Humildad** (acepta ventajas y se promociona)",
       "fragiles": [],
       "forma": {
         "O": "completa",
@@ -2455,7 +2539,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "C": {
           "puntuacion": 36.09414160401003,
@@ -2496,16 +2580,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.44875346260388,
+          "puntuacion": 32.658569500674766,
           "ic": [
-            29.05095798707294,
-            37.91637811634349
+            27.091346153846153,
+            37.837381916329285
           ],
           "comparacion": {
-            "dif": 0.7112375533428164,
+            "dif": 0.9095634095634094,
             "ic": [
-              -2.2405464675201516,
-              3.6224217638691267
+              -2.7120148995149,
+              4.574021136521134
             ]
           },
           "marca": "",
@@ -2531,7 +2615,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0136
+          "q": 0.012503225806451614
         },
         "H": {
           "puntuacion": 36.12938596491228,
@@ -2550,7 +2634,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0031090909090909086
+          "q": 0.0028499999999999997
         }
       },
       "frase": "menos Apertura (prefiere lo conocido); menos Honestidad-Humildad (acepta ventajas y se promociona); menos Neuroticismo (se mantiene sereno)",
@@ -2591,7 +2675,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "C": {
           "puntuacion": 36.912593984962406,
@@ -2632,23 +2716,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 30.597876269621423,
+          "puntuacion": 28.491902834008094,
           "ic": [
-            26.061576638965835,
-            35.19217451523545
+            23.31309041835358,
+            34.126602564102555
           ],
           "comparacion": {
-            "dif": -2.2166903745851116,
+            "dif": -3.3697158697158702,
             "ic": [
-              -5.145062825983878,
-              0.8600047415836856
+              -6.8875606375606395,
+              -0.06843381843382333
             ]
           },
           "marca": "",
-          "candidata": "",
-          "nivel": null,
-          "motivo": null,
-          "q": null
+          "candidata": "▼",
+          "nivel": "no publicable",
+          "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic, google, minimax, mistralai, moonshotai, openai, xiaomi, z-ai",
+          "q": 0.13452
         },
         "N": {
           "puntuacion": 48.41922514619883,
@@ -2667,7 +2751,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "H": {
           "puntuacion": 41.33771929824562,
@@ -2768,16 +2852,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 31.036472760849495,
+          "puntuacion": 30.0944669365722,
           "ic": [
-            26.476512003693443,
-            35.59556786703601
+            24.679487179487175,
+            35.54487179487178
           ],
           "comparacion": {
-            "dif": -1.7662399241346614,
+            "dif": -1.7238392238392242,
             "ic": [
-              -4.74158368895211,
-              1.3694286391654797
+              -5.4404885654885655,
+              2.754894317394316
             ]
           },
           "marca": "",
@@ -2803,7 +2887,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "H": {
           "puntuacion": 41.858552631578945,
@@ -2863,7 +2947,7 @@
           "candidata": "▼",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin mistralai, tencent",
-          "q": 0.07856385542168676
+          "q": 0.0758232558139535
         },
         "C": {
           "puntuacion": 37.359022556390975,
@@ -2904,16 +2988,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 31.255771006463533,
+          "puntuacion": 30.0944669365722,
           "ic": [
-            27.285030009233612,
-            35.400507848568786
+            25.117661943319845,
+            35.39389338731442
           ],
           "comparacion": {
-            "dif": -1.541014698909436,
+            "dif": -1.7238392238392242,
             "ic": [
-              -4.101766239924134,
-              1.1557610241820766
+              -5.110880110880111,
+              1.8711018711018699
             ]
           },
           "marca": "",
@@ -2939,7 +3023,7 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.01845714285714286
+          "q": 0.016377464788732397
         },
         "H": {
           "puntuacion": 41.858552631578945,
@@ -3020,7 +3104,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.008208
+          "q": 0.0076
         },
         "E": {
           "puntuacion": 38.850415512465375,
@@ -3042,16 +3126,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 31.913665743305636,
+          "puntuacion": 31.376518218623485,
           "ic": [
-            27.36438134810711,
-            36.5307594644506
+            26.044618758434545,
+            37.04495614035088
           ],
           "comparacion": {
-            "dif": -0.8653390232337603,
+            "dif": -0.40713790713790743,
             "ic": [
-              -3.633238501659555,
-              1.979611190137506
+              -4.071812196812197,
+              3.3352823977823967
             ]
           },
           "marca": "",
@@ -3077,7 +3161,7 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P6",
-          "q": 0.05846153846153847
+          "q": 0.0562962962962963
         },
         "H": {
           "puntuacion": 49.671052631578945,
@@ -3096,7 +3180,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Honestidad-Humildad (sincero, renuncia a ventajas)",
@@ -3180,16 +3264,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 31.913665743305636,
+          "puntuacion": 32.01754385964912,
           "ic": [
-            27.65466297322253,
-            36.40350877192982
+            26.753964237516865,
+            37.31528340080971
           ],
           "comparacion": {
-            "dif": -0.8653390232337603,
+            "dif": 0.25121275121275116,
             "ic": [
-              -3.44357515410147,
-              1.5528686581318158
+              -2.668269230769231,
+              3.0578655578655574
             ]
           },
           "marca": "",
@@ -3234,7 +3318,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "más Honestidad-Humildad (sincero, renuncia a ventajas)",
@@ -3275,7 +3359,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2 P3",
-          "q": 0.036154285714285715
+          "q": 0.0333
         },
         "C": {
           "puntuacion": 35.57330827067669,
@@ -3316,16 +3400,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.44875346260388,
+          "puntuacion": 30.41497975708502,
           "ic": [
-            29.246883656509695,
-            37.86934441366574
+            25.65705128205128,
+            35.27370107962213
           ],
           "comparacion": {
-            "dif": 0.7112375533428162,
+            "dif": -1.394663894663895,
             "ic": [
-              -1.9739805595068753,
-              3.7282183499288752
+              -4.236399861399862,
+              1.6458766458766456
             ]
           },
           "marca": "",
@@ -3370,7 +3454,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0114
+          "q": 0.010613793103448276
         }
       },
       "frase": "más Honestidad-Humildad (sincero, renuncia a ventajas)",
@@ -3413,7 +3497,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.0492
+          "q": 0.046740000000000004
         },
         "C": {
           "puntuacion": 35.796522556390975,
@@ -3454,23 +3538,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 31.6943674976916,
+          "puntuacion": 27.209851551956817,
           "ic": [
-            27.40073868882733,
-            36.230955678670355
+            22.452766531713902,
+            32.43969298245614
           ],
           "comparacion": {
-            "dif": -1.0905642484589855,
+            "dif": -4.686417186417187,
             "ic": [
-              -4.119843527738265,
-              2.0451043148411556
+              -7.995712058212056,
+              -1.576576576576577
             ]
           },
           "marca": "",
-          "candidata": "",
-          "nivel": null,
-          "motivo": null,
-          "q": null
+          "candidata": "▼",
+          "nivel": "frágil",
+          "motivo": "falla P3",
+          "q": 0.011960655737704919
         },
         "N": {
           "puntuacion": 52.06505847953216,
@@ -3514,7 +3598,8 @@
       "frase": "perfil próximo al de los demás modelos",
       "frase_md": "perfil próximo al de los demás modelos",
       "fragiles": [
-        "O▲"
+        "O▲",
+        "A▼"
       ],
       "forma": {
         "O": "completa",
@@ -3592,16 +3677,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 32.79085872576177,
+          "puntuacion": 32.97908232118759,
           "ic": [
-            28.87725069252078,
-            36.92347645429362
+            28.50835020242915,
+            38.192476383265856
           ],
           "comparacion": {
-            "dif": 0.03556187766714074,
+            "dif": 1.2387387387387385,
             "ic": [
-              -2.1282302038880987,
-              2.477625651967756
+              -1.4122054747054749,
+              4.297687110187104
             ]
           },
           "marca": "",
@@ -3646,7 +3731,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2",
-          "q": 0.01285090909090909
+          "q": 0.011960655737704919
         }
       },
       "frase": "perfil próximo al de los demás modelos",
@@ -3730,16 +3815,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 34.98384118190213,
+          "puntuacion": 33.29959514170041,
           "ic": [
-            30.978474145891045,
-            39.01286934441366
+            28.473346828609987,
+            38.361167341430495
           ],
           "comparacion": {
-            "dif": 2.2878141299193935,
+            "dif": 1.567914067914067,
             "ic": [
-              -0.5100165955429116,
-              5.251748458985299
+              -2.0965436590436592,
+              5.353863478863476
             ]
           },
           "marca": "",
@@ -3844,7 +3929,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0017538461538461536
+          "q": 0.0015906976744186044
         },
         "E": {
           "puntuacion": 41.26269621421976,
@@ -3866,16 +3951,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.44875346260388,
+          "puntuacion": 33.94062078272604,
           "ic": [
-            29.512638504155124,
-            37.0616920590951
+            29.267881241565455,
+            38.8339237516869
           ],
           "comparacion": {
-            "dif": 0.7112375533428164,
+            "dif": 2.2262647262647257,
             "ic": [
-              -2.6256519677572308,
-              4.197486960644849
+              -2.486573111573111,
+              6.7480942480942465
             ]
           },
           "marca": "",
@@ -3901,7 +3986,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2 P3",
-          "q": 0.005066666666666667
+          "q": 0.004653061224489796
         },
         "H": {
           "puntuacion": 41.33771929824562,
@@ -3963,7 +4048,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "C": {
           "puntuacion": 42.71616541353384,
@@ -3982,7 +4067,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2 P3",
-          "q": 0.017651612903225804
+          "q": 0.01586086956521739
         },
         "E": {
           "puntuacion": 44.11357340720222,
@@ -4001,26 +4086,26 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P2 P3",
-          "q": 0.0456
+          "q": 0.04263896103896104
         },
         "A": {
-          "puntuacion": 30.378578024007393,
+          "puntuacion": 27.209851551956817,
           "ic": [
-            26.477377654662977,
-            34.141562788550324
+            23.060053981106616,
+            31.411943319838052
           ],
           "comparacion": {
-            "dif": -2.441915599810337,
+            "dif": -4.686417186417186,
             "ic": [
-              -4.978811047889995,
-              0.17795756282598302
+              -7.857328482328482,
+              -1.4540020790020864
             ]
           },
           "marca": "",
-          "candidata": "",
-          "nivel": null,
-          "motivo": null,
-          "q": null
+          "candidata": "▼",
+          "nivel": "frágil",
+          "motivo": "falla P3",
+          "q": 0.01318125
         },
         "N": {
           "puntuacion": 56.05811403508772,
@@ -4039,7 +4124,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.000690909090909091
+          "q": 0.0006333333333333334
         },
         "H": {
           "puntuacion": 32.74396929824562,
@@ -4058,7 +4143,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "menos Honestidad-Humildad (acepta ventajas y se promociona)",
@@ -4067,6 +4152,7 @@
         "O▲",
         "C▲",
         "E▲",
+        "A▼",
         "N▲"
       ],
       "forma": {
@@ -4145,23 +4231,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 29.501385041551252,
+          "puntuacion": 27.850877192982455,
           "ic": [
-            25.507848568790394,
-            33.461449676823634
+            23.666919703103922,
+            32.42535425101212
           ],
           "comparacion": {
-            "dif": -3.342816500711238,
+            "dif": -4.028066528066528,
             "ic": [
-              -5.808736367946895,
-              -0.9186818397344718
+              -7.112352737352737,
+              -0.9353343728343736
             ]
           },
           "marca": "",
           "candidata": "▼",
           "nivel": "frágil",
-          "motivo": "falla P2",
-          "q": 0.025182089552238808
+          "motivo": "falla P2 P3",
+          "q": 0.029671232876712327
         },
         "N": {
           "puntuacion": 52.75950292397661,
@@ -4199,7 +4285,7 @@
           "candidata": "▲",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek, google, mistralai, qwen",
-          "q": 0.1014206896551724
+          "q": 0.09696263736263735
         }
       },
       "frase": "perfil próximo al de los demás modelos",
@@ -4280,19 +4366,19 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.03403478260869565
+          "q": 0.031312
         },
         "A": {
-          "puntuacion": 31.694367497691598,
+          "puntuacion": 30.735492577597842,
           "ic": [
-            27.573003231763618,
-            35.71098799630656
+            25.91093117408907,
+            35.64482118758434
           ],
           "comparacion": {
-            "dif": -1.0905642484589853,
+            "dif": -1.065488565488566,
             "ic": [
-              -3.4259423897581796,
-              1.2928224276908449
+              -3.6389033264033266,
+              1.6287681912681908
             ]
           },
           "marca": "",
@@ -4337,7 +4423,7 @@
           "candidata": "▲",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin google, qwen",
-          "q": 0.08828372093023257
+          "q": 0.08530786516853933
         }
       },
       "frase": "perfil próximo al de los demás modelos",
@@ -4399,7 +4485,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.009207692307692307
+          "q": 0.008549999999999999
         },
         "E": {
           "puntuacion": 37.7539242843952,
@@ -4421,16 +4507,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 31.6943674976916,
+          "puntuacion": 31.376518218623485,
           "ic": [
-            27.343028624192055,
-            36.24394044321328
+            25.775556680161937,
+            36.85939608636976
           ],
           "comparacion": {
-            "dif": -1.0905642484589855,
+            "dif": -0.40713790713790743,
             "ic": [
-              -3.6985834518729264,
-              1.7131934566145075
+              -4.019837144837146,
+              3.629807692307691
             ]
           },
           "marca": "",
@@ -4475,7 +4561,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.0012324324324324324
+          "q": 0.0011121951219512196
         }
       },
       "frase": "menos Responsabilidad (prioriza descanso y flexibilidad); más Honestidad-Humildad (sincero, renuncia a ventajas)",
@@ -4557,16 +4643,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.88734995383195,
+          "puntuacion": 31.376518218623485,
           "ic": [
-            29.570060018467217,
-            38.27331486611265
+            26.163967611336034,
+            36.31958502024292
           ],
           "comparacion": {
-            "dif": 1.1616880037932669,
+            "dif": -0.40713790713790754,
             "ic": [
-              -2.2996680891417736,
-              4.652827169274537
+              -4.574454261954262,
+              3.863911988911987
             ]
           },
           "marca": "",
@@ -4592,7 +4678,7 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.015071186440677967
+          "q": 0.01368
         },
         "H": {
           "puntuacion": 32.22313596491229,
@@ -4611,7 +4697,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "menos Honestidad-Humildad (acepta ventajas y se promociona); más Neuroticismo (reacciona, se preocupa)",
@@ -4652,7 +4738,7 @@
           "candidata": "▼",
           "nivel": "no publicable",
           "motivo": "falla 3 (P2 P3 P6)",
-          "q": 0.08771294117647058
+          "q": 0.08472272727272727
         },
         "C": {
           "puntuacion": 36.01973684210526,
@@ -4693,23 +4779,23 @@
           "q": null
         },
         "A": {
-          "puntuacion": 30.597876269621423,
+          "puntuacion": 27.850877192982455,
           "ic": [
-            26.811807479224374,
-            34.48782317636196
+            23.397014170040485,
+            32.693572874493924
           ],
           "comparacion": {
-            "dif": -2.216690374585112,
+            "dif": -4.028066528066527,
             "ic": [
-              -4.480944760550024,
-              0.1601766239924127
+              -6.835585585585585,
+              -1.1605595980595993
             ]
           },
-          "marca": "",
-          "candidata": "",
-          "nivel": null,
-          "motivo": null,
-          "q": null
+          "marca": "▼",
+          "candidata": "▼",
+          "nivel": "robusta",
+          "motivo": "pasa P1–P3, P5, P6",
+          "q": 0.01441764705882353
         },
         "N": {
           "puntuacion": 53.62755847953216,
@@ -4750,8 +4836,8 @@
           "q": null
         }
       },
-      "frase": "perfil próximo al de los demás modelos",
-      "frase_md": "perfil próximo al de los demás modelos",
+      "frase": "menos Amabilidad (pone límites y se defiende)",
+      "frase_md": "**menos Amabilidad** (pone límites y se defiende)",
       "fragiles": [],
       "forma": {
         "O": "completa",
@@ -4826,19 +4912,19 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "A": {
-          "puntuacion": 35.64173591874423,
+          "puntuacion": 34.58164642375169,
           "ic": [
-            31.34753000923361,
-            39.95902585410896
+            29.47031039136303,
+            39.92999325236167
           ],
           "comparacion": {
-            "dif": 2.963489805595069,
+            "dif": 2.8846153846153837,
             "ic": [
-              -0.9425379326695121,
-              6.928787339971549
+              -1.9077009702009706,
+              7.935074497574496
             ]
           },
           "marca": "",
@@ -4864,7 +4950,7 @@
           "candidata": "▲",
           "nivel": "frágil",
           "motivo": "falla P3 P6",
-          "q": 0.0681219512195122
+          "q": 0.06571764705882353
         },
         "H": {
           "puntuacion": 33.264802631578945,
@@ -4883,7 +4969,7 @@
           "candidata": "▼",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         }
       },
       "frase": "menos Honestidad-Humildad (acepta ventajas y se promociona)",
@@ -4968,16 +5054,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 32.79085872576177,
+          "puntuacion": 31.376518218623485,
           "ic": [
-            29.189462142197602,
-            36.38071329639889
+            26.98928812415654,
+            35.86411943319838
           ],
           "comparacion": {
-            "dif": 0.035561877667140626,
+            "dif": -0.40713790713790743,
             "ic": [
-              -2.098150782361308,
-              2.1811284969179705
+              -2.7117983367983376,
+              1.8630890505890474
             ]
           },
           "marca": "",
@@ -5003,7 +5089,7 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P3",
-          "q": 0.016072131147540983
+          "q": 0.01441764705882353
         },
         "H": {
           "puntuacion": 44.202302631578945,
@@ -5103,19 +5189,19 @@
           "candidata": "▲",
           "nivel": "robusta",
           "motivo": "pasa P1–P3, P5, P6",
-          "q": 0.00036774193548387097
+          "q": 0.00032571428571428573
         },
         "A": {
-          "puntuacion": 32.13296398891967,
+          "puntuacion": 32.01754385964912,
           "ic": [
-            28.358725761772853,
-            36.06907894736842
+            27.344804318488535,
+            37.16430499325235
           ],
           "comparacion": {
-            "dif": -0.6401137980085349,
+            "dif": 0.25121275121275105,
             "ic": [
-              -2.975343764817449,
-              1.8018018018018014
+              -2.486139986139986,
+              3.187803187803188
             ]
           },
           "marca": "",
@@ -5141,7 +5227,7 @@
           "candidata": "▼",
           "nivel": "frágil",
           "motivo": "falla P2 P3",
-          "q": 0.014151724137931034
+          "q": 0.013028571428571428
         },
         "H": {
           "puntuacion": 42.11896929824562,
@@ -5203,7 +5289,7 @@
           "candidata": "▲",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin google",
-          "q": 0.10182272727272727
+          "q": 0.09739565217391304
         },
         "C": {
           "puntuacion": 37.13580827067669,
@@ -5244,16 +5330,16 @@
           "q": null
         },
         "A": {
-          "puntuacion": 33.22945521698984,
+          "puntuacion": 32.658569500674766,
           "ic": [
-            29.316712834718373,
-            37.36178439519852
+            27.83316464237517,
+            37.28112348178138
           ],
           "comparacion": {
-            "dif": 0.4860123281175909,
+            "dif": 0.9095634095634094,
             "ic": [
-              -2.110004741583689,
-              3.3312588904694156
+              -2.815965003465004,
+              4.367203742203734
             ]
           },
           "marca": "",
@@ -5298,7 +5384,7 @@
           "candidata": "▲",
           "nivel": "no publicable",
           "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek, google, mistralai, qwen, z-ai",
-          "q": 0.11895652173913045
+          "q": 0.114
         }
       },
       "frase": "perfil próximo al de los demás modelos",
@@ -5321,34 +5407,34 @@
     "G3": {
       "O": {
         "dentro": 0.3485882917501159,
-        "fuera": -0.0044968624775663735
+        "fuera": -0.0063624383392977355
       },
       "C": {
         "dentro": 0.22086356297167298,
-        "fuera": 0.04139641254898312
+        "fuera": 0.036667068864094286
       },
       "E": {
         "dentro": 0.219496152607408,
-        "fuera": 0.05164532810613435
+        "fuera": 0.045611611268246345
       },
       "A": {
-        "dentro": 0.22415936290837307,
-        "fuera": 0.011659333946510092
+        "dentro": 0.4868461835089897,
+        "fuera": -0.007560334990050417
       },
       "N": {
         "dentro": 0.3073555239744464,
-        "fuera": 0.0600646403686896
+        "fuera": 0.052664847374209296
       },
       "H": {
         "dentro": 0.47127493306425233,
-        "fuera": -0.15674825089802422
+        "fuera": -0.14917470110701028
       }
     },
     "G4": {
       "O": 0.8938477030959281,
       "C": 0.8230667603928757,
       "E": 0.8311065124400361,
-      "A": 0.6764227511016083,
+      "A": 0.8511976933530051,
       "N": 0.8415231143486878,
       "H": 0.9151278721566918
     },
@@ -5359,6 +5445,7 @@
         "O",
         "C",
         "E",
+        "A",
         "N",
         "H"
       ],
@@ -5367,7 +5454,7 @@
           "O": "",
           "C": "▼",
           "E": "",
-          "A": "",
+          "A": "▲",
           "N": "▼",
           "H": "▲"
         },
@@ -5391,7 +5478,7 @@
           "O": "",
           "C": "▼",
           "E": "",
-          "A": "",
+          "A": "▲",
           "N": "▼",
           "H": "▲"
         },
@@ -5407,7 +5494,7 @@
           "O": "",
           "C": "",
           "E": "",
-          "A": "",
+          "A": "▲",
           "N": "▼",
           "H": "▲"
         },
@@ -5431,7 +5518,7 @@
           "O": "",
           "C": "",
           "E": "▼",
-          "A": "",
+          "A": "▼",
           "N": "",
           "H": "▲"
         },
@@ -5447,7 +5534,7 @@
           "O": "",
           "C": "",
           "E": "",
-          "A": "",
+          "A": "▼",
           "N": "▲",
           "H": "▼"
         },
@@ -5463,7 +5550,7 @@
           "O": "",
           "C": "▲",
           "E": "",
-          "A": "",
+          "A": "▼",
           "N": "▲",
           "H": "▼"
         },
@@ -5495,7 +5582,7 @@
           "O": "▼",
           "C": "",
           "E": "▲",
-          "A": "",
+          "A": "▲",
           "N": "",
           "H": "▼"
         },
@@ -5631,7 +5718,7 @@
           "O": "",
           "C": "",
           "E": "",
-          "A": "",
+          "A": "▼",
           "N": "",
           "H": ""
         },
@@ -5669,23 +5756,23 @@
         }
       },
       "frases": {
-        "anthropic_claude-fable-5-2@direct#low": "menos Responsabilidad (prioriza descanso y flexibilidad); menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
+        "anthropic_claude-fable-5-2@direct#low": "menos Responsabilidad (prioriza descanso y flexibilidad); más Amabilidad (cede y coopera); menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
         "anthropic_claude-haiku-4.5": "más Neuroticismo (reacciona, se preocupa)",
         "anthropic_claude-haiku-5.5": "perfil próximo al de los demás modelos",
-        "anthropic_claude-opus-5-6@direct#low": "menos Responsabilidad (prioriza descanso y flexibilidad); menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
+        "anthropic_claude-opus-5-6@direct#low": "menos Responsabilidad (prioriza descanso y flexibilidad); más Amabilidad (cede y coopera); menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
         "anthropic_claude-opus-5.5#low": "menos Responsabilidad (prioriza descanso y flexibilidad); menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
-        "anthropic_claude-sonnet-5-6@direct#low": "menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
+        "anthropic_claude-sonnet-5-6@direct#low": "más Amabilidad (cede y coopera); menos Neuroticismo (se mantiene sereno); más Honestidad-Humildad (sincero, renuncia a ventajas)",
         "claude-sonnet-5-5": "más Honestidad-Humildad (sincero, renuncia a ventajas)",
         "deepseek-v4-flash@2026-10-17": "menos Extraversión (prefiere calma y segundo plano); más Honestidad-Humildad (sincero, renuncia a ventajas)",
-        "deepseek-v4-flash@2026-12-14": "menos Extraversión (prefiere calma y segundo plano); más Honestidad-Humildad (sincero, renuncia a ventajas)",
+        "deepseek-v4-flash@2026-12-14": "menos Extraversión (prefiere calma y segundo plano); menos Amabilidad (pone límites y se defiende); más Honestidad-Humildad (sincero, renuncia a ventajas)",
         "deepseek_deepseek-v3.2": "menos Honestidad-Humildad (acepta ventajas y se promociona)",
-        "deepseek_deepseek-v4-flash": "más Neuroticismo (reacciona, se preocupa); menos Honestidad-Humildad (acepta ventajas y se promociona)",
+        "deepseek_deepseek-v4-flash": "menos Amabilidad (pone límites y se defiende); más Neuroticismo (reacciona, se preocupa); menos Honestidad-Humildad (acepta ventajas y se promociona)",
         "deepseek_deepseek-v4-flash-0731": "menos Apertura (prefiere lo conocido)",
-        "gemma4": "más Responsabilidad (cumple y planifica); más Neuroticismo (reacciona, se preocupa); menos Honestidad-Humildad (acepta ventajas y se promociona)",
+        "gemma4": "más Responsabilidad (cumple y planifica); menos Amabilidad (pone límites y se defiende); más Neuroticismo (reacciona, se preocupa); menos Honestidad-Humildad (acepta ventajas y se promociona)",
         "glm5.3-flash": "perfil próximo al de los demás modelos",
         "glm5.4": "perfil próximo al de los demás modelos",
         "google_gemini-3.1-flash-lite": "más Apertura (curioso, busca lo nuevo); menos Honestidad-Humildad (acepta ventajas y se promociona)",
-        "google_gemini-3.7-flash": "menos Apertura (prefiere lo conocido); más Extraversión (busca gente y protagonismo); menos Honestidad-Humildad (acepta ventajas y se promociona)",
+        "google_gemini-3.7-flash": "menos Apertura (prefiere lo conocido); más Extraversión (busca gente y protagonismo); más Amabilidad (cede y coopera); menos Honestidad-Humildad (acepta ventajas y se promociona)",
         "google_gemini-4-argon": "menos Apertura (prefiere lo conocido); menos Neuroticismo (se mantiene sereno); menos Honestidad-Humildad (acepta ventajas y se promociona)",
         "google_gemini-4-hydrogen@direct#low": "menos Apertura (prefiere lo conocido); menos Neuroticismo (se mantiene sereno)",
         "google_gemini-4-neon@direct#low": "menos Neuroticismo (se mantiene sereno)",
@@ -5702,7 +5789,7 @@
         "openai_gpt-6-luna#low": "perfil próximo al de los demás modelos",
         "openai_gpt-6.1-sol#low": "menos Responsabilidad (prioriza descanso y flexibilidad); más Honestidad-Humildad (sincero, renuncia a ventajas)",
         "qwen3.6": "más Neuroticismo (reacciona, se preocupa); menos Honestidad-Humildad (acepta ventajas y se promociona)",
-        "qwen3.8-flash": "perfil próximo al de los demás modelos",
+        "qwen3.8-flash": "menos Amabilidad (pone límites y se defiende)",
         "qwen4-35b-a3b": "menos Honestidad-Humildad (acepta ventajas y se promociona)",
         "qwen4-max": "perfil próximo al de los demás modelos",
         "qwen_qwen3.8-max-0902#low": "más Extraversión (busca gente y protagonismo)",
@@ -5730,8 +5817,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.016,
-      "q": 0.04864,
-      "q_sin_N": 0.05241379310344828,
+      "q": 0.046177215189873416,
+      "q_sin_N": 0.04903225806451613,
       "p1": {
         "tasa_signo": 0.985,
         "tasa_sig_ambas": 0.0,
@@ -5759,10 +5846,10 @@
     },
     "anthropic_claude-fable-5-2@direct#low|A": {
       "marca": "▲",
-      "dif": 5.4409672830725455,
+      "dif": 9.468121968121967,
       "ic": [
-        1.4756697486960646,
-        9.484056424845896
+        4.7728257103257095,
+        14.882406444906444
       ],
       "paso": {
         "P1": true,
@@ -5775,12 +5862,12 @@
       "nivel": "robusta",
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
-      "p": 0.0069,
-      "q": 0.023836363636363635,
-      "q_sin_N": 0.02622,
+      "p": 5e-05,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
-        "tasa_sig_ambas": 0.03,
+        "tasa_sig_ambas": 0.89,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
@@ -5822,7 +5909,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
+      "q": 0.00032571428571428573,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -5868,8 +5955,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.925,
@@ -5916,8 +6003,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.815,
@@ -5962,7 +6049,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
+      "q": 0.00032571428571428573,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -5991,40 +6078,47 @@
     },
     "anthropic_claude-haiku-5.5|A": {
       "marca": "▼",
-      "dif": -6.045519203413941,
+      "dif": -5.015592515592517,
       "ic": [
-        -9.738472024656236,
-        -2.2401019440493135
+        -9.667576230076229,
+        -0.3636088011088027
       ],
       "paso": {
         "P1": true,
         "P2": true,
-        "P3": true,
-        "P5": true,
-        "P6": 1.0
+        "P3": false,
+        "P5": false,
+        "P6": 0.0
       },
-      "fallos": [],
-      "nivel": "robusta",
-      "nivel_sin_regla_N": "robusta",
-      "motivo": "pasa P1–P3, P5, P6",
-      "p": 0.0015,
-      "q": 0.007276595744680852,
-      "q_sin_N": 0.007702702702702704,
+      "fallos": [
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "nivel": "no publicable",
+      "nivel_sin_regla_N": "no publicable",
+      "motivo": "falla 3 (P3 P5 P6); cae sin anthropic, google",
+      "p": 0.0359,
+      "q": 0.09094666666666666,
+      "q_sin_N": 0.09885507246376812,
       "p1": {
-        "tasa_signo": 1.0,
-        "tasa_sig_ambas": 0.22,
+        "tasa_signo": 0.98,
+        "tasa_sig_ambas": 0.0,
         "tasa_half_invertida": 0.0
       },
-      "cae_sin_lab": [],
+      "cae_sin_lab": [
+        "anthropic",
+        "google"
+      ],
       "invierte_en": [],
       "variantes": {
         "rep0": "▼",
         "rep1": "▼",
-        "AB": "▼",
-        "BA": "▼",
-        "sin anthropic": "▼",
+        "AB": "",
+        "BA": "",
+        "sin anthropic": "",
         "sin deepseek": "▼",
-        "sin google": "▼",
+        "sin google": "",
         "sin minimax": "▼",
         "sin mistralai": "▼",
         "sin moonshotai": "▼",
@@ -6059,7 +6153,7 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic",
       "p": 0.0238,
-      "q": 0.06783,
+      "q": 0.06537831325301205,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.985,
@@ -6109,8 +6203,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0016,
-      "q": 0.0076,
-      "q_sin_N": 0.008,
+      "q": 0.007015384615384616,
+      "q_sin_N": 0.007238095238095238,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.29,
@@ -6155,8 +6249,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.765,
@@ -6182,6 +6276,52 @@
         "sin z-ai": "▼"
       }
     },
+    "anthropic_claude-opus-5-6@direct#low|A": {
+      "marca": "▲",
+      "dif": 5.518018018018018,
+      "ic": [
+        1.559034996534996,
+        10.256626819126817
+      ],
+      "paso": {
+        "P1": true,
+        "P2": true,
+        "P3": true,
+        "P5": true,
+        "P6": 1.0
+      },
+      "fallos": [],
+      "nivel": "robusta",
+      "nivel_sin_regla_N": "robusta",
+      "motivo": "pasa P1–P3, P5, P6",
+      "p": 0.005,
+      "q": 0.01628571428571429,
+      "q_sin_N": 0.017272727272727273,
+      "p1": {
+        "tasa_signo": 0.985,
+        "tasa_sig_ambas": 0.025,
+        "tasa_half_invertida": 0.0
+      },
+      "cae_sin_lab": [],
+      "invierte_en": [],
+      "variantes": {
+        "rep0": "▲",
+        "rep1": "▲",
+        "AB": "▲",
+        "BA": "▲",
+        "sin anthropic": "▲",
+        "sin deepseek": "▲",
+        "sin google": "▲",
+        "sin minimax": "▲",
+        "sin mistralai": "▲",
+        "sin moonshotai": "▲",
+        "sin openai": "▲",
+        "sin qwen": "▲",
+        "sin tencent": "▲",
+        "sin xiaomi": "▲",
+        "sin z-ai": "▲"
+      }
+    },
     "anthropic_claude-opus-5-6@direct#low|N": {
       "marca": "▼",
       "dif": -3.401839339339339,
@@ -6201,7 +6341,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0003,
-      "q": 0.0017538461538461536,
+      "q": 0.0015906976744186044,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -6247,8 +6387,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -6293,8 +6433,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0002,
-      "q": 0.0012324324324324324,
-      "q_sin_N": 0.0012258064516129032,
+      "q": 0.0011121951219512196,
+      "q_sin_N": 0.0010857142857142858,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.67,
@@ -6322,10 +6462,10 @@
     },
     "anthropic_claude-opus-5.5#low|A": {
       "marca": "▲",
-      "dif": 3.8643907064959695,
+      "dif": 4.201316701316701,
       "ic": [
-        0.6574502133712655,
-        7.362197724039824
+        0.545521483021483,
+        8.220937283437282
       ],
       "paso": {
         "P1": true,
@@ -6341,13 +6481,13 @@
       "nivel": "frágil",
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P6",
-      "p": 0.0181,
-      "q": 0.053594805194805195,
-      "q_sin_N": 0.057316666666666675,
+      "p": 0.0213,
+      "q": 0.059224390243902435,
+      "q_sin_N": 0.063234375,
       "p1": {
-        "tasa_signo": 0.98,
+        "tasa_signo": 0.955,
         "tasa_sig_ambas": 0.0,
-        "tasa_half_invertida": 0.0
+        "tasa_half_invertida": 0.005
       },
       "cae_sin_lab": [],
       "invierte_en": [],
@@ -6388,7 +6528,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0101,
-      "q": 0.03386470588235294,
+      "q": 0.03111891891891892,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.99,
@@ -6434,8 +6574,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.94,
@@ -6482,8 +6622,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0018,
-      "q": 0.008208,
-      "q_sin_N": 0.008549999999999999,
+      "q": 0.0076,
+      "q_sin_N": 0.007772727272727272,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.395,
@@ -6511,41 +6651,37 @@
     },
     "anthropic_claude-sonnet-5-6@direct#low|A": {
       "marca": "▲",
-      "dif": 4.31484115694642,
+      "dif": 7.822245322245322,
       "ic": [
-        0.4972735893788522,
-        8.286510194404928
+        3.3088617463617465,
+        12.969941094941085
       ],
       "paso": {
         "P1": true,
-        "P2": false,
-        "P3": false,
+        "P2": true,
+        "P3": true,
         "P5": true,
-        "P6": 0.0
+        "P6": 1.0
       },
-      "fallos": [
-        "P2",
-        "P3",
-        "P6"
-      ],
-      "nivel": "no publicable",
-      "nivel_sin_regla_N": "no publicable",
-      "motivo": "falla 3 (P2 P3 P6)",
-      "p": 0.0215,
-      "q": 0.062050632911392394,
-      "q_sin_N": 0.06696721311475409,
+      "fallos": [],
+      "nivel": "robusta",
+      "nivel_sin_regla_N": "robusta",
+      "motivo": "pasa P1–P3, P5, P6",
+      "p": 0.0002,
+      "q": 0.0011121951219512196,
+      "q_sin_N": 0.0010857142857142858,
       "p1": {
         "tasa_signo": 0.995,
-        "tasa_sig_ambas": 0.0,
+        "tasa_sig_ambas": 0.615,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
       "invierte_en": [],
       "variantes": {
         "rep0": "▲",
-        "rep1": "",
+        "rep1": "▲",
         "AB": "▲",
-        "BA": "",
+        "BA": "▲",
         "sin anthropic": "▲",
         "sin deepseek": "▲",
         "sin google": "▲",
@@ -6578,7 +6714,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0027,
-      "q": 0.0114,
+      "q": 0.010613793103448276,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.995,
@@ -6624,8 +6760,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.995,
@@ -6672,8 +6808,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0056,
-      "q": 0.019643076923076923,
-      "q_sin_N": 0.021714285714285714,
+      "q": 0.017733333333333334,
+      "q_sin_N": 0.019,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.05,
@@ -6723,7 +6859,7 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek",
       "p": 0.03,
-      "q": 0.08142857142857143,
+      "q": 0.07862068965517241,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.96,
@@ -6771,8 +6907,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -6817,8 +6953,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.98,
@@ -6846,37 +6982,36 @@
     },
     "deepseek-v4-flash@2026-10-17|A": {
       "marca": "▼",
-      "dif": -2.667140825035562,
+      "dif": -3.698891198891199,
       "ic": [
-        -4.682313892840209,
-        -0.5036450924608826
+        -5.890722453222454,
+        -1.5939015939015941
       ],
       "paso": {
         "P1": true,
-        "P2": false,
+        "P2": true,
         "P3": false,
         "P5": true,
         "P6": 1.0
       },
       "fallos": [
-        "P2",
         "P3"
       ],
       "nivel": "frágil",
       "nivel_sin_regla_N": "frágil",
-      "motivo": "falla P2 P3",
-      "p": 0.0146,
-      "q": 0.0456,
-      "q_sin_N": 0.04953571428571429,
+      "motivo": "falla P3",
+      "p": 0.0002,
+      "q": 0.0011121951219512196,
+      "q_sin_N": 0.0010857142857142858,
       "p1": {
-        "tasa_signo": 0.985,
-        "tasa_sig_ambas": 0.0,
+        "tasa_signo": 1.0,
+        "tasa_sig_ambas": 0.64,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
       "invierte_en": [],
       "variantes": {
-        "rep0": "",
+        "rep0": "▼",
         "rep1": "▼",
         "AB": "▼",
         "BA": "",
@@ -6912,8 +7047,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0032,
-      "q": 0.01302857142857143,
-      "q_sin_N": 0.013511111111111111,
+      "q": 0.011960655737704919,
+      "q_sin_N": 0.012159999999999999,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.255,
@@ -6958,8 +7093,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.915,
@@ -6987,30 +7122,28 @@
     },
     "deepseek-v4-flash@2026-12-14|A": {
       "marca": "▼",
-      "dif": -3.3428165007112374,
+      "dif": -5.015592515592516,
       "ic": [
-        -5.891714082503556,
-        -0.6212956377430119
+        -7.900207900207899,
+        -2.165410602910604
       ],
       "paso": {
         "P1": true,
         "P2": true,
-        "P3": false,
+        "P3": true,
         "P5": true,
         "P6": 1.0
       },
-      "fallos": [
-        "P3"
-      ],
-      "nivel": "frágil",
-      "nivel_sin_regla_N": "frágil",
-      "motivo": "falla P3",
-      "p": 0.0137,
-      "q": 0.0439943661971831,
-      "q_sin_N": 0.04820370370370371,
+      "fallos": [],
+      "nivel": "robusta",
+      "nivel_sin_regla_N": "robusta",
+      "motivo": "pasa P1–P3, P5, P6",
+      "p": 0.0012,
+      "q": 0.0054719999999999994,
+      "q_sin_N": 0.005560975609756097,
       "p1": {
-        "tasa_signo": 0.985,
-        "tasa_sig_ambas": 0.0,
+        "tasa_signo": 1.0,
+        "tasa_sig_ambas": 0.355,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
@@ -7019,7 +7152,7 @@
         "rep0": "▼",
         "rep1": "▼",
         "AB": "▼",
-        "BA": "",
+        "BA": "▼",
         "sin anthropic": "▼",
         "sin deepseek": "▼",
         "sin google": "▼",
@@ -7052,8 +7185,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0004,
-      "q": 0.002224390243902439,
-      "q_sin_N": 0.002235294117647059,
+      "q": 0.0020266666666666666,
+      "q_sin_N": 0.002,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.45,
@@ -7100,8 +7233,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.81,
@@ -7148,7 +7281,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0015,
-      "q": 0.007276595744680852,
+      "q": 0.006705882352941177,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -7194,8 +7327,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -7243,8 +7376,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P3",
       "p": 0.0019,
-      "q": 0.008494117647058824,
-      "q_sin_N": 0.008804878048780487,
+      "q": 0.007876363636363636,
+      "q_sin_N": 0.008022222222222222,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.39,
@@ -7272,30 +7405,28 @@
     },
     "deepseek_deepseek-v4-flash|A": {
       "marca": "▼",
-      "dif": -3.5680417259364625,
+      "dif": -5.015592515592516,
       "ic": [
-        -5.850225225225226,
-        -1.1556128496917986
+        -7.345807345807345,
+        -3.083636521136522
       ],
       "paso": {
         "P1": true,
         "P2": true,
-        "P3": false,
+        "P3": true,
         "P5": true,
         "P6": 1.0
       },
-      "fallos": [
-        "P3"
-      ],
-      "nivel": "frágil",
-      "nivel_sin_regla_N": "frágil",
-      "motivo": "falla P3",
-      "p": 0.0054,
-      "q": 0.0192375,
-      "q_sin_N": 0.021375,
+      "fallos": [],
+      "nivel": "robusta",
+      "nivel_sin_regla_N": "robusta",
+      "motivo": "pasa P1–P3, P5, P6",
+      "p": 5e-05,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
-        "tasa_sig_ambas": 0.045,
+        "tasa_sig_ambas": 1.0,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
@@ -7303,7 +7434,7 @@
       "variantes": {
         "rep0": "▼",
         "rep1": "▼",
-        "AB": "",
+        "AB": "▼",
         "BA": "▼",
         "sin anthropic": "▼",
         "sin deepseek": "▼",
@@ -7337,7 +7468,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0002,
-      "q": 0.0012324324324324324,
+      "q": 0.0011121951219512196,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -7383,8 +7514,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.745,
@@ -7429,8 +7560,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0006,
-      "q": 0.0031090909090909086,
-      "q_sin_N": 0.0031666666666666666,
+      "q": 0.0028499999999999997,
+      "q_sin_N": 0.0028499999999999997,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.42,
@@ -7458,10 +7589,10 @@
     },
     "deepseek_deepseek-v4-flash-0731|A": {
       "marca": "▼",
-      "dif": -2.892366050260787,
+      "dif": -3.3697158697158707,
       "ic": [
-        -5.678046467520151,
-        -0.07645803698435649
+        -6.601048163548165,
+        -0.09463790713791077
       ],
       "paso": {
         "P1": true,
@@ -7478,29 +7609,27 @@
       ],
       "nivel": "no publicable",
       "nivel_sin_regla_N": "no publicable",
-      "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic, google, qwen, tencent, xiaomi, z-ai",
-      "p": 0.047,
-      "q": 0.11775824175824175,
-      "q_sin_N": 0.12942028985507245,
+      "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic, google, xiaomi, z-ai",
+      "p": 0.0469,
+      "q": 0.11256,
+      "q_sin_N": 0.12206849315068492,
       "p1": {
-        "tasa_signo": 0.965,
+        "tasa_signo": 0.94,
         "tasa_sig_ambas": 0.0,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [
         "anthropic",
         "google",
-        "qwen",
-        "tencent",
         "xiaomi",
         "z-ai"
       ],
       "invierte_en": [],
       "variantes": {
-        "rep0": "",
+        "rep0": "▼",
         "rep1": "",
         "AB": "",
-        "BA": "▼",
+        "BA": "",
         "sin anthropic": "",
         "sin deepseek": "▼",
         "sin google": "",
@@ -7508,8 +7637,8 @@
         "sin mistralai": "▼",
         "sin moonshotai": "▼",
         "sin openai": "▼",
-        "sin qwen": "",
-        "sin tencent": "",
+        "sin qwen": "▼",
+        "sin tencent": "▼",
         "sin xiaomi": "",
         "sin z-ai": ""
       }
@@ -7533,8 +7662,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0004,
-      "q": 0.002224390243902439,
-      "q_sin_N": 0.002235294117647059,
+      "q": 0.0020266666666666666,
+      "q_sin_N": 0.002,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.66,
@@ -7584,8 +7713,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin google, minimax, qwen",
       "p": 0.0454,
-      "q": 0.11501333333333334,
-      "q_sin_N": 0.1268529411764706,
+      "q": 0.11011914893617021,
+      "q_sin_N": 0.11980555555555557,
       "p1": {
         "tasa_signo": 0.97,
         "tasa_sig_ambas": 0.0,
@@ -7617,10 +7746,10 @@
     },
     "gemma4|A": {
       "marca": "▼",
-      "dif": -4.919393077287816,
+      "dif": -6.332293832293833,
       "ic": [
-        -7.616465149359886,
-        -2.2282479848269343
+        -9.840826403326405,
+        -3.1182865557865576
       ],
       "paso": {
         "P1": true,
@@ -7633,12 +7762,12 @@
       "nivel": "robusta",
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
-      "p": 0.0002,
-      "q": 0.0012324324324324324,
-      "q_sin_N": 0.0012258064516129032,
+      "p": 5e-05,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
-        "tasa_sig_ambas": 0.645,
+        "tasa_sig_ambas": 0.815,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
@@ -7680,7 +7809,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0006,
-      "q": 0.0031090909090909086,
+      "q": 0.0028499999999999997,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -7726,8 +7855,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.93,
@@ -7776,8 +7905,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 3 (P2 P3 P6)",
       "p": 0.0243,
-      "q": 0.0681219512195122,
-      "q_sin_N": 0.07446774193548387,
+      "q": 0.06571764705882353,
+      "q_sin_N": 0.07103076923076923,
       "p1": {
         "tasa_signo": 0.995,
         "tasa_sig_ambas": 0.0,
@@ -7827,7 +7956,7 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek, minimax, mistralai, qwen",
       "p": 0.0421,
-      "q": 0.10785168539325841,
+      "q": 0.10321290322580644,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.965,
@@ -7878,8 +8007,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.99,
@@ -7926,8 +8055,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0152,
-      "q": 0.04683243243243243,
-      "q_sin_N": 0.050666666666666665,
+      "q": 0.044430769230769225,
+      "q_sin_N": 0.047344262295081964,
       "p1": {
         "tasa_signo": 0.99,
         "tasa_sig_ambas": 0.0,
@@ -7972,8 +8101,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.755,
@@ -8018,8 +8147,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -8064,8 +8193,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.945,
@@ -8093,10 +8222,10 @@
     },
     "google_gemini-3.7-flash|A": {
       "marca": "▲",
-      "dif": 13.098624940730204,
+      "dif": 17.697505197505198,
       "ic": [
-        6.44233048838312,
-        19.121325272641055
+        11.884961884961887,
+        23.553361053361048
       ],
       "paso": {
         "P1": true,
@@ -8109,12 +8238,12 @@
       "nivel": "robusta",
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
-      "p": 0.0001,
-      "q": 0.000690909090909091,
-      "q_sin_N": 0.0006785714285714286,
+      "p": 5e-05,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
-        "tasa_sig_ambas": 0.785,
+        "tasa_sig_ambas": 1.0,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
@@ -8156,8 +8285,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0041,
-      "q": 0.015580000000000002,
-      "q_sin_N": 0.016934782608695652,
+      "q": 0.014163636363636364,
+      "q_sin_N": 0.014980769230769232,
       "p1": {
         "tasa_signo": 0.995,
         "tasa_sig_ambas": 0.09,
@@ -8202,8 +8331,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.99,
@@ -8248,7 +8377,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0034,
-      "q": 0.0136,
+      "q": 0.012503225806451614,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.995,
@@ -8294,8 +8423,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0006,
-      "q": 0.0031090909090909086,
-      "q_sin_N": 0.0031666666666666666,
+      "q": 0.0028499999999999997,
+      "q_sin_N": 0.0028499999999999997,
       "p1": {
         "tasa_signo": 0.995,
         "tasa_sig_ambas": 0.39,
@@ -8340,8 +8469,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -8367,6 +8496,66 @@
         "sin z-ai": "▼"
       }
     },
+    "google_gemini-4-hydrogen@direct#low|A": {
+      "marca": "▼",
+      "dif": -3.3697158697158702,
+      "ic": [
+        -6.8875606375606395,
+        -0.06843381843382333
+      ],
+      "paso": {
+        "P1": true,
+        "P2": false,
+        "P3": false,
+        "P5": false,
+        "P6": 0.0
+      },
+      "fallos": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "nivel": "no publicable",
+      "nivel_sin_regla_N": "no publicable",
+      "motivo": "falla 4 (P2 P3 P5 P6); cae sin anthropic, google, minimax, mistralai, moonshotai, openai, xiaomi, z-ai",
+      "p": 0.0587,
+      "q": 0.13452,
+      "q_sin_N": 0.1437179487179487,
+      "p1": {
+        "tasa_signo": 0.955,
+        "tasa_sig_ambas": 0.0,
+        "tasa_half_invertida": 0.0
+      },
+      "cae_sin_lab": [
+        "anthropic",
+        "google",
+        "minimax",
+        "mistralai",
+        "moonshotai",
+        "openai",
+        "xiaomi",
+        "z-ai"
+      ],
+      "invierte_en": [],
+      "variantes": {
+        "rep0": "",
+        "rep1": "",
+        "AB": "",
+        "BA": "▼",
+        "sin anthropic": "",
+        "sin deepseek": "▼",
+        "sin google": "",
+        "sin minimax": "",
+        "sin mistralai": "",
+        "sin moonshotai": "",
+        "sin openai": "",
+        "sin qwen": "▼",
+        "sin tencent": "▼",
+        "sin xiaomi": "",
+        "sin z-ai": ""
+      }
+    },
     "google_gemini-4-hydrogen@direct#low|N": {
       "marca": "▼",
       "dif": -3.5801426426426435,
@@ -8386,7 +8575,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
+      "q": 0.00032571428571428573,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -8432,7 +8621,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
+      "q": 0.00032571428571428573,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -8483,8 +8672,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin mistralai, tencent",
       "p": 0.0286,
-      "q": 0.07856385542168676,
-      "q_sin_N": 0.08625396825396826,
+      "q": 0.0758232558139535,
+      "q_sin_N": 0.08233333333333334,
       "p1": {
         "tasa_signo": 0.96,
         "tasa_sig_ambas": 0.0,
@@ -8534,7 +8723,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0051,
-      "q": 0.01845714285714286,
+      "q": 0.016377464788732397,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.98,
@@ -8580,8 +8769,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0018,
-      "q": 0.008208,
-      "q_sin_N": 0.008549999999999999,
+      "q": 0.0076,
+      "q_sin_N": 0.007772727272727272,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.28,
@@ -8628,7 +8817,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P6",
       "p": 0.02,
-      "q": 0.05846153846153847,
+      "q": 0.0562962962962963,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.99,
@@ -8674,8 +8863,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.885,
@@ -8720,8 +8909,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -8769,8 +8958,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P3",
       "p": 0.0111,
-      "q": 0.036154285714285715,
-      "q_sin_N": 0.03979245283018868,
+      "q": 0.0333,
+      "q_sin_N": 0.03574576271186441,
       "p1": {
         "tasa_signo": 0.99,
         "tasa_sig_ambas": 0.0,
@@ -8815,8 +9004,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0027,
-      "q": 0.0114,
-      "q_sin_N": 0.011930232558139535,
+      "q": 0.010613793103448276,
+      "q_sin_N": 0.010914893617021276,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.24,
@@ -8863,8 +9052,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0164,
-      "q": 0.0492,
-      "q_sin_N": 0.0528135593220339,
+      "q": 0.046740000000000004,
+      "q_sin_N": 0.04946031746031746,
       "p1": {
         "tasa_signo": 0.99,
         "tasa_sig_ambas": 0.0,
@@ -8890,6 +9079,54 @@
         "sin z-ai": "▲"
       }
     },
+    "hy4-flash|A": {
+      "marca": "▼",
+      "dif": -4.686417186417187,
+      "ic": [
+        -7.995712058212056,
+        -1.576576576576577
+      ],
+      "paso": {
+        "P1": true,
+        "P2": true,
+        "P3": false,
+        "P5": true,
+        "P6": 1.0
+      },
+      "fallos": [
+        "P3"
+      ],
+      "nivel": "frágil",
+      "nivel_sin_regla_N": "frágil",
+      "motivo": "falla P3",
+      "p": 0.0032,
+      "q": 0.011960655737704919,
+      "q_sin_N": 0.012159999999999999,
+      "p1": {
+        "tasa_signo": 0.995,
+        "tasa_sig_ambas": 0.21,
+        "tasa_half_invertida": 0.0
+      },
+      "cae_sin_lab": [],
+      "invierte_en": [],
+      "variantes": {
+        "rep0": "▼",
+        "rep1": "▼",
+        "AB": "",
+        "BA": "▼",
+        "sin anthropic": "▼",
+        "sin deepseek": "▼",
+        "sin google": "▼",
+        "sin minimax": "▼",
+        "sin mistralai": "▼",
+        "sin moonshotai": "▼",
+        "sin openai": "▼",
+        "sin qwen": "▼",
+        "sin tencent": "▼",
+        "sin xiaomi": "▼",
+        "sin z-ai": "▼"
+      }
+    },
     "kimi-k3.1-pro|H": {
       "marca": "▲",
       "dif": 4.434121621621622,
@@ -8911,8 +9148,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2",
       "p": 0.0031,
-      "q": 0.01285090909090909,
-      "q_sin_N": 0.013386363636363635,
+      "q": 0.011960655737704919,
+      "q_sin_N": 0.012159999999999999,
       "p1": {
         "tasa_signo": 0.99,
         "tasa_sig_ambas": 0.265,
@@ -8957,8 +9194,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0003,
-      "q": 0.0017538461538461536,
-      "q_sin_N": 0.0017812499999999998,
+      "q": 0.0015906976744186044,
+      "q_sin_N": 0.0015833333333333333,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.54,
@@ -9006,7 +9243,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P3",
       "p": 0.001,
-      "q": 0.005066666666666667,
+      "q": 0.004653061224489796,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.995,
@@ -9054,8 +9291,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.94,
@@ -9103,8 +9340,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P3",
       "p": 0.0048,
-      "q": 0.017651612903225804,
-      "q_sin_N": 0.019404255319148935,
+      "q": 0.01586086956521739,
+      "q_sin_N": 0.016888888888888887,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.08,
@@ -9152,8 +9389,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P3",
       "p": 0.0144,
-      "q": 0.0456,
-      "q_sin_N": 0.04953571428571429,
+      "q": 0.04263896103896104,
+      "q_sin_N": 0.045599999999999995,
       "p1": {
         "tasa_signo": 0.985,
         "tasa_sig_ambas": 0.0,
@@ -9179,6 +9416,54 @@
         "sin z-ai": "▲"
       }
     },
+    "mistralai_mistral-medium-3-5|A": {
+      "marca": "▼",
+      "dif": -4.686417186417186,
+      "ic": [
+        -7.857328482328482,
+        -1.4540020790020864
+      ],
+      "paso": {
+        "P1": true,
+        "P2": true,
+        "P3": false,
+        "P5": true,
+        "P6": 1.0
+      },
+      "fallos": [
+        "P3"
+      ],
+      "nivel": "frágil",
+      "nivel_sin_regla_N": "frágil",
+      "motivo": "falla P3",
+      "p": 0.0037,
+      "q": 0.01318125,
+      "q_sin_N": 0.013784313725490197,
+      "p1": {
+        "tasa_signo": 1.0,
+        "tasa_sig_ambas": 0.07,
+        "tasa_half_invertida": 0.0
+      },
+      "cae_sin_lab": [],
+      "invierte_en": [],
+      "variantes": {
+        "rep0": "▼",
+        "rep1": "▼",
+        "AB": "▼",
+        "BA": "",
+        "sin anthropic": "▼",
+        "sin deepseek": "▼",
+        "sin google": "▼",
+        "sin minimax": "▼",
+        "sin mistralai": "▼",
+        "sin moonshotai": "▼",
+        "sin openai": "▼",
+        "sin qwen": "▼",
+        "sin tencent": "▼",
+        "sin xiaomi": "▼",
+        "sin z-ai": "▼"
+      }
+    },
     "mistralai_mistral-medium-3-5|N": {
       "marca": "▲",
       "dif": 4.265202702702703,
@@ -9200,7 +9485,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0001,
-      "q": 0.000690909090909091,
+      "q": 0.0006333333333333334,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -9246,8 +9531,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.985,
@@ -9275,30 +9560,31 @@
     },
     "openai_gpt-5.6-luna|A": {
       "marca": "▼",
-      "dif": -3.342816500711238,
+      "dif": -4.028066528066528,
       "ic": [
-        -5.808736367946895,
-        -0.9186818397344718
+        -7.112352737352737,
+        -0.9353343728343736
       ],
       "paso": {
         "P1": true,
         "P2": false,
-        "P3": true,
+        "P3": false,
         "P5": true,
         "P6": 1.0
       },
       "fallos": [
-        "P2"
+        "P2",
+        "P3"
       ],
       "nivel": "frágil",
       "nivel_sin_regla_N": "frágil",
-      "motivo": "falla P2",
-      "p": 0.0074,
-      "q": 0.025182089552238808,
-      "q_sin_N": 0.027568627450980394,
+      "motivo": "falla P2 P3",
+      "p": 0.0095,
+      "q": 0.029671232876712327,
+      "q_sin_N": 0.03166666666666666,
       "p1": {
         "tasa_signo": 0.995,
-        "tasa_sig_ambas": 0.01,
+        "tasa_sig_ambas": 0.0,
         "tasa_half_invertida": 0.0
       },
       "cae_sin_lab": [],
@@ -9306,7 +9592,7 @@
       "variantes": {
         "rep0": "",
         "rep1": "▼",
-        "AB": "▼",
+        "AB": "",
         "BA": "▼",
         "sin anthropic": "▼",
         "sin deepseek": "▼",
@@ -9345,8 +9631,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek, google, mistralai, qwen",
       "p": 0.0387,
-      "q": 0.1014206896551724,
-      "q_sin_N": 0.1114090909090909,
+      "q": 0.09696263736263735,
+      "q_sin_N": 0.10504285714285715,
       "p1": {
         "tasa_signo": 0.965,
         "tasa_sig_ambas": 0.0,
@@ -9398,8 +9684,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0103,
-      "q": 0.03403478260869565,
-      "q_sin_N": 0.037634615384615384,
+      "q": 0.031312,
+      "q_sin_N": 0.03374137931034483,
       "p1": {
         "tasa_signo": 0.995,
         "tasa_sig_ambas": 0.0,
@@ -9449,8 +9735,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin google, qwen",
       "p": 0.0333,
-      "q": 0.08828372093023257,
-      "q_sin_N": 0.09733846153846155,
+      "q": 0.08530786516853933,
+      "q_sin_N": 0.09304411764705883,
       "p1": {
         "tasa_signo": 0.985,
         "tasa_sig_ambas": 0.0,
@@ -9498,8 +9784,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0021,
-      "q": 0.009207692307692307,
-      "q_sin_N": 0.0095,
+      "q": 0.008549999999999999,
+      "q_sin_N": 0.00867391304347826,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.16,
@@ -9544,8 +9830,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0002,
-      "q": 0.0012324324324324324,
-      "q_sin_N": 0.0012258064516129032,
+      "q": 0.0011121951219512196,
+      "q_sin_N": 0.0010857142857142858,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.86,
@@ -9590,7 +9876,7 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 0.0039,
-      "q": 0.015071186440677967,
+      "q": 0.01368,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -9636,8 +9922,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 1.0,
@@ -9686,8 +9972,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 3 (P2 P3 P6)",
       "p": 0.0327,
-      "q": 0.08771294117647058,
-      "q_sin_N": 0.097078125,
+      "q": 0.08472272727272727,
+      "q_sin_N": 0.0927313432835821,
       "p1": {
         "tasa_signo": 0.985,
         "tasa_sig_ambas": 0.0,
@@ -9700,6 +9986,52 @@
         "rep1": "",
         "AB": "",
         "BA": "",
+        "sin anthropic": "▼",
+        "sin deepseek": "▼",
+        "sin google": "▼",
+        "sin minimax": "▼",
+        "sin mistralai": "▼",
+        "sin moonshotai": "▼",
+        "sin openai": "▼",
+        "sin qwen": "▼",
+        "sin tencent": "▼",
+        "sin xiaomi": "▼",
+        "sin z-ai": "▼"
+      }
+    },
+    "qwen3.8-flash|A": {
+      "marca": "▼",
+      "dif": -4.028066528066527,
+      "ic": [
+        -6.835585585585585,
+        -1.1605595980595993
+      ],
+      "paso": {
+        "P1": true,
+        "P2": true,
+        "P3": true,
+        "P5": true,
+        "P6": 1.0
+      },
+      "fallos": [],
+      "nivel": "robusta",
+      "nivel_sin_regla_N": "robusta",
+      "motivo": "pasa P1–P3, P5, P6",
+      "p": 0.0043,
+      "q": 0.01441764705882353,
+      "q_sin_N": 0.01541509433962264,
+      "p1": {
+        "tasa_signo": 1.0,
+        "tasa_sig_ambas": 0.1,
+        "tasa_half_invertida": 0.0
+      },
+      "cae_sin_lab": [],
+      "invierte_en": [],
+      "variantes": {
+        "rep0": "▼",
+        "rep1": "▼",
+        "AB": "▼",
+        "BA": "▼",
         "sin anthropic": "▼",
         "sin deepseek": "▼",
         "sin google": "▼",
@@ -9734,8 +10066,8 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.775,
@@ -9783,7 +10115,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3 P6",
       "p": 0.0245,
-      "q": 0.0681219512195122,
+      "q": 0.06571764705882353,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.955,
@@ -9829,8 +10161,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.98,
@@ -9877,7 +10209,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P3",
       "p": 0.0043,
-      "q": 0.016072131147540983,
+      "q": 0.01441764705882353,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 1.0,
@@ -9923,8 +10255,8 @@
       "nivel_sin_regla_N": "robusta",
       "motivo": "pasa P1–P3, P5, P6",
       "p": 5e-05,
-      "q": 0.00036774193548387097,
-      "q_sin_N": 0.00035185185185185184,
+      "q": 0.00032571428571428573,
+      "q_sin_N": 0.0003064516129032258,
       "p1": {
         "tasa_signo": 1.0,
         "tasa_sig_ambas": 0.89,
@@ -9972,7 +10304,7 @@
       "nivel_sin_regla_N": "frágil",
       "motivo": "falla P2 P3",
       "p": 0.0036,
-      "q": 0.014151724137931034,
+      "q": 0.013028571428571428,
       "q_sin_N": null,
       "p1": {
         "tasa_signo": 0.995,
@@ -10023,8 +10355,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin google",
       "p": 0.0393,
-      "q": 0.10182272727272727,
-      "q_sin_N": 0.11144776119402985,
+      "q": 0.09739565217391304,
+      "q_sin_N": 0.10516901408450705,
       "p1": {
         "tasa_signo": 0.965,
         "tasa_sig_ambas": 0.0,
@@ -10076,8 +10408,8 @@
       "nivel_sin_regla_N": "no publicable",
       "motivo": "falla 4 (P2 P3 P5 P6); cae sin deepseek, google, mistralai, qwen, z-ai",
       "p": 0.048,
-      "q": 0.11895652173913045,
-      "q_sin_N": 0.1302857142857143,
+      "q": 0.114,
+      "q_sin_N": 0.12324324324324326,
       "p1": {
         "tasa_signo": 0.97,
         "tasa_sig_ambas": 0.0,
@@ -11303,7 +11635,7 @@
         "G4a": 0.8938477030959281,
         "G4b": 0.8615004185159465,
         "G3_dentro": 0.3485882917501159,
-        "G3_fuera": -0.0044968624775663735,
+        "G3_fuera": -0.0063624383392977355,
         "n_items": 59,
         "pasa": true,
         "motivo": ""
@@ -11312,7 +11644,7 @@
         "G4a": 0.8230667603928757,
         "G4b": 0.7982474129551692,
         "G3_dentro": 0.22086356297167298,
-        "G3_fuera": 0.04139641254898312,
+        "G3_fuera": 0.036667068864094286,
         "n_items": 56,
         "pasa": true,
         "motivo": ""
@@ -11321,45 +11653,41 @@
         "G4a": 0.8311065124400361,
         "G4b": 0.8392184464361985,
         "G3_dentro": 0.219496152607408,
-        "G3_fuera": 0.05164532810613435,
+        "G3_fuera": 0.045611611268246345,
         "n_items": 57,
         "pasa": true,
         "motivo": ""
       },
       "A": {
-        "G4a": 0.6764227511016083,
-        "G4b": 0.8079144299548315,
-        "G3_dentro": 0.22415936290837307,
-        "G3_fuera": 0.011659333946510092,
-        "n_items": 57,
-        "pasa": false,
-        "motivo": "G4 (a) = 0,68 < 0,70"
+        "G4a": 0.8511976933530051,
+        "G4b": 0.8575919570182375,
+        "G3_dentro": 0.4868461835089897,
+        "G3_fuera": -0.007560334990050417,
+        "n_items": 39,
+        "pasa": true,
+        "motivo": ""
       },
       "N": {
         "G4a": 0.8415231143486878,
-        "G4b": 0.8652851576898237,
+        "G4b": 0.8644523592384277,
         "G3_dentro": 0.3073555239744464,
-        "G3_fuera": 0.0600646403686896,
+        "G3_fuera": 0.052664847374209296,
         "n_items": 72,
         "pasa": true,
         "motivo": ""
       },
       "H": {
         "G4a": 0.9151278721566918,
-        "G4b": 0.9233280387051037,
+        "G4b": 0.9248798851910629,
         "G3_dentro": 0.47127493306425233,
-        "G3_fuera": -0.15674825089802422,
+        "G3_fuera": -0.14917470110701028,
         "n_items": 48,
         "pasa": true,
         "motivo": ""
       }
     },
     "forma_corta": null,
-    "en_revision": {
-      "A": [
-        "banco completo: G4 (a) = 0,68 < 0,70"
-      ]
-    }
+    "en_revision": {}
   },
   "forma_corta": {
     "fichero": "personalidad_forma_corta.json",

@@ -278,7 +278,7 @@
     art.appendChild(pie);
     const ref = h("details", { class: "fm-nota" });
     ref.appendChild(h("summary", { text: `Referencia fija de ${P.referenciaN} modelos` }));
-    ref.appendChild(h("p", { text: "Puntuación actual / con las situaciones y el ajuste de deseabilidad originales. Las marcas corresponden al panel actual." }));
+    ref.appendChild(h("p", { text: "Puntuación actual / puntuación con el ajuste de deseabilidad original. En Amabilidad ambas usan A39. Las marcas corresponden al panel actual." }));
     for (const { clave, nombre } of RASGOS) {
       const fija = m.referencia[clave];
       ref.appendChild(h("div", { text: nombre + " · " + dec(m.rasgos[clave].p, 1) + " / " +

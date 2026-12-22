@@ -17,7 +17,7 @@ def serializar(obj):
 
 
 def sensibilidad(r):
-    from cuadro_publico_v3 import revalidar_rasgos
+    from cuadro_publico_v3 import consistencia_a39, revalidar_rasgos
     a, items, ms = r["a_d"], r["v"]["por_rasgo"], r["ms"]
     grupos = {"modelo": {m: [m] for m in ms},
               "laboratorio": {lab: [m for m in ms if laboratorio(m) == lab] for lab in r["labs"]}}
@@ -28,6 +28,8 @@ def sensibilidad(r):
             resto = [m for m in ms if m not in fuera]
             # Solo se extraen G4a y G4b. La estructura G3 queda fuera de esta prueba.
             g4 = g4_consistencia(a, resto, items)
+            if r.get("escala_a"):
+                g4["A"] = consistencia_a39(a, resto, items["A"], r["escala_a"])
             valores = revalidar_rasgos(a, resto, items, r["v"]["faceta_de"], dict(r["validez"], G4=g4))
             salida[tipo][nombre] = {t: [round(g["G4a"], 6), round(g["G4b"], 6)]
                                     for t, g in valores.items()}
@@ -39,6 +41,8 @@ def publicar(r, carpeta):
     social = RAIZ / "benchmark" / "psicobench.json"
     panel = json.loads(cuadro.read_text())["modelos"]
     ref = json.loads(REFERENCIA.read_text())
+    if r.get("escala_a"):
+        ref["items"]["A"] = list(r["escala_a"]["faceta"])
     parejas = vinculos(json.loads(social.read_text())["entradas"])
     modelos = {}
     for m in panel:

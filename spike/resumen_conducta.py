@@ -61,7 +61,7 @@ def main():
         ("panel", sorted(globales, key=lambda r: r["distancia"])),
     ]:
         rf.guardar(
-            ("conducta38_" if len(panel) == 38 else "conducta_") + nombre + ".csv",
+            ("conducta_a39_" if c.get("escala_A") else "conducta38_" if len(panel) == 38 else "conducta_") + nombre + ".csv",
             [
                 {k: round(z, 6) if isinstance(z, float) else z for k, z in row.items()}
                 for row in rows
