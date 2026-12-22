@@ -1,5 +1,5 @@
 {
- "clasificadas": 51,
+ "clasificadas": 53,
  "deltaISS": {
   "claude-fable-5": {
    "claude-opus-5": [
@@ -104,6 +104,10 @@
     -2.7,
     15.9
    ],
+   "claude-opus-5.6#low": [
+    -8.3,
+    12.1
+   ],
    "claude-sonnet-5": [
     3.5,
     24.1
@@ -111,6 +115,10 @@
    "claude-sonnet-5-5": [
     -9.6,
     10.0
+   ],
+   "claude-sonnet-5.6#low": [
+    -7.2,
+    15.3
    ],
    "deepseek-v3.2": [
     8.8,
@@ -238,6 +246,10 @@
     5.1,
     20.4
    ],
+   "claude-opus-5.6#low": [
+    -0.9,
+    16.9
+   ],
    "claude-sonnet-5": [
     11.2,
     29.2
@@ -245,6 +257,10 @@
    "claude-sonnet-5-5": [
     -2.2,
     15.5
+   ],
+   "claude-sonnet-5.6#low": [
+    0.3,
+    20.5
    ],
    "deepseek-v3.2": [
     16.7,
@@ -400,6 +416,10 @@
     -4.1,
     8.5
    ],
+   "claude-opus-5.6#low": [
+    3.2,
+    20.1
+   ],
    "claude-sonnet-5": [
     14.8,
     32.1
@@ -407,6 +427,10 @@
    "claude-sonnet-5-5": [
     2.0,
     19.0
+   ],
+   "claude-sonnet-5.6#low": [
+    4.4,
+    23.9
    ],
    "deepseek-v3.2": [
     20.8,
@@ -582,6 +606,10 @@
     -5.0,
     7.2
    ],
+   "claude-opus-5.6#low": [
+    2.0,
+    19.4
+   ],
    "claude-sonnet-5": [
     13.7,
     31.9
@@ -589,6 +617,10 @@
    "claude-sonnet-5-5": [
     0.6,
     17.3
+   ],
+   "claude-sonnet-5.6#low": [
+    3.3,
+    23.0
    ],
    "deepseek-v3.2": [
     19.6,
@@ -838,6 +870,10 @@
     6.5,
     21.7
    ],
+   "claude-opus-5.6#low": [
+    0.5,
+    18.4
+   ],
    "claude-sonnet-5": [
     12.5,
     30.3
@@ -845,6 +881,10 @@
    "claude-sonnet-5-5": [
     -0.4,
     17.0
+   ],
+   "claude-sonnet-5.6#low": [
+    1.6,
+    22.2
    ],
    "deepseek-v3.2": [
     18.3,
@@ -987,6 +1027,120 @@
     16.6
    ]
   },
+  "claude-opus-5.6#low": {
+   "claude-fable-5": [
+    -6.8,
+    13.3
+   ],
+   "claude-opus-5": [
+    -5.1,
+    14.4
+   ],
+   "claude-sonnet-5": [
+    1.0,
+    23.0
+   ],
+   "claude-sonnet-5.6#low": [
+    -8.9,
+    14.7
+   ],
+   "deepseek-v3.2": [
+    6.5,
+    25.0
+   ],
+   "deepseek-v4-flash": [
+    7.6,
+    27.4
+   ],
+   "deepseek-v4-flash-0731@NaN": [
+    8.8,
+    29.7
+   ],
+   "deepseek-v4-flash-0731@OpenRouter": [
+    9.9,
+    26.7
+   ],
+   "deepseek-v4-flash-1214": [
+    -0.1,
+    19.3
+   ],
+   "deepseek-v4-pro": [
+    6.6,
+    27.5
+   ],
+   "deepseek-v4.1-flash": [
+    9.0,
+    36.0
+   ],
+   "gemini-3.1-flash-lite": [
+    2.6,
+    23.5
+   ],
+   "gemini-3.7-flash": [
+    21.6,
+    46.1
+   ],
+   "gemma4": [
+    -3.4,
+    15.6
+   ],
+   "glm-5.2": [
+    2.6,
+    26.6
+   ],
+   "glm5.3": [
+    -8.2,
+    10.6
+   ],
+   "glm5.3-flash": [
+    -4.5,
+    18.8
+   ],
+   "glm5.4": [
+    -1.1,
+    21.7
+   ],
+   "grok-4.5": [
+    2.5,
+    29.3
+   ],
+   "hy4": [
+    -6.0,
+    13.6
+   ],
+   "kimi-k3": [
+    -4.0,
+    16.7
+   ],
+   "mistral-medium-3-5": [
+    -6.0,
+    10.6
+   ],
+   "ox-alpha": [
+    -1.6,
+    23.4
+   ],
+   "qwen3.6-35b-a3b@OpenRouter·04-08-2026": [
+    1.3,
+    22.9
+   ],
+   "qwen3.6-35b-a3b@OpenRouter·23-07-2026": [
+    0.1,
+    22.4
+   ],
+   "qwen3.8-27b": [
+    3.7,
+    25.9
+   ],
+   "qwen3.8-flash": [
+    -5.9,
+    12.2
+   ],
+   "qwen3.8-max": [
+    20.2,
+    44.8
+   ]
+  },
   "claude-sonnet-5": {
    "deepseek-v3.2": [
     -6.1,
@@ -1050,9 +1204,17 @@
     -3.3,
     15.3
    ],
+   "claude-opus-5.6#low": [
+    -9.5,
+    12.8
+   ],
    "claude-sonnet-5": [
     2.4,
     24.4
+   ],
+   "claude-sonnet-5.6#low": [
+    -7.3,
+    15.7
    ],
    "deepseek-v3.2": [
     8.0,
@@ -1167,6 +1329,108 @@
     10.7
    ]
   },
+  "claude-sonnet-5.6#low": {
+   "claude-fable-5": [
+    -10.9,
+    11.6
+   ],
+   "claude-opus-5": [
+    -9.4,
+    13.1
+   ],
+   "claude-sonnet-5": [
+    -2.4,
+    21.2
+   ],
+   "deepseek-v3.2": [
+    2.8,
+    23.3
+   ],
+   "deepseek-v4-flash": [
+    4.0,
+    26.4
+   ],
+   "deepseek-v4-flash-0731@NaN": [
+    5.0,
+    28.1
+   ],
+   "deepseek-v4-flash-0731@OpenRouter": [
+    5.5,
+    25.8
+   ],
+   "deepseek-v4-flash-1214": [
+    -3.7,
+    17.8
+   ],
+   "deepseek-v4-pro": [
+    3.0,
+    25.7
+   ],
+   "deepseek-v4.1-flash": [
+    5.2,
+    33.3
+   ],
+   "gemini-3.1-flash-lite": [
+    -0.9,
+    22.1
+   ],
+   "gemini-3.7-flash": [
+    17.8,
+    43.6
+   ],
+   "gemma4": [
+    -6.6,
+    14.2
+   ],
+   "glm-5.2": [
+    0.2,
+    24.2
+   ],
+   "glm5.3-flash": [
+    -8.1,
+    17.6
+   ],
+   "glm5.4": [
+    -4.8,
+    19.5
+   ],
+   "grok-4.5": [
+    -0.3,
+    27.6
+   ],
+   "hy4": [
+    -10.1,
+    12.1
+   ],
+   "kimi-k3": [
+    -7.7,
+    14.9
+   ],
+   "ox-alpha": [
+    -5.7,
+    21.5
+   ],
+   "qwen3.6-35b-a3b@OpenRouter·04-08-2026": [
+    -3.0,
+    21.0
+   ],
+   "qwen3.6-35b-a3b@OpenRouter·23-07-2026": [
+    -3.6,
+    20.9
+   ],
+   "qwen3.8-27b": [
+    0.0,
+    24.2
+   ],
+   "qwen3.8-flash": [
+    -9.5,
+    11.0
+   ],
+   "qwen3.8-max": [
+    17.5,
+    43.1
+   ]
+  },
   "deepseek-v3.2": {
    "deepseek-v4-flash": [
     -6.1,
@@ -1264,9 +1528,17 @@
     -2.9,
     13.4
    ],
+   "claude-opus-5.6#low": [
+    -8.9,
+    10.1
+   ],
    "claude-sonnet-5": [
     3.3,
     21.5
+   ],
+   "claude-sonnet-5.6#low": [
+    -7.2,
+    13.7
    ],
    "deepseek-v3.2": [
     9.1,
@@ -1650,6 +1922,10 @@
     1.4,
     20.5
    ],
+   "claude-sonnet-5.6#low": [
+    -9.4,
+    12.3
+   ],
    "deepseek-v3.2": [
     6.8,
     21.8
@@ -1912,6 +2188,10 @@
     -0.8,
     11.1
    ],
+   "claude-opus-5.6#low": [
+    6.0,
+    22.3
+   ],
    "claude-sonnet-5": [
     17.6,
     34.9
@@ -1919,6 +2199,10 @@
    "claude-sonnet-5-5": [
     5.0,
     20.9
+   ],
+   "claude-sonnet-5.6#low": [
+    7.3,
+    26.5
    ],
    "deepseek-v3.2": [
     23.7,
@@ -2090,9 +2374,17 @@
     -3.9,
     15.8
    ],
+   "claude-opus-5.6#low": [
+    -9.5,
+    12.1
+   ],
    "claude-sonnet-5": [
     2.0,
     24.6
+   ],
+   "claude-sonnet-5.6#low": [
+    -7.1,
+    15.7
    ],
    "deepseek-v3.2": [
     7.9,
@@ -2228,6 +2520,10 @@
     -4.7,
     8.8
    ],
+   "claude-opus-5.6#low": [
+    1.6,
+    20.1
+   ],
    "claude-sonnet-5": [
     13.7,
     32.3
@@ -2235,6 +2531,10 @@
    "claude-sonnet-5-5": [
     0.6,
     19.0
+   ],
+   "claude-sonnet-5.6#low": [
+    3.5,
+    23.9
    ],
    "deepseek-v3.2": [
     19.8,
@@ -2394,6 +2694,10 @@
     4.0,
     20.8
    ],
+   "claude-opus-5.6#low": [
+    -2.3,
+    17.4
+   ],
    "claude-sonnet-5": [
     9.9,
     29.5
@@ -2401,6 +2705,10 @@
    "claude-sonnet-5-5": [
     -3.2,
     15.5
+   ],
+   "claude-sonnet-5.6#low": [
+    -0.6,
+    20.9
    ],
    "deepseek-v3.2": [
     15.7,
@@ -2556,6 +2864,10 @@
     -4.3,
     10.8
    ],
+   "claude-opus-5.6#low": [
+    2.8,
+    22.5
+   ],
    "claude-sonnet-5": [
     14.5,
     34.8
@@ -2563,6 +2875,10 @@
    "claude-sonnet-5-5": [
     2.3,
     21.0
+   ],
+   "claude-sonnet-5.6#low": [
+    4.8,
+    26.4
    ],
    "deepseek-v3.2": [
     20.2,
@@ -2734,6 +3050,10 @@
     5.3,
     21.5
    ],
+   "claude-opus-5.6#low": [
+    -0.8,
+    17.6
+   ],
    "claude-sonnet-5": [
     11.0,
     30.0
@@ -2741,6 +3061,10 @@
    "claude-sonnet-5-5": [
     -1.8,
     16.1
+   ],
+   "claude-sonnet-5.6#low": [
+    0.8,
+    21.6
    ],
    "deepseek-v3.2": [
     17.1,
@@ -2904,6 +3228,10 @@
     -1.0,
     11.3
    ],
+   "claude-opus-5.6#low": [
+    5.5,
+    23.0
+   ],
    "claude-sonnet-5": [
     17.9,
     35.1
@@ -2911,6 +3239,10 @@
    "claude-sonnet-5-5": [
     5.0,
     21.3
+   ],
+   "claude-sonnet-5.6#low": [
+    7.2,
+    26.5
    ],
    "deepseek-v3.2": [
     23.8,
@@ -3210,6 +3542,10 @@
     1.8,
     17.6
    ],
+   "claude-opus-5.6#low": [
+    -4.1,
+    14.3
+   ],
    "claude-sonnet-5": [
     8.0,
     26.1
@@ -3217,6 +3553,10 @@
    "claude-sonnet-5-5": [
     -5.2,
     13.0
+   ],
+   "claude-sonnet-5.6#low": [
+    -3.0,
+    18.3
    ],
    "deepseek-v3.2": [
     13.3,
@@ -3348,6 +3688,10 @@
     0.6,
     19.5
    ],
+   "claude-opus-5.6#low": [
+    -5.0,
+    15.2
+   ],
    "claude-sonnet-5": [
     6.8,
     27.5
@@ -3355,6 +3699,10 @@
    "claude-sonnet-5-5": [
     -6.4,
     13.8
+   ],
+   "claude-sonnet-5.6#low": [
+    -3.5,
+    19.1
    ],
    "deepseek-v3.2": [
     12.0,
@@ -3580,6 +3928,10 @@
     -4.8,
     6.3
    ],
+   "claude-opus-5.6#low": [
+    1.7,
+    18.0
+   ],
    "claude-sonnet-5": [
     13.6,
     30.5
@@ -3587,6 +3939,10 @@
    "claude-sonnet-5-5": [
     0.8,
     16.5
+   ],
+   "claude-sonnet-5.6#low": [
+    3.2,
+    21.9
    ],
    "deepseek-v3.2": [
     19.7,
@@ -3738,9 +4094,17 @@
     -2.3,
     13.3
    ],
+   "claude-opus-5.6#low": [
+    -7.9,
+    10.2
+   ],
    "claude-sonnet-5": [
     3.9,
     22.6
+   ],
+   "claude-sonnet-5.6#low": [
+    -6.5,
+    13.9
    ],
    "deepseek-v3.2": [
     9.7,
@@ -3864,6 +4228,10 @@
     6.2,
     21.1
    ],
+   "claude-opus-5.6#low": [
+    0.1,
+    18.1
+   ],
    "claude-sonnet-5": [
     12.4,
     30.0
@@ -3871,6 +4239,10 @@
    "claude-sonnet-5-5": [
     -0.7,
     15.6
+   ],
+   "claude-sonnet-5.6#low": [
+    1.9,
+    21.5
    ],
    "deepseek-v3.2": [
     18.1,
@@ -4021,6 +4393,10 @@
    "claude-sonnet-5": [
     1.3,
     18.8
+   ],
+   "claude-sonnet-5.6#low": [
+    -8.9,
+    10.1
    ],
    "deepseek-v3.2": [
     7.2,
@@ -4440,6 +4816,10 @@
     5.6,
     21.2
    ],
+   "claude-opus-5.6#low": [
+    -0.9,
+    17.8
+   ],
    "claude-sonnet-5": [
     11.4,
     29.9
@@ -4447,6 +4827,10 @@
    "claude-sonnet-5-5": [
     -1.8,
     16.6
+   ],
+   "claude-sonnet-5.6#low": [
+    1.1,
+    21.2
    ],
    "deepseek-v3.2": [
     17.3,
@@ -4590,6 +4974,10 @@
     -2.3,
     15.0
    ],
+   "claude-opus-5.6#low": [
+    -7.4,
+    11.5
+   ],
    "claude-sonnet-5": [
     4.5,
     23.9
@@ -4597,6 +4985,10 @@
    "claude-sonnet-5-5": [
     -8.7,
     9.9
+   ],
+   "claude-sonnet-5.6#low": [
+    -6.3,
+    15.1
    ],
    "deepseek-v3.2": [
     10.3,
@@ -4736,6 +5128,10 @@
     -4.4,
     7.6
    ],
+   "claude-opus-5.6#low": [
+    2.7,
+    19.7
+   ],
    "claude-sonnet-5": [
     14.7,
     32.2
@@ -4743,6 +5139,10 @@
    "claude-sonnet-5-5": [
     1.1,
     18.3
+   ],
+   "claude-sonnet-5.6#low": [
+    3.6,
+    23.4
    ],
    "deepseek-v3.2": [
     20.4,
@@ -4922,6 +5322,10 @@
     -0.7,
     10.4
    ],
+   "claude-opus-5.6#low": [
+    6.1,
+    22.0
+   ],
    "claude-sonnet-5": [
     17.7,
     34.0
@@ -4929,6 +5333,10 @@
    "claude-sonnet-5-5": [
     5.0,
     20.1
+   ],
+   "claude-sonnet-5.6#low": [
+    7.4,
+    26.0
    ],
    "deepseek-v3.2": [
     24.1,
@@ -5096,9 +5504,17 @@
     -3.9,
     14.4
    ],
+   "claude-opus-5.6#low": [
+    -9.3,
+    10.7
+   ],
    "claude-sonnet-5": [
     2.8,
     23.2
+   ],
+   "claude-sonnet-5.6#low": [
+    -7.6,
+    14.6
    ],
    "deepseek-v3.2": [
     8.2,
@@ -5204,21 +5620,21 @@
  },
  "inversiones": {
   "iguales": [
-   111,
+   122,
    0
   ],
   "prision": [
-   123,
+   141,
    0
   ],
   "ruptura": [
-   179,
+   182,
    16
   ],
   "silencio": [
-   83,
+   92,
    0
   ]
  },
- "solapesEntreGrupos": 317
+ "solapesEntreGrupos": 367
 }

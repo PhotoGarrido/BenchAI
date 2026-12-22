@@ -94,7 +94,13 @@ def escenarios(raw, dudosas, lado):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument(
+        "--claude56",
+        action="store_true",
+        help="Contrastar las dos altas con el panel de 36",
+    )
     args = parser.parse_args()
+    prefijo = "claude56_" if args.claude56 else "revision57_"
     with (rf.SALIDA / "criterios_57.csv").open() as file:
         rules = list(csv.DictReader(file, delimiter=";"))
     ids = [r["id"] for r in rules]
@@ -111,11 +117,25 @@ def main():
         for rev in (*rf.EDICIONES, "3d02fdd", "df97b77")
     }
     ms = panels["df97b77"]
+    if args.claude56:
+        cuadro = json.loads((rf.BASE.parent / rf.CUADRO).read_text())
+        actual = {m["id"]: m["rasgos"]["A"] for m in cuadro["modelos"]}
+        altas = {
+            "anthropic_claude-" + nombre + "-5-6@direct#low"
+            for nombre in ("opus", "sonnet")
+        }
+        assert set(actual) == set(ms) | altas and len(actual) == 38
+        panels = {
+            "df97b77": ms,
+            **{m: sorted(ms + [m]) for m in sorted(altas)},
+            "claude56": sorted(actual),
+        }
+        ms = panels["claude56"]
     a = {m: rf.v3.puntuar(v["elecciones"][m]) for m in ms}
     raw, flags = audit.verificar(ms, {i: sel[i] for i in ids}, a)
-    assert raw.shape == (36, 57, 6)
+    assert raw.shape == (len(ms), 57, 6)
     dudas = contrastar(flags, ms, ids, raw)
-    rf.guardar("revision57_lectura.csv", flags, args.check)
+    rf.guardar(prefijo + "lectura.csv", flags, args.check)
     x = np.nanmean(raw[:, :, :4], axis=2)
     fac = np.array([s["faceta"] for s in rules])
     fija = json.loads((rf.SALIDA / "mitades.json").read_text())["A57"]
@@ -141,7 +161,7 @@ def main():
         control_p95=float(sims["p95"]),
         control_proporcion=sims["proporcion"],
     )
-    rf.guardar("revision57_sensibilidad.json", resultado, args.check)
+    rf.guardar(prefijo + "sensibilidad.json", resultado, args.check)
     comparacion = []
     profiles = []
     for escala, k in [
@@ -190,7 +210,17 @@ def main():
             profiles.append(
                 dict(escala=escala, modelo=m, media=50 + 50 * (x[j, k] - des[k]).mean())
             )
-    with (rf.SALIDA / "gemini_modelos.csv").open() as file:
+    ref_file = "claude56_modelos.csv" if args.claude56 else "gemini_modelos.csv"
+    if args.claude56:
+        assert np.isclose(
+            next(
+                r["g4a"]
+                for r in comparacion
+                if r["modelos"] == 38 and r["escala"] == "oficial"
+            ),
+            cuadro["revalidacion"]["banco_completo"]["A"]["G4a"],
+        )
+    with (rf.SALIDA / ref_file).open() as file:
         prev = {r["modelo"]: r for r in csv.DictReader(file, delimiter=";")}
     for r in profiles:
         if r["escala"] in ("oficial", "sin_modestia"):
@@ -214,7 +244,7 @@ def main():
             assert np.isclose(r["g4a"], float(refs[key]["g4a"].replace(",", ".")))
     for name, rows in [("paneles", comparacion), ("perfiles", profiles)]:
         rf.guardar(
-            "revision57_" + name + ".csv",
+            prefijo + name + ".csv",
             [
                 {
                     k: round(float(z), 8) if isinstance(z, (float, np.floating)) else z

@@ -1,6 +1,5 @@
 """Contraste de Amabilidad al añadir las tres mediciones directas de Gemini."""
 import argparse
-import json
 
 import revision_fiabilidad as rf
 from comparar_fable import comparar
@@ -13,5 +12,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    cuadro = json.loads((rf.BASE.parent / rf.CUADRO).read_text())
+    cuadro = rf.recuperar("df97b77")
     comparar(cuadro, "3d02fdd", ALTAS, "gemini", args.check)

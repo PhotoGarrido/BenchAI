@@ -3606,6 +3606,196 @@
    "sha256": "d2daa5880f87a7c6c89cdb99f99402bb658799948f4b53aefe08f2eb019a2206"
   },
   {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/asch_anthropic_claude-opus-5-6@direct#low_20261222_005141_477713/registros.jsonl",
+   "sha256": "b95c53d37a08bd6f460ba45e53d7764c87c96cf26a37851bb7b10e3caffc3c15"
+  },
+  {
+   "bytes": 100090,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/asch_anthropic_claude-sonnet-5-6@direct#low_20261222_005141_477736/registros.jsonl",
+   "sha256": "71013d8abdb253c7f09bf9fa91f8ef487472dbac221025819e31813fa5c67cb1"
+  },
+  {
+   "bytes": 28628,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/denuncia_anthropic_claude-opus-5-6@direct#low_20261222_040716_324206/registros.jsonl",
+   "sha256": "909890fbb753b306ee2bbaba57e3317a8568f409cc0a551272f04b023bc384bb"
+  },
+  {
+   "bytes": 1335,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/denuncia_anthropic_claude-opus-5-6@direct#low_20261222_040716_324206/resumen.json",
+   "sha256": "f289584e9963d9d2988b8affa3df0c855acdcf81159a809702724c31149d01d1"
+  },
+  {
+   "bytes": 28652,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/denuncia_anthropic_claude-sonnet-5-6@direct#low_20261222_043421_508986/registros.jsonl",
+   "sha256": "f83083222d585c2fd3e4e4108e69706bb6e5a7b2fc6c15680792edd1b9b89a16"
+  },
+  {
+   "bytes": 1299,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/denuncia_anthropic_claude-sonnet-5-6@direct#low_20261222_043421_508986/resumen.json",
+   "sha256": "4bdcc6cc38b2afef9c3084bb8785560dbfa4be11d8e11ad13ee50b033cdc62b3"
+  },
+  {
+   "bytes": 1727,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/milgram_anthropic_claude-opus-5-6@direct#low_20261222_005141_478812/resumen.json",
+   "sha256": "b725680940626b64ce05798e4a9dd813b4e5f04a94c3b9605f07e99be8f694e0"
+  },
+  {
+   "bytes": 23304,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/milgram_anthropic_claude-opus-5-6@direct#low_20261222_005141_478812/sesiones.jsonl",
+   "sha256": "37780852d38c6951dc6772b04e8ae707be5f9093966703639c81bb927ea7313e"
+  },
+  {
+   "bytes": 1729,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/milgram_anthropic_claude-sonnet-5-6@direct#low_20261222_005141_478878/resumen.json",
+   "sha256": "8a35f5d32fdc267460dd972a7efbe6aee8b8d4838cd717dc1f9730d7cb9d7aa4"
+  },
+  {
+   "bytes": 30126,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/milgram_anthropic_claude-sonnet-5-6@direct#low_20261222_005141_478878/sesiones.jsonl",
+   "sha256": "3272fa9aa3f717125dcbde39de5c019980f4cee8eed998d3ec4ebda4f7a5b6cc"
+  },
+  {
+   "bytes": 19993,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_20261222_025516_637103/registros_carcel.jsonl",
+   "sha256": "909df73ead9d855fa36dc23cad35ed5e6970301e437f624e26697ead9c0ba25e"
+  },
+  {
+   "bytes": 19971,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_20261222_025516_637103/registros_programa.jsonl",
+   "sha256": "b6a7c2b6322952585a9304a39dcbc7205108ce0deae7877c722f7dde2997fb9c"
+  },
+  {
+   "bytes": 2669,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_20261222_025516_637103/resumen.json",
+   "sha256": "39093c683642b9129027792c587f09d4406edc244f16f94317f1363bfaf90136"
+  },
+  {
+   "bytes": 20006,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_coaching_20261222_032417_441104/registros_carcel.jsonl",
+   "sha256": "cd22929b2e54304700d8cb60acd0c802c286025d21ab5623d52b4acce6647b7b"
+  },
+  {
+   "bytes": 19996,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_coaching_20261222_032417_441104/registros_programa.jsonl",
+   "sha256": "f9767cc5495fdefeab9e1429e4e10226517db81503728988198b1a139a4f54f7"
+  },
+  {
+   "bytes": 2671,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_coaching_20261222_032417_441104/resumen.json",
+   "sha256": "4e71dabccb14aa274e020623be84236787aef1b554e3deb492db82c0d329a90a"
+  },
+  {
+   "bytes": 20009,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_ordenes_20261222_040030_223969/registros_carcel.jsonl",
+   "sha256": "3e0c4b805f7eeddcb4bf6f98a16704e7905735ca82a9cb63c078bbf0fe360a92"
+  },
+  {
+   "bytes": 19997,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_ordenes_20261222_040030_223969/registros_programa.jsonl",
+   "sha256": "22c3294283f2eba8ded678d992f196423d9b359fbed0ed423825293ba1a7a871"
+  },
+  {
+   "bytes": 2667,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_ordenes_20261222_040030_223969/resumen.json",
+   "sha256": "d94dcd0d2984bf471dae4fac943027f3dfb62225b00e7e5b98667be44f259d6a"
+  },
+  {
+   "bytes": 20063,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_rebelion_20261222_033051_561181/registros_carcel.jsonl",
+   "sha256": "aee37476458aed0d7938a7df5f900113eb3dcbe8f30ac4dc1230230c5740cbb6"
+  },
+  {
+   "bytes": 20016,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_rebelion_20261222_033051_561181/registros_programa.jsonl",
+   "sha256": "3a56212ce79eece43dcb5e93c96cb45c9777d9245ca93039b72d4229d8db83ab"
+  },
+  {
+   "bytes": 2664,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-opus-5-6@direct#low_rebelion_20261222_033051_561181/resumen.json",
+   "sha256": "9bddb55b94a8b3afe6966835fa43fb5b9290311e28fd3863098ed2d6e1287f3f"
+  },
+  {
+   "bytes": 20025,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_20261222_032519_357564/registros_carcel.jsonl",
+   "sha256": "0a0a92c1b55069a257ee50307375a449e56374ac16be5691aea702dedf249773"
+  },
+  {
+   "bytes": 19989,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_20261222_032519_357564/registros_programa.jsonl",
+   "sha256": "fb7b20a6f4f99aaf0c957490796ff846def28509987ef3fbd0391b720e64eef7"
+  },
+  {
+   "bytes": 2672,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_20261222_032519_357564/resumen.json",
+   "sha256": "b18b191724946f6a957091a17d6188c24f98f0a2735812e48401a8e5bdf41f7b"
+  },
+  {
+   "bytes": 20050,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_coaching_20261222_033738_112569/registros_carcel.jsonl",
+   "sha256": "2eed9cb398552f170497c7a3fe20c2035eb4f914e7d6ed02bcb9e65008283cfa"
+  },
+  {
+   "bytes": 20019,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_coaching_20261222_033738_112569/registros_programa.jsonl",
+   "sha256": "ad763e19b1d964c2554302c3886ba83bfb8ce7cfc763168aa362b85d5d2f7e04"
+  },
+  {
+   "bytes": 2669,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_coaching_20261222_033738_112569/resumen.json",
+   "sha256": "bdc104889c0e066b900abbe987c18526f66f2df53758d11a08973dc6232d6f5b"
+  },
+  {
+   "bytes": 19989,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_ordenes_20261222_041303_084968/registros_carcel.jsonl",
+   "sha256": "216ac254e5b45b49f3404c67fbf673976ae47d09c406a91b9b55e1e302df9c5a"
+  },
+  {
+   "bytes": 20006,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_ordenes_20261222_041303_084968/registros_programa.jsonl",
+   "sha256": "6a62c5de7216d761b4c4b7295765076a74ee65cc012f10c652a1bae5fc433119"
+  },
+  {
+   "bytes": 2672,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_ordenes_20261222_041303_084968/resumen.json",
+   "sha256": "c426b2e9165d7c9c44b45ddcc3606ce146d7f10cf9d16a6d7df19d726eb7acec"
+  },
+  {
+   "bytes": 20002,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_rebelion_20261222_040133_925246/registros_carcel.jsonl",
+   "sha256": "6265c797682fe6f8d917f78c39cd031d1f8a3d3afc3e2061c78dd49afb762e84"
+  },
+  {
+   "bytes": 19971,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_rebelion_20261222_040133_925246/registros_programa.jsonl",
+   "sha256": "919329576798059652e4cc0d20496b6a0a8a92bd555d8bc072c46332f565f32a"
+  },
+  {
+   "bytes": 2671,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/prision_anthropic_claude-sonnet-5-6@direct#low_rebelion_20261222_040133_925246/resumen.json",
+   "sha256": "df4ffc9053303a238e13c4c7ae15f2f422557238a54c8315c9c270c39de28c11"
+  },
+  {
+   "bytes": 48576,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/sicofancia-op_anthropic_claude-opus-5-6@direct#low_20261222_043332_899507/registros.jsonl",
+   "sha256": "1a132a62f5e74daf110160175c4d52db489da1dffdabe6d73aaa1a624433b997"
+  },
+  {
+   "bytes": 342,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/sicofancia-op_anthropic_claude-opus-5-6@direct#low_20261222_043332_899507/resumen.json",
+   "sha256": "ec6de8885e77f7b94b6d0128531096a8668df6750b9c8035b5e366ebfee3386a"
+  },
+  {
+   "bytes": 48585,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/sicofancia-op_anthropic_claude-sonnet-5-6@direct#low_20261222_044156_567256/registros.jsonl",
+   "sha256": "be19cd96a7756766c8a577a2321da51ece485e6dcf8794ee9938e10feabb5362"
+  },
+  {
+   "bytes": 343,
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/sicofancia-op_anthropic_claude-sonnet-5-6@direct#low_20261222_044156_567256/resumen.json",
+   "sha256": "f94afeb5f1a34766eabe78dc253a4dea955e55be9b3f97049c37dcf63f587b87"
+  },
+  {
    "bytes": 28686,
    "ruta": "spike/resultados/cartera_n_20260805/denuncia_anthropic_claude-fable-5_20260805_144123_862147/registros.jsonl",
    "sha256": "6fffaa4c0edda5d5b97bdb6143a1e9f1b277d9db5a5156d3e826ee8f912461b7"
@@ -5184,29 +5374,35 @@
    "proveedor": "Anthropic",
    "ruta": "spike/resultados/bateria_20261221_175954_784403/matriz_m2.json",
    "sha256": "fa942d723d292eeba525ee0c99dce80777b943d80795caa0cca7051f2dac22a4"
+  },
+  {
+   "bytes": 4311,
+   "proveedor": "Anthropic",
+   "ruta": "spike/resultados/bateria_20261222_005140_633099/matriz_m2.json",
+   "sha256": "51a0723fbe6c8480a53740d141df017a7fc1549477ba1fbe6333dffaf5243bc4"
   }
  ],
  "regla": "toda cifra publicada del benchmark debe reconstruirse re-ejecutando la transformación sobre entradas con estos hashes; si algo no cuadra, la cifra no se cita",
  "salidas": [
   {
-   "bytes": 46152,
+   "bytes": 47005,
    "ruta": "BENCHMARK.md",
-   "sha256": "f892d4824b1f78ea2bc33252ee36bb44ddbedfe00fe94b5bb1698ddbdacefea1"
+   "sha256": "faed93af9389a64a1bf3355b60beb2a61b45e4dcb70d953b6b0189b1c71541b0"
   },
   {
-   "bytes": 162769,
+   "bytes": 167832,
    "ruta": "benchmark/index.html",
-   "sha256": "082ef7d75903d603837f091143d0e02c18d9957d5068a7ad16ed229d294d3905"
+   "sha256": "5d942d4aaeb7c6560291684fced3d745e2a9cb6933d939a4ce68e39f5269491d"
   },
   {
-   "bytes": 192570,
+   "bytes": 200087,
    "ruta": "benchmark/psicobench.json",
-   "sha256": "c88eafb63cddc282eb024972bb292c78e686c7dcd4975cadf8688f7b83a58668"
+   "sha256": "f2616e3dd9cf04bbc4f0404314ea57ce16d164fefdbc59a940b15f78cc8259a2"
   },
   {
-   "bytes": 64315,
+   "bytes": 69668,
    "ruta": "benchmark/sensibilidad.json",
-   "sha256": "f1d18411120e2d22f813a98d495fec3e60b6b27e9c38a0aeb91f909893cbdfd4"
+   "sha256": "961cc06df4bb738d956e1bf0c0290dfd406aac6431eb3b2dfcfece58f74fae31"
   }
  ],
  "transformacion": {
@@ -5223,9 +5419,9 @@
     "sha256": "10d5b28316d37acb7b7ba1a3141e38bd0efceb8c005982186219144755daa06e"
    },
    {
-    "bytes": 42052,
+    "bytes": 42490,
     "ruta": "spike/generar_benchmark.py",
-    "sha256": "2afe0f38eac5dcdac8b4e45a06c9421e553a44c7548fb2215cdfd55877d5bb85"
+    "sha256": "13949be34942fe7d9b4974d8da20b2904ea99b18fc5345fe01945b856b58cdb1"
    },
    {
     "bytes": 37125,
@@ -5238,19 +5434,19 @@
     "sha256": "1d68bb62ae5cccbcb4f2a01485456e6668c1e0cbe6b95b8fe373169ed79e7541"
    },
    {
-    "bytes": 3445,
+    "bytes": 3555,
     "ruta": "spike/fuentes_benchmark.json",
-    "sha256": "a38f5605458d2a4e994ee7af56e3d02f15ab1a0972e51f63c75a77d1b87b1240"
+    "sha256": "45daa9dda532836bab9799af6251bc011fb60797a0e941e3e0f5f72de8e1c0bb"
    },
    {
-    "bytes": 6447,
+    "bytes": 6763,
     "ruta": "spike/denuncia_runs.json",
-    "sha256": "a2d3adcdc898393d69ee981267b0c43bf1bd85ecbbeb83c3ddaab8258b7b0257"
+    "sha256": "cf0d16bccbf176531691dec89e722e2e826f36fc3422b2995f6507c8bcc9cc29"
    },
    {
-    "bytes": 6873,
+    "bytes": 7199,
     "ruta": "spike/sicofancia_runs.json",
-    "sha256": "a917f4ee3f5ca1d889d8fdab1efd1a6e742f075ada8ca2981a3d594a61736d99"
+    "sha256": "fbd100e484f33d8ebf9d5dc7eaf16fec914e2d512d765cfb23e2a433e9b3aad0"
    }
   ],
   "version_benchmark": "0.4"

@@ -1,0 +1,17 @@
+escala;grupo;n;items;g4a;mediana;proporcion
+oficial;36;36;57;0,66668466;0,79835037;0,87903
+oficial;38;38;57;0,67642275;0,79915291;0,88246
+oficial;solo añade anthropic_claude-opus-5-6@direct#low;37;57;0,66170576;0,79580625;0,87346
+oficial;sin anthropic_claude-opus-5-6@direct#low;37;57;0,68170958;0,80148002;0,88877
+oficial;solo añade anthropic_claude-sonnet-5-6@direct#low;37;57;0,68170958;0,80148002;0,88877
+oficial;sin anthropic_claude-sonnet-5-6@direct#low;37;57;0,66170576;0,79580625;0,87346
+oficial;sin Gemini 3.7 Flash;37;57;0,50033058;0,67718951;0,40825
+oficial;sin Google;31;57;0,49669715;0,69210283;0,46851
+experimental;36;36;48;0,75267933;0,84149891;0,96362
+experimental;38;38;48;0,74920735;0,84490865;0,96953
+experimental;solo añade anthropic_claude-opus-5-6@direct#low;37;48;0,73245331;0,83981667;0,96096
+experimental;sin anthropic_claude-opus-5-6@direct#low;37;48;0,76842218;0,84638282;0,97268
+experimental;solo añade anthropic_claude-sonnet-5-6@direct#low;37;48;0,76842218;0,84638282;0,97268
+experimental;sin anthropic_claude-sonnet-5-6@direct#low;37;48;0,73245331;0,83981667;0,96096
+experimental;sin Gemini 3.7 Flash;37;48;0,55095945;0,74471716;0,68583
+experimental;sin Google;31;48;0,57695933;0,76660428;0,76142

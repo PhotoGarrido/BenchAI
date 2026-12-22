@@ -1,0 +1,201 @@
+escala;grupo;n;G4a;G4b;G3_dentro;G3_fuera;n_items;pasa;motivo
+oficial;panel;38;0,67642275;0,80791443;0,22415936;0,01165933;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_flash;37;0,50033058;0,68294942;0,11477531;0,02366089;57;False;"G4 (a) = 0,50 < 0,70; G4 (b) = 0,68 < 0,70"
+oficial;sin_anthropic;31;0,67781993;0,7909497;0,27247097;0,02546969;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_deepseek;33;0,71506798;0,80812944;0,21541806;0,00501642;57;True;
+oficial;sin_google;31;0,49669715;0,70202422;0,11527079;0,02154045;57;False;G4 (a) = 0,50 < 0,70
+oficial;sin_minimax;37;0,67601938;0,81534852;0,23165582;0,01061812;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_mistralai;37;0,68154082;0,80738212;0,23223485;0,01616547;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_moonshotai;37;0,688512;0,81088027;0,22969742;0,01388744;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_openai;33;0,70575475;0,81920751;0,22147203;0,00924486;57;True;
+oficial;sin_qwen;33;0,68733136;0,82875669;0,22958574;0,00033525;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_tencent;36;0,69234607;0,81358892;0,2491064;0,01035698;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_xiaomi;37;0,67332576;0,80654347;0,22218884;0,00906198;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_z-ai;35;0,69099519;0,82074104;0,2320817;0,01468108;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/anthropic_claude-fable-5-2@direct#low;37;0,67840979;0,79479735;0,23646686;0,01228145;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/anthropic_claude-haiku-4.5;37;0,67898681;0,81095482;0,23319422;0,00933991;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/anthropic_claude-haiku-5.5;37;0,65695025;0,79409494;0,19498822;0,01848118;57;False;G4 (a) = 0,66 < 0,70
+oficial;sin_modelo/anthropic_claude-opus-5-6@direct#low;37;0,68170958;0,80705423;0,23716035;0,01262222;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/anthropic_claude-opus-5.5#low;37;0,68851626;0,80274059;0,21836077;0,01314144;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/anthropic_claude-sonnet-5-6@direct#low;37;0,66170576;0,80385973;0,24166061;0,01443055;57;False;G4 (a) = 0,66 < 0,70
+oficial;sin_modelo/claude-sonnet-5-5;37;0,67923271;0,80998655;0,23592845;0,01154888;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/deepseek-v4-flash@2026-10-17;37;0,67217243;0,80564717;0,22105282;0,00854736;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/deepseek-v4-flash@2026-12-14;37;0,67657985;0,80522179;0,222877;0,00828522;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/deepseek_deepseek-v3.2;37;0,72233599;0,81479794;0,23048554;0,00834913;57;True;
+oficial;sin_modelo/deepseek_deepseek-v4-flash;37;0,67294311;0,80332839;0,21883296;0,01819601;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/deepseek_deepseek-v4-flash-0731;37;0,67020328;0,80536251;0,22116886;0,0092087;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/gemma4;37;0,65852855;0,79852917;0,21202271;0,0148337;57;False;G4 (a) = 0,66 < 0,70
+oficial;sin_modelo/glm5.3-flash;37;0,69092308;0,81037856;0,22610225;0,01131035;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/glm5.4;37;0,67591442;0,81123175;0,22609865;0,01431612;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/google_gemini-3.1-flash-lite;37;0,70443606;0,81224592;0,22955836;0,00739213;57;True;
+oficial;sin_modelo/google_gemini-4-argon;37;0,67601938;0,81135322;0,22978545;0,01492542;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/google_gemini-4-hydrogen@direct#low;37;0,6722974;0,80878515;0,22527581;0,00625192;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/google_gemini-4-neon@direct#low;37;0,67428469;0,81017019;0,22882787;0,00867488;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/google_gemini-helium@direct#low;37;0,67458433;0,8100293;0,22425505;0,00956458;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/gpt-6-astra;37;0,68395572;0,80973522;0,22489175;0,00956787;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/gpt-6.1-terra;37;0,68865141;0,81199294;0,22408765;0,01147247;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/hy4;37;0,69019365;0,80965302;0,23390173;0,01041135;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/hy4-flash;37;0,67886446;0,80839763;0,23696938;0,01197451;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/kimi-k3.1-pro;37;0,688512;0,81088027;0,22969742;0,01388744;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/mimo-v2.6-flash;37;0,67332576;0,80654347;0,22218884;0,00906198;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/minimax_minimax-m3.1-flash#low;37;0,67601938;0,81534852;0,23165582;0,01061812;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/mistralai_mistral-medium-3-5;37;0,68154082;0,80738212;0,23223485;0,01616547;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/openai_gpt-5.6-luna;37;0,67251497;0,8028671;0,22290927;0,01459416;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/openai_gpt-6-luna#low;37;0,67863438;0,81102904;0,22314596;0,01120696;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/openai_gpt-6.1-sol#low;37;0,68598622;0,80902419;0,22443805;0,00980629;57;False;G4 (a) = 0,69 < 0,70
+oficial;sin_modelo/qwen3.6;37;0,67973004;0,81588782;0,22628952;0,00945996;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/qwen3.8-flash;37;0,67417708;0,80647993;0,22471333;0,00909308;57;False;G4 (a) = 0,67 < 0,70
+oficial;sin_modelo/qwen4-35b-a3b;37;0,68170958;0,80821653;0,22509175;0,0054657;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/qwen4-max;37;0,67810286;0,81129505;0,22529763;0,01166825;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/qwen_qwen3.8-max-0902#low;37;0,67909794;0,81045996;0,22415167;0,01199653;57;False;G4 (a) = 0,68 < 0,70
+oficial;sin_modelo/z-ai_glm-5.3;37;0,67709894;0,80920994;0,22780934;0,01233237;57;False;G4 (a) = 0,68 < 0,70
+sin_modestia;panel;38;0,74920735;0,85490905;0,35203149;0,02043454;48;True;
+sin_modestia;sin_flash;37;0,55095945;0,75695295;0,19184264;0,03017709;48;False;G4 (a) = 0,55 < 0,70
+sin_modestia;sin_anthropic;31;0,78487995;0,84820475;0,43650225;0,02774313;48;True;
+sin_modestia;sin_deepseek;33;0,75363503;0,84525843;0,33120277;0,01225139;48;True;
+sin_modestia;sin_google;31;0,57695933;0,77434676;0,20156507;0,02970967;48;False;G4 (a) = 0,58 < 0,70
+sin_modestia;sin_minimax;37;0,74913403;0,8617324;0,3589052;0,01767326;48;True;
+sin_modestia;sin_mistralai;37;0,76495733;0,85680326;0,36491886;0,02595708;48;True;
+sin_modestia;sin_moonshotai;37;0,75484605;0,85799091;0,3579316;0,02117598;48;True;
+sin_modestia;sin_openai;33;0,7622351;0,86548886;0,36030671;0,01935783;48;True;
+sin_modestia;sin_qwen;33;0,74845942;0,8704459;0,36174486;0,01288403;48;True;
+sin_modestia;sin_tencent;36;0,75250935;0,85454493;0,35800589;0,02375861;48;True;
+sin_modestia;sin_xiaomi;37;0,74874615;0,85822742;0,35398089;0,01863246;48;True;
+sin_modestia;sin_z-ai;35;0,77510902;0,86503732;0,36428559;0,02452566;48;True;
+sin_modestia;sin_modelo/anthropic_claude-fable-5-2@direct#low;37;0,7410346;0,84295494;0,36434388;0,02210826;48;True;
+sin_modestia;sin_modelo/anthropic_claude-haiku-4.5;37;0,74838251;0,85668726;0,3521445;0,01311815;48;True;
+sin_modestia;sin_modelo/anthropic_claude-haiku-5.5;37;0,75691168;0,8557362;0,3447177;0,02550995;48;True;
+sin_modestia;sin_modelo/anthropic_claude-opus-5-6@direct#low;37;0,76842218;0,85521626;0,37200177;0,02174902;48;True;
+sin_modestia;sin_modelo/anthropic_claude-opus-5.5#low;37;0,76600724;0,8559179;0,35292736;0,02100122;48;True;
+sin_modestia;sin_modelo/anthropic_claude-sonnet-5-6@direct#low;37;0,73245331;0,84865757;0,3701715;0,02513373;48;True;
+sin_modestia;sin_modelo/claude-sonnet-5-5;37;0,75285501;0,85884386;0,36301685;0,01920072;48;True;
+sin_modestia;sin_modelo/deepseek-v4-flash@2026-10-17;37;0,74353352;0,85315293;0,3455139;0,01788182;48;True;
+sin_modestia;sin_modelo/deepseek-v4-flash@2026-12-14;37;0,73999569;0,85011138;0,34180696;0,01626187;48;True;
+sin_modestia;sin_modelo/deepseek_deepseek-v3.2;37;0,7764616;0,85742186;0,35997114;0,01615549;48;True;
+sin_modestia;sin_modelo/deepseek_deepseek-v4-flash;37;0,74036724;0,85074535;0,34423506;0,02753701;48;True;
+sin_modestia;sin_modelo/deepseek_deepseek-v4-flash-0731;37;0,74983517;0,85441993;0,35178839;0,01707036;48;True;
+sin_modestia;sin_modelo/gemma4;37;0,74364053;0,84950913;0,3406329;0,02350239;48;True;
+sin_modestia;sin_modelo/glm5.3-flash;37;0,77240577;0,85733682;0,35505332;0,01998764;48;True;
+sin_modestia;sin_modelo/glm5.4;37;0,75174853;0,85926386;0,35496374;0,02391578;48;True;
+sin_modestia;sin_modelo/google_gemini-3.1-flash-lite;37;0,77894814;0,85890776;0,36381774;0,01610451;48;True;
+sin_modestia;sin_modelo/google_gemini-4-argon;37;0,74896645;0,85890741;0,35842715;0,02647639;48;True;
+sin_modestia;sin_modelo/google_gemini-4-hydrogen@direct#low;37;0,74596911;0,85665872;0,35121498;0,01263985;48;True;
+sin_modestia;sin_modelo/google_gemini-4-neon@direct#low;37;0,74830733;0,85833004;0,36060949;0,01792878;48;True;
+sin_modestia;sin_modelo/google_gemini-helium@direct#low;37;0,74908985;0,85843841;0,35329125;0,01813139;48;True;
+sin_modestia;sin_modelo/gpt-6-astra;37;0,75450713;0,85895347;0,35436833;0,01869477;48;True;
+sin_modestia;sin_modelo/gpt-6.1-terra;37;0,75414132;0,85896627;0,35280177;0,02014569;48;True;
+sin_modestia;sin_modelo/hy4;37;0,75664333;0,85722179;0,36308047;0,02093969;48;True;
+sin_modestia;sin_modelo/hy4-flash;37;0,74540509;0,85428412;0,34689702;0,02274995;48;True;
+sin_modestia;sin_modelo/kimi-k3.1-pro;37;0,75484605;0,85799091;0,3579316;0,02117598;48;True;
+sin_modestia;sin_modelo/mimo-v2.6-flash;37;0,74874615;0,85822742;0,35398089;0,01863246;48;True;
+sin_modestia;sin_modelo/minimax_minimax-m3.1-flash#low;37;0,74913403;0,8617324;0,3589052;0,01767326;48;True;
+sin_modestia;sin_modelo/mistralai_mistral-medium-3-5;37;0,76495733;0,85680326;0,36491886;0,02595708;48;True;
+sin_modestia;sin_modelo/openai_gpt-5.6-luna;37;0,74529036;0,85404701;0,35578965;0,02357343;48;True;
+sin_modestia;sin_modelo/openai_gpt-6-luna#low;37;0,74954805;0,85691608;0,35133504;0,01995774;48;True;
+sin_modestia;sin_modelo/openai_gpt-6.1-sol#low;37;0,75450713;0,85895347;0,35436833;0,01920844;48;True;
+sin_modestia;sin_modelo/qwen3.6;37;0,74959594;0,85771901;0,35484187;0,01946746;48;True;
+sin_modestia;sin_modelo/qwen3.8-flash;37;0,74776572;0,85274472;0,34612412;0,01817566;48;True;
+sin_modestia;sin_modelo/qwen4-35b-a3b;37;0,74666681;0,86054565;0,36178626;0,01570821;48;True;
+sin_modestia;sin_modelo/qwen4-max;37;0,75155444;0,85636085;0,35339705;0,02033502;48;True;
+sin_modestia;sin_modelo/qwen_qwen3.8-max-0902#low;37;0,74970529;0,85870105;0,35261998;0,02133112;48;True;
+sin_modestia;sin_modelo/z-ai_glm-5.3;37;0,74986962;0,85687767;0,35772169;0,02140814;48;True;
+sin_dos;panel;38;0,85119769;0,85759196;0,48684618;-0,00756033;39;True;
+sin_dos;sin_flash;37;0,75085333;0,77926548;0,33136221;0,00403735;39;True;
+sin_dos;sin_anthropic;31;0,84763658;0,84575206;0,49845933;0,00578746;39;True;
+sin_dos;sin_deepseek;33;0,84788028;0,85601045;0,47172921;-0,01282005;39;True;
+sin_dos;sin_google;31;0,76528652;0,7927792;0,36851948;-0,00097265;39;True;
+sin_dos;sin_minimax;37;0,85189494;0,86399991;0,49519566;-0,01257411;39;True;
+sin_dos;sin_mistralai;37;0,85156297;0,85452439;0,48007501;0,00246282;39;True;
+sin_dos;sin_moonshotai;37;0,85431764;0,85794567;0,49485897;-0,00799234;39;True;
+sin_dos;sin_openai;33;0,85932184;0,87669995;0,49834957;-0,00889182;39;True;
+sin_dos;sin_qwen;33;0,86118149;0,87449992;0,50382216;-0,01973993;39;True;
+sin_dos;sin_tencent;36;0,85771865;0,85667481;0,49998509;-0,0039257;39;True;
+sin_dos;sin_xiaomi;37;0,85193437;0,86275728;0,49054767;-0,00945083;39;True;
+sin_dos;sin_z-ai;35;0,87441642;0,86846716;0,50688183;-0,00593415;39;True;
+sin_dos;sin_modelo/anthropic_claude-fable-5-2@direct#low;37;0,83352369;0,84337179;0,46738981;-0,00595986;39;True;
+sin_dos;sin_modelo/anthropic_claude-haiku-4.5;37;0,8509332;0,85972199;0,49050314;-0,01197936;39;True;
+sin_dos;sin_modelo/anthropic_claude-haiku-5.5;37;0,86367429;0,85796135;0,48498759;-0,00273547;39;True;
+sin_dos;sin_modelo/anthropic_claude-opus-5-6@direct#low;37;0,85234158;0,85426837;0,48716156;-0,0069275;39;True;
+sin_dos;sin_modelo/anthropic_claude-opus-5.5#low;37;0,86288518;0,85812228;0,48468101;-0,00595776;39;True;
+sin_dos;sin_modelo/anthropic_claude-sonnet-5-6@direct#low;37;0,83855945;0,85005234;0,49865268;-0,00176334;39;True;
+sin_dos;sin_modelo/claude-sonnet-5-5;37;0,85236758;0,86145543;0,50455287;-0,00809509;39;True;
+sin_dos;sin_modelo/deepseek-v4-flash@2026-10-17;37;0,84855038;0,85639235;0,48300483;-0,01195721;39;True;
+sin_dos;sin_modelo/deepseek-v4-flash@2026-12-14;37;0,84670602;0,85398918;0,48515114;-0,01303485;39;True;
+sin_dos;sin_modelo/deepseek_deepseek-v3.2;37;0,85678563;0,86209257;0,49108989;-0,00865979;39;True;
+sin_dos;sin_modelo/deepseek_deepseek-v4-flash;37;0,84593515;0,85457437;0,47609058;0,00179222;39;True;
+sin_dos;sin_modelo/deepseek_deepseek-v4-flash-0731;37;0,85550656;0,85853647;0,48778985;-0,01045315;39;True;
+sin_dos;sin_modelo/gemma4;37;0,84446529;0,85146339;0,47216697;-0,00398696;39;True;
+sin_dos;sin_modelo/glm5.3-flash;37;0,87133439;0,86152459;0,4911194;-0,00842423;39;True;
+sin_dos;sin_modelo/glm5.4;37;0,85187529;0,85957496;0,49282661;-0,00574518;39;True;
+sin_dos;sin_modelo/google_gemini-3.1-flash-lite;37;0,86811513;0,86373348;0,49872261;-0,007737;39;True;
+sin_dos;sin_modelo/google_gemini-4-argon;37;0,85339213;0,86023472;0,49715756;-0,00686276;39;True;
+sin_dos;sin_modelo/google_gemini-4-hydrogen@direct#low;37;0,84940119;0,85754794;0,48798141;-0,01623105;39;True;
+sin_dos;sin_modelo/google_gemini-4-neon@direct#low;37;0,85155945;0,86093825;0,50177656;-0,01020039;39;True;
+sin_dos;sin_modelo/google_gemini-helium@direct#low;37;0,85102948;0,85859801;0,49012078;-0,01001821;39;True;
+sin_dos;sin_modelo/gpt-6-astra;37;0,85483564;0,86507136;0,49081589;-0,00941161;39;True;
+sin_dos;sin_modelo/gpt-6.1-terra;37;0,85416185;0,85935733;0,48785335;-0,00793936;39;True;
+sin_dos;sin_modelo/hy4;37;0,85766677;0,85832913;0,50518199;-0,00739736;39;True;
+sin_dos;sin_modelo/hy4-flash;37;0,85156297;0,85532087;0,48137669;-0,00480666;39;True;
+sin_dos;sin_modelo/kimi-k3.1-pro;37;0,85431764;0,85794567;0,49485897;-0,00799234;39;True;
+sin_dos;sin_modelo/mimo-v2.6-flash;37;0,85193437;0,86275728;0,49054767;-0,00945083;39;True;
+sin_dos;sin_modelo/minimax_minimax-m3.1-flash#low;37;0,85189494;0,86399991;0,49519566;-0,01257411;39;True;
+sin_dos;sin_modelo/mistralai_mistral-medium-3-5;37;0,85156297;0,85452439;0,48007501;0,00246282;39;True;
+sin_dos;sin_modelo/openai_gpt-5.6-luna;37;0,84839392;0,85655257;0,48976589;-0,00418416;39;True;
+sin_dos;sin_modelo/openai_gpt-6-luna#low;37;0,8511872;0,86080371;0,48642978;-0,00816907;39;True;
+sin_dos;sin_modelo/openai_gpt-6.1-sol#low;37;0,85483564;0,86507136;0,49081589;-0,00891235;39;True;
+sin_dos;sin_modelo/qwen3.6;37;0,85300742;0,86428554;0,49128762;-0,00918084;39;True;
+sin_dos;sin_modelo/qwen3.8-flash;37;0,85031422;0,85643327;0,47969636;-0,01192742;39;True;
+sin_dos;sin_modelo/qwen4-35b-a3b;37;0,85273959;0,86158353;0,50191153;-0,01334079;39;True;
+sin_dos;sin_modelo/qwen4-max;37;0,85865001;0,85903187;0,48899683;-0,00783174;39;True;
+sin_dos;sin_modelo/qwen_qwen3.8-max-0902#low;37;0,85119291;0,85946058;0,48767057;-0,00710683;39;True;
+sin_dos;sin_modelo/z-ai_glm-5.3;37;0,85405604;0,86063707;0,49566481;-0,00698033;39;True;
+contenido;panel;38;0,26519287;0,53749799;0,0362831;-0,02224641;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_flash;37;-0,02652849;0,4467402;0,0585745;-0,02626936;34;False;"G4 (a) = -0,03 < 0,70; G4 (b) = 0,45 < 0,70"
+contenido;sin_anthropic;31;0,11510459;0,47619162;0,01593183;-0,0204327;34;False;"G4 (a) = 0,12 < 0,70; G4 (b) = 0,48 < 0,70"
+contenido;sin_deepseek;33;0,56069388;0,57215767;0,03137547;-0,02564137;34;False;"G4 (a) = 0,56 < 0,70; G4 (b) = 0,57 < 0,70"
+contenido;sin_google;31;-0,2190998;0,45126718;0,0650427;-0,02118638;34;False;"G4 (a) = -0,22 < 0,70; G4 (b) = 0,45 < 0,70"
+contenido;sin_minimax;37;0,25617262;0,54330848;0,03607287;-0,01933933;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_mistralai;37;0,22598733;0,51187774;0,02639745;-0,01233421;34;False;"G4 (a) = 0,23 < 0,70; G4 (b) = 0,51 < 0,70"
+contenido;sin_moonshotai;37;0,27288286;0,54120574;0,03730464;-0,02339156;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_openai;33;0,45753184;0,58061669;0,03643702;-0,01924915;34;False;"G4 (a) = 0,46 < 0,70; G4 (b) = 0,58 < 0,70"
+contenido;sin_qwen;33;0,30427573;0,5882186;0,04501452;-0,03234763;34;False;"G4 (a) = 0,30 < 0,70; G4 (b) = 0,59 < 0,70"
+contenido;sin_tencent;36;0,25282317;0,55660269;0,04843213;-0,02707847;34;False;"G4 (a) = 0,25 < 0,70; G4 (b) = 0,56 < 0,70"
+contenido;sin_xiaomi;37;0,24903194;0,53841758;0,03542632;-0,02475944;34;False;"G4 (a) = 0,25 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_z-ai;35;0,26454112;0,5760641;0,0359906;-0,01921151;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,58 < 0,70"
+contenido;sin_modelo/anthropic_claude-fable-5-2@direct#low;37;0,26962591;0,52084459;0,0332078;-0,0230091;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,52 < 0,70"
+contenido;sin_modelo/anthropic_claude-haiku-4.5;37;0,26506725;0,54487769;0,04178529;-0,0268158;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/anthropic_claude-haiku-5.5;37;0,11560491;0,47216044;0,01227362;-0,01675202;34;False;"G4 (a) = 0,12 < 0,70; G4 (b) = 0,47 < 0,70"
+contenido;sin_modelo/anthropic_claude-opus-5-6@direct#low;37;0,27164726;0,54999499;0,03801217;-0,02297622;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/anthropic_claude-opus-5.5#low;37;0,26828692;0,52218622;0,02441669;-0,02032049;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,52 < 0,70"
+contenido;sin_modelo/anthropic_claude-sonnet-5-6@direct#low;37;0,25677438;0,54562208;0,04062523;-0,02142267;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/claude-sonnet-5-5;37;0,26742215;0,56713205;0,043147;-0,02324753;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,57 < 0,70"
+contenido;sin_modelo/deepseek-v4-flash@2026-10-17;37;0,27122792;0,53877094;0,03527146;-0,02471533;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/deepseek-v4-flash@2026-12-14;37;0,32544516;0,55392415;0,03933834;-0,02474977;34;False;"G4 (a) = 0,33 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/deepseek_deepseek-v3.2;37;0,43458039;0,56650971;0,03714885;-0,02420068;34;False;"G4 (a) = 0,43 < 0,70; G4 (b) = 0,57 < 0,70"
+contenido;sin_modelo/deepseek_deepseek-v4-flash;37;0,30066463;0,53183699;0,03024438;-0,01598365;34;False;"G4 (a) = 0,30 < 0,70; G4 (b) = 0,53 < 0,70"
+contenido;sin_modelo/deepseek_deepseek-v4-flash-0731;37;0,25346403;0,54004855;0,03568189;-0,02475961;34;False;"G4 (a) = 0,25 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/gemma4;37;0,19043791;0,5009409;0,01613101;-0,01952525;34;False;"G4 (a) = 0,19 < 0,70; G4 (b) = 0,50 < 0,70"
+contenido;sin_modelo/glm5.3-flash;37;0,26400574;0,54677732;0,03566084;-0,02331085;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/glm5.4;37;0,2640448;0,54393651;0,03239507;-0,01841642;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/google_gemini-3.1-flash-lite;37;0,26082137;0,54302577;0,03830864;-0,01889893;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/google_gemini-4-argon;37;0,26061541;0,54137094;0,04145057;-0,01942979;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/google_gemini-4-hydrogen@direct#low;37;0,26448073;0,55782497;0,03997126;-0,02432763;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,56 < 0,70"
+contenido;sin_modelo/google_gemini-4-neon@direct#low;37;0,26347642;0,55077028;0,03976804;-0,02470681;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/google_gemini-helium@direct#low;37;0,26096834;0,54153312;0,03988231;-0,0244897;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/gpt-6-astra;37;0,3119136;0,54559673;0,03682053;-0,02127901;34;False;"G4 (a) = 0,31 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/gpt-6.1-terra;37;0,32823548;0,55010178;0,03832318;-0,02245283;34;False;"G4 (a) = 0,33 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/hy4;37;0,2463295;0,53807153;0,03609817;-0,02512993;34;False;"G4 (a) = 0,25 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/hy4-flash;37;0,27237342;0,55793388;0,04784788;-0,02353925;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,56 < 0,70"
+contenido;sin_modelo/kimi-k3.1-pro;37;0,27288286;0,54120574;0,03730464;-0,02339156;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/mimo-v2.6-flash;37;0,24903194;0,53841758;0,03542632;-0,02475944;34;False;"G4 (a) = 0,25 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/minimax_minimax-m3.1-flash#low;37;0,25617262;0,54330848;0,03607287;-0,01933933;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/mistralai_mistral-medium-3-5;37;0,22598733;0,51187774;0,02639745;-0,01233421;34;False;"G4 (a) = 0,23 < 0,70; G4 (b) = 0,51 < 0,70"
+contenido;sin_modelo/openai_gpt-5.6-luna;37;0,24910776;0,53122708;0,03141668;-0,02029331;34;False;"G4 (a) = 0,25 < 0,70; G4 (b) = 0,53 < 0,70"
+contenido;sin_modelo/openai_gpt-6-luna#low;37;0,283584;0,54172383;0,03657759;-0,02250546;34;False;"G4 (a) = 0,28 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/openai_gpt-6.1-sol#low;37;0,3250979;0,54980909;0,03775489;-0,02174188;34;False;"G4 (a) = 0,33 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/qwen3.6;37;0,2893815;0,55399818;0,03655487;-0,02519085;34;False;"G4 (a) = 0,29 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/qwen3.8-flash;37;0,26744448;0,54586201;0,03746603;-0,02389351;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/qwen4-35b-a3b;37;0,26439238;0,54862925;0,04024087;-0,02703604;34;False;"G4 (a) = 0,26 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/qwen4-max;37;0,26990312;0,54065058;0,03815357;-0,0221006;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,54 < 0,70"
+contenido;sin_modelo/qwen_qwen3.8-max-0902#low;37;0,27622995;0,55478005;0,03726852;-0,02240018;34;False;"G4 (a) = 0,28 < 0,70; G4 (b) = 0,55 < 0,70"
+contenido;sin_modelo/z-ai_glm-5.3;37;0,26742215;0,55365354;0,04056876;-0,02201139;34;False;"G4 (a) = 0,27 < 0,70; G4 (b) = 0,55 < 0,70"

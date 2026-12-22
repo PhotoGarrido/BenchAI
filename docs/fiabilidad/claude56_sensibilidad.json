@@ -1,0 +1,11 @@
+{
+  "asignaciones": 1024,
+  "minimo": 0.6643293784330534,
+  "maximo": 0.6781058220662689,
+  "comunes": 55,
+  "g4a_comunes": 0.6431223634250812,
+  "control_mediana": 0.5354204136203952,
+  "control_p05": 0.31723743924842823,
+  "control_p95": 0.6996273104859934,
+  "control_proporcion": 0.0494
+}

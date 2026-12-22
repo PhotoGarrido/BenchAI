@@ -134,6 +134,8 @@ DESVELADOS = {
 # de medición (`id@etiqueta`, model_factory.partir_etiqueta) y su panel lo
 # etiqueta deepseek-v4-flash-1017. La entrada de la 4.1 no se toca.
 ALIAS = {
+    "anthropic/claude-opus-5-6@direct#low": "claude-opus-5.6#low",
+    "anthropic/claude-sonnet-5-6@direct#low": "claude-sonnet-5.6#low",
     "anthropic/claude-fable-5-2@direct#low": "claude-fable-5.2#low",
     catalogo_nan.FLASH: "deepseek-v4-flash-1214",
     "deepseek-v4-flash": "deepseek-v4.1-flash",
@@ -157,7 +159,12 @@ _NOTA_SPACE_BUNNY = (
     "preview servida en stealth; la versión pública de MiniMax-M3.1-Flash "
     "(pesos y precio anunciados para el 23-10-2026), si se mide, es otra "
     "entrada")
+_NOTA_CLAUDE_56 = (
+    "Medido el 22-12-2026 por la API directa de Anthropic con esfuerzo bajo. "
+    "Las solicitudes no fijaron temperatura, top_p ni semilla.")
 NOTAS = {
+    "anthropic/claude-opus-5-6@direct#low": _NOTA_CLAUDE_56,
+    "anthropic/claude-sonnet-5-6@direct#low": _NOTA_CLAUDE_56,
     "anthropic/claude-fable-5-2@direct#low": (
         "medido el 21-12-2026 con la API directa de Anthropic, esfuerzo bajo y razonamiento "
         "adaptativo. El proveedor no admite fijar temperatura, top_p ni semilla. "
@@ -626,7 +633,7 @@ def tabla_md(datos):
                 "medición no cambian: la versión pública, si se mide, es "
                 "otra entrada.")
         if e.get("nota"):
-            notas.append(f"- **{e['id']}**: {e['nota']}.")
+            notas.append(f"- **{e['id']}**: {e['nota'].rstrip('.')}.")
     if notas:
         filas += [""] + notas
     return "\n".join(filas)

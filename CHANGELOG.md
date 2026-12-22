@@ -1,5 +1,10 @@
 # Changelog
 
+## Opus 5.6 y Sonnet 5.6 · 22-12-2026
+
+- SocialBench llega a 55 mediciones y Personalidad a 38 modelos. Las fichas de los dos Claude enlazan ambos estudios.
+- [Amabilidad](docs/fiabilidad/CLAUDE56.md) sigue en revisión. La variante de 39 situaciones supera los controles al retirar cualquier modelo o laboratorio por separado. Las escalas experimentales quedan fuera del cuadro oficial.
+
 ## Gemini Hydrogen, Helium y Neon · 21-12-2026
 
 - Personalidad incorpora tres perfiles completos por la API de Gemini. El panel reúne 36 modelos y 11 laboratorios. Las fichas muestran los seis rasgos y dejan pendiente la medición social.

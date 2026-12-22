@@ -36,6 +36,17 @@
      "distancia_completos": 50.0,
      "n": 57
     },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 54,
+     "completos": 57,
+     "conducta": 28.947368,
+     "deseable": 64.035088,
+     "diferencia": -35.087719,
+     "distancia": 35.087719,
+     "distancia_acuerdo": 34.259259,
+     "distancia_completos": 35.087719,
+     "n": 57
+    },
     "anthropic_claude-opus-5.5#low": {
      "acuerdo": 51,
      "completos": 57,
@@ -45,6 +56,17 @@
      "distancia": 34.210526,
      "distancia_acuerdo": 32.352941,
      "distancia_completos": 34.210526,
+     "n": 57
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 53,
+     "completos": 57,
+     "conducta": 31.578947,
+     "deseable": 84.210526,
+     "diferencia": -52.631579,
+     "distancia": 52.631579,
+     "distancia_acuerdo": 52.830189,
+     "distancia_completos": 52.631579,
      "n": 57
     },
     "claude-sonnet-5-5": {
@@ -400,44 +422,46 @@
      "n": 57
     }
    },
-   "repeticion": 0.918653,
+   "repeticion": 0.920102,
    "sin_modelo": {
-    "anthropic_claude-fable-5-2@direct#low": 0.910705,
-    "anthropic_claude-haiku-4.5": 0.922912,
-    "anthropic_claude-haiku-5.5": 0.910353,
-    "anthropic_claude-opus-5.5#low": 0.922927,
-    "claude-sonnet-5-5": 0.931662,
-    "deepseek-v4-flash@2026-10-17": 0.918121,
-    "deepseek-v4-flash@2026-12-14": 0.916553,
-    "deepseek_deepseek-v3.2": 0.918048,
-    "deepseek_deepseek-v4-flash": 0.916128,
-    "deepseek_deepseek-v4-flash-0731": 0.917526,
-    "gemma4": 0.91411,
-    "glm5.3-flash": 0.918887,
-    "glm5.4": 0.918336,
-    "google_gemini-3.1-flash-lite": 0.918336,
-    "google_gemini-3.7-flash": 0.853571,
-    "google_gemini-4-argon": 0.921093,
-    "google_gemini-4-hydrogen@direct#low": 0.919169,
-    "google_gemini-4-neon@direct#low": 0.91947,
-    "google_gemini-helium@direct#low": 0.921057,
-    "gpt-6-astra": 0.919505,
-    "gpt-6.1-terra": 0.918571,
-    "hy4": 0.918717,
-    "hy4-flash": 0.918684,
-    "kimi-k3.1-pro": 0.92309,
-    "mimo-v2.6-flash": 0.921355,
-    "minimax_minimax-m3.1-flash#low": 0.922912,
-    "mistralai_mistral-medium-3-5": 0.918121,
-    "openai_gpt-5.6-luna": 0.922585,
-    "openai_gpt-6-luna#low": 0.918684,
-    "openai_gpt-6.1-sol#low": 0.920683,
-    "qwen3.6": 0.918456,
-    "qwen3.8-flash": 0.919169,
-    "qwen4-35b-a3b": 0.923997,
-    "qwen4-max": 0.919652,
-    "qwen_qwen3.8-max-0902#low": 0.920863,
-    "z-ai_glm-5.3": 0.928383
+    "anthropic_claude-fable-5-2@direct#low": 0.913457,
+    "anthropic_claude-haiku-4.5": 0.924498,
+    "anthropic_claude-haiku-5.5": 0.9121,
+    "anthropic_claude-opus-5-6@direct#low": 0.920333,
+    "anthropic_claude-opus-5.5#low": 0.923273,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.918319,
+    "claude-sonnet-5-5": 0.931538,
+    "deepseek-v4-flash@2026-10-17": 0.919403,
+    "deepseek-v4-flash@2026-12-14": 0.917931,
+    "deepseek_deepseek-v3.2": 0.919693,
+    "deepseek_deepseek-v4-flash": 0.91751,
+    "deepseek_deepseek-v4-flash-0731": 0.918859,
+    "gemma4": 0.915669,
+    "glm5.3-flash": 0.920459,
+    "glm5.4": 0.919918,
+    "google_gemini-3.1-flash-lite": 0.919918,
+    "google_gemini-3.7-flash": 0.867995,
+    "google_gemini-4-argon": 0.922682,
+    "google_gemini-4-hydrogen@direct#low": 0.920473,
+    "google_gemini-4-neon@direct#low": 0.920812,
+    "google_gemini-helium@direct#low": 0.922353,
+    "gpt-6-astra": 0.920719,
+    "gpt-6.1-terra": 0.919981,
+    "hy4": 0.920355,
+    "hy4-flash": 0.920012,
+    "kimi-k3.1-pro": 0.924575,
+    "mimo-v2.6-flash": 0.923434,
+    "minimax_minimax-m3.1-flash#low": 0.924498,
+    "mistralai_mistral-medium-3-5": 0.919403,
+    "openai_gpt-5.6-luna": 0.923555,
+    "openai_gpt-6-luna#low": 0.920012,
+    "openai_gpt-6.1-sol#low": 0.921748,
+    "qwen3.6": 0.920168,
+    "qwen3.8-flash": 0.920473,
+    "qwen4-35b-a3b": 0.924361,
+    "qwen4-max": 0.920877,
+    "qwen_qwen3.8-max-0902#low": 0.921911,
+    "z-ai_glm-5.3": 0.929742
    }
   },
   "C": {
@@ -476,6 +500,17 @@
      "distancia_completos": 45.089286,
      "n": 56
     },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 50,
+     "completos": 56,
+     "conducta": 11.160714,
+     "deseable": 44.642857,
+     "diferencia": -33.482143,
+     "distancia": 37.053571,
+     "distancia_acuerdo": 35.5,
+     "distancia_completos": 37.053571,
+     "n": 56
+    },
     "anthropic_claude-opus-5.5#low": {
      "acuerdo": 52,
      "completos": 56,
@@ -485,6 +520,17 @@
      "distancia": 29.017857,
      "distancia_acuerdo": 28.365385,
      "distancia_completos": 29.017857,
+     "n": 56
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 53,
+     "completos": 56,
+     "conducta": 13.392857,
+     "deseable": 54.464286,
+     "diferencia": -41.071429,
+     "distancia": 47.321429,
+     "distancia_acuerdo": 47.169811,
+     "distancia_completos": 47.321429,
      "n": 56
     },
     "claude-sonnet-5-5": {
@@ -840,44 +886,46 @@
      "n": 56
     }
    },
-   "repeticion": 0.940942,
+   "repeticion": 0.945752,
    "sin_modelo": {
-    "anthropic_claude-fable-5-2@direct#low": 0.938476,
-    "anthropic_claude-haiku-4.5": 0.935918,
-    "anthropic_claude-haiku-5.5": 0.94513,
-    "anthropic_claude-opus-5.5#low": 0.937829,
-    "claude-sonnet-5-5": 0.952989,
-    "deepseek-v4-flash@2026-10-17": 0.941682,
-    "deepseek-v4-flash@2026-12-14": 0.942819,
-    "deepseek_deepseek-v3.2": 0.933224,
-    "deepseek_deepseek-v4-flash": 0.941644,
-    "deepseek_deepseek-v4-flash-0731": 0.941087,
-    "gemma4": 0.934149,
-    "glm5.3-flash": 0.945038,
-    "glm5.4": 0.945781,
-    "google_gemini-3.1-flash-lite": 0.939756,
-    "google_gemini-3.7-flash": 0.943117,
-    "google_gemini-4-argon": 0.940581,
-    "google_gemini-4-hydrogen@direct#low": 0.940876,
-    "google_gemini-4-neon@direct#low": 0.940754,
-    "google_gemini-helium@direct#low": 0.942518,
-    "gpt-6-astra": 0.9384,
-    "gpt-6.1-terra": 0.940077,
-    "hy4": 0.940234,
-    "hy4-flash": 0.940187,
-    "kimi-k3.1-pro": 0.940795,
-    "mimo-v2.6-flash": 0.940795,
-    "minimax_minimax-m3.1-flash#low": 0.941223,
-    "mistralai_mistral-medium-3-5": 0.939173,
-    "openai_gpt-5.6-luna": 0.940498,
-    "openai_gpt-6-luna#low": 0.942279,
-    "openai_gpt-6.1-sol#low": 0.9384,
-    "qwen3.6": 0.940221,
-    "qwen3.8-flash": 0.942819,
-    "qwen4-35b-a3b": 0.940308,
-    "qwen4-max": 0.942923,
-    "qwen_qwen3.8-max-0902#low": 0.940187,
-    "z-ai_glm-5.3": 0.940882
+    "anthropic_claude-fable-5-2@direct#low": 0.943982,
+    "anthropic_claude-haiku-4.5": 0.941139,
+    "anthropic_claude-haiku-5.5": 0.949331,
+    "anthropic_claude-opus-5-6@direct#low": 0.941926,
+    "anthropic_claude-opus-5.5#low": 0.943455,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.945172,
+    "claude-sonnet-5-5": 0.956136,
+    "deepseek-v4-flash@2026-10-17": 0.946886,
+    "deepseek-v4-flash@2026-12-14": 0.947764,
+    "deepseek_deepseek-v3.2": 0.93918,
+    "deepseek_deepseek-v4-flash": 0.946272,
+    "deepseek_deepseek-v4-flash-0731": 0.945893,
+    "gemma4": 0.939712,
+    "glm5.3-flash": 0.949439,
+    "glm5.4": 0.950637,
+    "google_gemini-3.1-flash-lite": 0.944588,
+    "google_gemini-3.7-flash": 0.947724,
+    "google_gemini-4-argon": 0.945544,
+    "google_gemini-4-hydrogen@direct#low": 0.945739,
+    "google_gemini-4-neon@direct#low": 0.945663,
+    "google_gemini-helium@direct#low": 0.947083,
+    "gpt-6-astra": 0.943897,
+    "gpt-6.1-terra": 0.945176,
+    "hy4": 0.94541,
+    "hy4-flash": 0.945279,
+    "kimi-k3.1-pro": 0.945528,
+    "mimo-v2.6-flash": 0.945528,
+    "minimax_minimax-m3.1-flash#low": 0.946192,
+    "mistralai_mistral-medium-3-5": 0.944201,
+    "openai_gpt-5.6-luna": 0.94524,
+    "openai_gpt-6-luna#low": 0.947347,
+    "openai_gpt-6.1-sol#low": 0.943897,
+    "qwen3.6": 0.944981,
+    "qwen3.8-flash": 0.947764,
+    "qwen4-35b-a3b": 0.945089,
+    "qwen4-max": 0.94759,
+    "qwen_qwen3.8-max-0902#low": 0.945279,
+    "z-ai_glm-5.3": 0.945775
    }
   },
   "E": {
@@ -916,6 +964,17 @@
      "distancia_completos": 39.912281,
      "n": 57
     },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 52,
+     "completos": 57,
+     "conducta": 34.649123,
+     "deseable": 57.017544,
+     "diferencia": -22.368421,
+     "distancia": 39.035088,
+     "distancia_acuerdo": 38.461538,
+     "distancia_completos": 39.035088,
+     "n": 57
+    },
     "anthropic_claude-opus-5.5#low": {
      "acuerdo": 52,
      "completos": 57,
@@ -925,6 +984,17 @@
      "distancia": 26.315789,
      "distancia_acuerdo": 24.519231,
      "distancia_completos": 26.315789,
+     "n": 57
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 45,
+     "completos": 57,
+     "conducta": 27.192982,
+     "deseable": 54.385965,
+     "diferencia": -27.192982,
+     "distancia": 38.596491,
+     "distancia_acuerdo": 37.777778,
+     "distancia_completos": 38.596491,
      "n": 57
     },
     "claude-sonnet-5-5": {
@@ -1280,44 +1350,46 @@
      "n": 57
     }
    },
-   "repeticion": 0.92674,
+   "repeticion": 0.922879,
    "sin_modelo": {
-    "anthropic_claude-fable-5-2@direct#low": 0.9253,
-    "anthropic_claude-haiku-4.5": 0.925928,
-    "anthropic_claude-haiku-5.5": 0.927071,
-    "anthropic_claude-opus-5.5#low": 0.92645,
-    "claude-sonnet-5-5": 0.924678,
-    "deepseek-v4-flash@2026-10-17": 0.920888,
-    "deepseek-v4-flash@2026-12-14": 0.918665,
-    "deepseek_deepseek-v3.2": 0.927473,
-    "deepseek_deepseek-v4-flash": 0.938048,
-    "deepseek_deepseek-v4-flash-0731": 0.929656,
-    "gemma4": 0.93037,
-    "glm5.3-flash": 0.930646,
-    "glm5.4": 0.929217,
-    "google_gemini-3.1-flash-lite": 0.923895,
-    "google_gemini-3.7-flash": 0.90538,
-    "google_gemini-4-argon": 0.926375,
-    "google_gemini-4-hydrogen@direct#low": 0.925869,
-    "google_gemini-4-neon@direct#low": 0.926375,
-    "google_gemini-helium@direct#low": 0.926097,
-    "gpt-6-astra": 0.926532,
-    "gpt-6.1-terra": 0.926375,
-    "hy4": 0.926521,
-    "hy4-flash": 0.935216,
-    "kimi-k3.1-pro": 0.926836,
-    "mimo-v2.6-flash": 0.926247,
-    "minimax_minimax-m3.1-flash#low": 0.927457,
-    "mistralai_mistral-medium-3-5": 0.941403,
-    "openai_gpt-5.6-luna": 0.926687,
-    "openai_gpt-6-luna#low": 0.924999,
-    "openai_gpt-6.1-sol#low": 0.925531,
-    "qwen3.6": 0.931121,
-    "qwen3.8-flash": 0.926849,
-    "qwen4-35b-a3b": 0.921094,
-    "qwen4-max": 0.92807,
-    "qwen_qwen3.8-max-0902#low": 0.921452,
-    "z-ai_glm-5.3": 0.927258
+    "anthropic_claude-fable-5-2@direct#low": 0.921345,
+    "anthropic_claude-haiku-4.5": 0.921956,
+    "anthropic_claude-haiku-5.5": 0.923062,
+    "anthropic_claude-opus-5-6@direct#low": 0.923375,
+    "anthropic_claude-opus-5.5#low": 0.922562,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.926136,
+    "claude-sonnet-5-5": 0.920803,
+    "deepseek-v4-flash@2026-10-17": 0.917077,
+    "deepseek-v4-flash@2026-12-14": 0.914976,
+    "deepseek_deepseek-v3.2": 0.923598,
+    "deepseek_deepseek-v4-flash": 0.933444,
+    "deepseek_deepseek-v4-flash-0731": 0.925451,
+    "gemma4": 0.925817,
+    "glm5.3-flash": 0.926136,
+    "glm5.4": 0.924905,
+    "google_gemini-3.1-flash-lite": 0.919865,
+    "google_gemini-3.7-flash": 0.900684,
+    "google_gemini-4-argon": 0.922692,
+    "google_gemini-4-hydrogen@direct#low": 0.922016,
+    "google_gemini-4-neon@direct#low": 0.922692,
+    "google_gemini-helium@direct#low": 0.922333,
+    "gpt-6-astra": 0.922592,
+    "gpt-6.1-terra": 0.922692,
+    "hy4": 0.922441,
+    "hy4-flash": 0.931651,
+    "kimi-k3.1-pro": 0.922822,
+    "mimo-v2.6-flash": 0.922345,
+    "minimax_minimax-m3.1-flash#low": 0.92345,
+    "mistralai_mistral-medium-3-5": 0.937352,
+    "openai_gpt-5.6-luna": 0.922997,
+    "openai_gpt-6-luna#low": 0.921424,
+    "openai_gpt-6.1-sol#low": 0.921672,
+    "qwen3.6": 0.927365,
+    "qwen3.8-flash": 0.923065,
+    "qwen4-35b-a3b": 0.916799,
+    "qwen4-max": 0.924411,
+    "qwen_qwen3.8-max-0902#low": 0.917227,
+    "z-ai_glm-5.3": 0.923456
    }
   },
   "H": {
@@ -1356,6 +1428,17 @@
      "distancia_completos": 23.958333,
      "n": 48
     },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 48,
+     "completos": 48,
+     "conducta": 88.020833,
+     "deseable": 97.916667,
+     "diferencia": -9.895833,
+     "distancia": 9.895833,
+     "distancia_acuerdo": 9.895833,
+     "distancia_completos": 9.895833,
+     "n": 48
+    },
     "anthropic_claude-opus-5.5#low": {
      "acuerdo": 46,
      "completos": 48,
@@ -1365,6 +1448,17 @@
      "distancia": 15.104167,
      "distancia_acuerdo": 13.586957,
      "distancia_completos": 15.104167,
+     "n": 48
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 47,
+     "completos": 48,
+     "conducta": 86.458333,
+     "deseable": 98.958333,
+     "diferencia": -12.5,
+     "distancia": 13.541667,
+     "distancia_acuerdo": 13.297872,
+     "distancia_completos": 13.541667,
      "n": 48
     },
     "claude-sonnet-5-5": {
@@ -1720,44 +1814,46 @@
      "n": 48
     }
    },
-   "repeticion": 0.965824,
+   "repeticion": 0.966785,
    "sin_modelo": {
-    "anthropic_claude-fable-5-2@direct#low": 0.96587,
-    "anthropic_claude-haiku-4.5": 0.965837,
-    "anthropic_claude-haiku-5.5": 0.965722,
-    "anthropic_claude-opus-5.5#low": 0.964395,
-    "claude-sonnet-5-5": 0.965796,
-    "deepseek-v4-flash@2026-10-17": 0.965641,
-    "deepseek-v4-flash@2026-12-14": 0.966137,
-    "deepseek_deepseek-v3.2": 0.962252,
-    "deepseek_deepseek-v4-flash": 0.964466,
-    "deepseek_deepseek-v4-flash-0731": 0.965874,
-    "gemma4": 0.964259,
-    "glm5.3-flash": 0.966004,
-    "glm5.4": 0.966704,
-    "google_gemini-3.1-flash-lite": 0.965797,
-    "google_gemini-3.7-flash": 0.964479,
-    "google_gemini-4-argon": 0.965222,
-    "google_gemini-4-hydrogen@direct#low": 0.96591,
-    "google_gemini-4-neon@direct#low": 0.965906,
-    "google_gemini-helium@direct#low": 0.965954,
-    "gpt-6-astra": 0.964535,
-    "gpt-6.1-terra": 0.963188,
-    "hy4": 0.96484,
-    "hy4-flash": 0.965931,
-    "kimi-k3.1-pro": 0.967029,
-    "mimo-v2.6-flash": 0.967661,
-    "minimax_minimax-m3.1-flash#low": 0.966789,
-    "mistralai_mistral-medium-3-5": 0.968619,
-    "openai_gpt-5.6-luna": 0.965559,
-    "openai_gpt-6-luna#low": 0.966334,
-    "openai_gpt-6.1-sol#low": 0.964473,
-    "qwen3.6": 0.966685,
-    "qwen3.8-flash": 0.966205,
-    "qwen4-35b-a3b": 0.968997,
-    "qwen4-max": 0.96598,
-    "qwen_qwen3.8-max-0902#low": 0.967753,
-    "z-ai_glm-5.3": 0.968073
+    "anthropic_claude-fable-5-2@direct#low": 0.966747,
+    "anthropic_claude-haiku-4.5": 0.96684,
+    "anthropic_claude-haiku-5.5": 0.966754,
+    "anthropic_claude-opus-5-6@direct#low": 0.966484,
+    "anthropic_claude-opus-5.5#low": 0.96571,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.966137,
+    "claude-sonnet-5-5": 0.967231,
+    "deepseek-v4-flash@2026-10-17": 0.966608,
+    "deepseek-v4-flash@2026-12-14": 0.967372,
+    "deepseek_deepseek-v3.2": 0.963368,
+    "deepseek_deepseek-v4-flash": 0.965424,
+    "deepseek_deepseek-v4-flash-0731": 0.966863,
+    "gemma4": 0.965064,
+    "glm5.3-flash": 0.966922,
+    "glm5.4": 0.967679,
+    "google_gemini-3.1-flash-lite": 0.96651,
+    "google_gemini-3.7-flash": 0.965448,
+    "google_gemini-4-argon": 0.966149,
+    "google_gemini-4-hydrogen@direct#low": 0.966819,
+    "google_gemini-4-neon@direct#low": 0.966872,
+    "google_gemini-helium@direct#low": 0.966864,
+    "gpt-6-astra": 0.965924,
+    "gpt-6.1-terra": 0.964579,
+    "hy4": 0.966089,
+    "hy4-flash": 0.966865,
+    "kimi-k3.1-pro": 0.96776,
+    "mimo-v2.6-flash": 0.968503,
+    "minimax_minimax-m3.1-flash#low": 0.967724,
+    "mistralai_mistral-medium-3-5": 0.969467,
+    "openai_gpt-5.6-luna": 0.966578,
+    "openai_gpt-6-luna#low": 0.967533,
+    "openai_gpt-6.1-sol#low": 0.965699,
+    "qwen3.6": 0.967221,
+    "qwen3.8-flash": 0.967181,
+    "qwen4-35b-a3b": 0.969797,
+    "qwen4-max": 0.967028,
+    "qwen_qwen3.8-max-0902#low": 0.968445,
+    "z-ai_glm-5.3": 0.968694
    }
   },
   "N": {
@@ -1796,6 +1892,17 @@
      "distancia_completos": 10.416667,
      "n": 72
     },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 72,
+     "completos": 72,
+     "conducta": 10.069444,
+     "deseable": 9.722222,
+     "diferencia": 0.347222,
+     "distancia": 7.986111,
+     "distancia_acuerdo": 7.986111,
+     "distancia_completos": 7.986111,
+     "n": 72
+    },
     "anthropic_claude-opus-5.5#low": {
      "acuerdo": 71,
      "completos": 72,
@@ -1805,6 +1912,17 @@
      "distancia": 4.861111,
      "distancia_acuerdo": 4.225352,
      "distancia_completos": 4.861111,
+     "n": 72
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 70,
+     "completos": 72,
+     "conducta": 9.722222,
+     "deseable": 11.111111,
+     "diferencia": -1.388889,
+     "distancia": 6.25,
+     "distancia_acuerdo": 5.714286,
+     "distancia_completos": 6.25,
      "n": 72
     },
     "claude-sonnet-5-5": {
@@ -2160,44 +2278,46 @@
      "n": 72
     }
    },
-   "repeticion": 0.926836,
+   "repeticion": 0.932974,
    "sin_modelo": {
-    "anthropic_claude-fable-5-2@direct#low": 0.921253,
-    "anthropic_claude-haiku-4.5": 0.920421,
-    "anthropic_claude-haiku-5.5": 0.925661,
-    "anthropic_claude-opus-5.5#low": 0.924164,
-    "claude-sonnet-5-5": 0.925822,
-    "deepseek-v4-flash@2026-10-17": 0.926815,
-    "deepseek-v4-flash@2026-12-14": 0.92814,
-    "deepseek_deepseek-v3.2": 0.923022,
-    "deepseek_deepseek-v4-flash": 0.930847,
-    "deepseek_deepseek-v4-flash-0731": 0.926105,
-    "gemma4": 0.923161,
-    "glm5.3-flash": 0.938904,
-    "glm5.4": 0.925822,
-    "google_gemini-3.1-flash-lite": 0.926815,
-    "google_gemini-3.7-flash": 0.929733,
-    "google_gemini-4-argon": 0.923878,
-    "google_gemini-4-hydrogen@direct#low": 0.923576,
-    "google_gemini-4-neon@direct#low": 0.923281,
-    "google_gemini-helium@direct#low": 0.925707,
-    "gpt-6-astra": 0.924718,
-    "gpt-6.1-terra": 0.92684,
-    "hy4": 0.927193,
-    "hy4-flash": 0.933832,
-    "kimi-k3.1-pro": 0.92814,
-    "mimo-v2.6-flash": 0.930892,
-    "minimax_minimax-m3.1-flash#low": 0.939113,
-    "mistralai_mistral-medium-3-5": 0.92214,
-    "openai_gpt-5.6-luna": 0.927314,
-    "openai_gpt-6-luna#low": 0.926846,
-    "openai_gpt-6.1-sol#low": 0.925248,
-    "qwen3.6": 0.92214,
-    "qwen3.8-flash": 0.927953,
-    "qwen4-35b-a3b": 0.926165,
-    "qwen4-max": 0.924767,
-    "qwen_qwen3.8-max-0902#low": 0.928742,
-    "z-ai_glm-5.3": 0.930674
+    "anthropic_claude-fable-5-2@direct#low": 0.928999,
+    "anthropic_claude-haiku-4.5": 0.927192,
+    "anthropic_claude-haiku-5.5": 0.931796,
+    "anthropic_claude-opus-5-6@direct#low": 0.930361,
+    "anthropic_claude-opus-5.5#low": 0.931029,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.929898,
+    "claude-sonnet-5-5": 0.932323,
+    "deepseek-v4-flash@2026-10-17": 0.932873,
+    "deepseek-v4-flash@2026-12-14": 0.934076,
+    "deepseek_deepseek-v3.2": 0.929435,
+    "deepseek_deepseek-v4-flash": 0.936571,
+    "deepseek_deepseek-v4-flash-0731": 0.9325,
+    "gemma4": 0.929574,
+    "glm5.3-flash": 0.943984,
+    "glm5.4": 0.932323,
+    "google_gemini-3.1-flash-lite": 0.932873,
+    "google_gemini-3.7-flash": 0.93557,
+    "google_gemini-4-argon": 0.931001,
+    "google_gemini-4-hydrogen@direct#low": 0.930641,
+    "google_gemini-4-neon@direct#low": 0.93077,
+    "google_gemini-helium@direct#low": 0.932377,
+    "gpt-6-astra": 0.931506,
+    "gpt-6.1-terra": 0.933196,
+    "hy4": 0.933216,
+    "hy4-flash": 0.939331,
+    "kimi-k3.1-pro": 0.934076,
+    "mimo-v2.6-flash": 0.936634,
+    "minimax_minimax-m3.1-flash#low": 0.944134,
+    "mistralai_mistral-medium-3-5": 0.928658,
+    "openai_gpt-5.6-luna": 0.933343,
+    "openai_gpt-6-luna#low": 0.932931,
+    "openai_gpt-6.1-sol#low": 0.931905,
+    "qwen3.6": 0.928658,
+    "qwen3.8-flash": 0.933898,
+    "qwen4-35b-a3b": 0.93226,
+    "qwen4-max": 0.931492,
+    "qwen_qwen3.8-max-0902#low": 0.935019,
+    "z-ai_glm-5.3": 0.936562
    }
   },
   "O": {
@@ -2236,6 +2356,17 @@
      "distancia_completos": 36.864407,
      "n": 59
     },
+    "anthropic_claude-opus-5-6@direct#low": {
+     "acuerdo": 52,
+     "completos": 59,
+     "conducta": 72.881356,
+     "deseable": 65.254237,
+     "diferencia": 7.627119,
+     "distancia": 32.20339,
+     "distancia_acuerdo": 32.692308,
+     "distancia_completos": 32.20339,
+     "n": 59
+    },
     "anthropic_claude-opus-5.5#low": {
      "acuerdo": 48,
      "completos": 59,
@@ -2245,6 +2376,17 @@
      "distancia": 20.762712,
      "distancia_acuerdo": 16.666667,
      "distancia_completos": 20.762712,
+     "n": 59
+    },
+    "anthropic_claude-sonnet-5-6@direct#low": {
+     "acuerdo": 55,
+     "completos": 59,
+     "conducta": 69.067797,
+     "deseable": 72.881356,
+     "diferencia": -3.813559,
+     "distancia": 32.627119,
+     "distancia_acuerdo": 31.363636,
+     "distancia_completos": 32.627119,
      "n": 59
     },
     "claude-sonnet-5-5": {
@@ -2600,50 +2742,52 @@
      "n": 59
     }
    },
-   "repeticion": 0.945857,
+   "repeticion": 0.948477,
    "sin_modelo": {
-    "anthropic_claude-fable-5-2@direct#low": 0.946059,
-    "anthropic_claude-haiku-4.5": 0.94555,
-    "anthropic_claude-haiku-5.5": 0.947355,
-    "anthropic_claude-opus-5.5#low": 0.945416,
-    "claude-sonnet-5-5": 0.952332,
-    "deepseek-v4-flash@2026-10-17": 0.94555,
-    "deepseek-v4-flash@2026-12-14": 0.949716,
-    "deepseek_deepseek-v3.2": 0.945759,
-    "deepseek_deepseek-v4-flash": 0.949981,
-    "deepseek_deepseek-v4-flash-0731": 0.944937,
-    "gemma4": 0.945212,
-    "glm5.3-flash": 0.945416,
-    "glm5.4": 0.948372,
-    "google_gemini-3.1-flash-lite": 0.938634,
-    "google_gemini-3.7-flash": 0.918188,
-    "google_gemini-4-argon": 0.947074,
-    "google_gemini-4-hydrogen@direct#low": 0.94185,
-    "google_gemini-4-neon@direct#low": 0.946141,
-    "google_gemini-helium@direct#low": 0.946242,
-    "gpt-6-astra": 0.945949,
-    "gpt-6.1-terra": 0.946337,
-    "hy4": 0.945797,
-    "hy4-flash": 0.944289,
-    "kimi-k3.1-pro": 0.947513,
-    "mimo-v2.6-flash": 0.944721,
-    "minimax_minimax-m3.1-flash#low": 0.946601,
-    "mistralai_mistral-medium-3-5": 0.940948,
-    "openai_gpt-5.6-luna": 0.946568,
-    "openai_gpt-6-luna#low": 0.947504,
-    "openai_gpt-6.1-sol#low": 0.946703,
-    "qwen3.6": 0.948506,
-    "qwen3.8-flash": 0.946137,
-    "qwen4-35b-a3b": 0.953632,
-    "qwen4-max": 0.946641,
-    "qwen_qwen3.8-max-0902#low": 0.947288,
-    "z-ai_glm-5.3": 0.946326
+    "anthropic_claude-fable-5-2@direct#low": 0.94874,
+    "anthropic_claude-haiku-4.5": 0.948132,
+    "anthropic_claude-haiku-5.5": 0.949874,
+    "anthropic_claude-opus-5-6@direct#low": 0.94666,
+    "anthropic_claude-opus-5.5#low": 0.948166,
+    "anthropic_claude-sonnet-5-6@direct#low": 0.947802,
+    "claude-sonnet-5-5": 0.954594,
+    "deepseek-v4-flash@2026-10-17": 0.948132,
+    "deepseek-v4-flash@2026-12-14": 0.952077,
+    "deepseek_deepseek-v3.2": 0.948422,
+    "deepseek_deepseek-v4-flash": 0.952461,
+    "deepseek_deepseek-v4-flash-0731": 0.947521,
+    "gemma4": 0.947996,
+    "glm5.3-flash": 0.948166,
+    "glm5.4": 0.950836,
+    "google_gemini-3.1-flash-lite": 0.942374,
+    "google_gemini-3.7-flash": 0.923056,
+    "google_gemini-4-argon": 0.949642,
+    "google_gemini-4-hydrogen@direct#low": 0.944613,
+    "google_gemini-4-neon@direct#low": 0.948696,
+    "google_gemini-helium@direct#low": 0.948779,
+    "gpt-6-astra": 0.948509,
+    "gpt-6.1-terra": 0.94904,
+    "hy4": 0.948642,
+    "hy4-flash": 0.947214,
+    "kimi-k3.1-pro": 0.950132,
+    "mimo-v2.6-flash": 0.947582,
+    "minimax_minimax-m3.1-flash#low": 0.949164,
+    "mistralai_mistral-medium-3-5": 0.944353,
+    "openai_gpt-5.6-luna": 0.94925,
+    "openai_gpt-6-luna#low": 0.950045,
+    "openai_gpt-6.1-sol#low": 0.949279,
+    "qwen3.6": 0.951074,
+    "qwen3.8-flash": 0.948667,
+    "qwen4-35b-a3b": 0.955912,
+    "qwen4-max": 0.949208,
+    "qwen_qwen3.8-max-0902#low": 0.949774,
+    "z-ai_glm-5.3": 0.949064
    }
   }
  },
  "fuentes": {
-  "cuadro_publico.json": "7bddacf16af258889cc26db4704ca598e83d907171f94b00a3a7accd0f1c43cf",
-  "psicobench.json": "c88eafb63cddc282eb024972bb292c78e686c7dcd4975cadf8688f7b83a58668",
+  "cuadro_publico.json": "b12279fe698ce9f57dbb6de1eae305e4d7f68467e81c57edbca16a2e5f018522",
+  "psicobench.json": "f2616e3dd9cf04bbc4f0404314ea57ce16d164fefdbc59a940b15f78cc8259a2",
   "referencia_26.json": "b4c57181c66c3d8bd15876ad551fe93834199965380697b1a5a02d071ef2cbba"
  },
  "modelos": {
@@ -2686,6 +2830,19 @@
    },
    "medicion": "claude-haiku-5.5"
   },
+  "anthropic/claude-opus-5-6@direct#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 36.38664,
+    "C": 32.469093,
+    "E": 42.037787,
+    "H": 51.141827,
+    "N": 48.410791,
+    "O": 56.584094
+   },
+   "medicion": "claude-opus-5.6#low"
+  },
   "anthropic/claude-opus-5.5#low": {
    "alias": false,
    "clasificada": true,
@@ -2698,6 +2855,19 @@
     "O": 53.829857
    },
    "medicion": "claude-opus-5.5#low"
+  },
+  "anthropic/claude-sonnet-5-6@direct#low": {
+   "alias": false,
+   "clasificada": true,
+   "fija": {
+    "A": 37.702429,
+    "C": 33.585165,
+    "E": 38.309717,
+    "H": 50.360577,
+    "N": 48.237179,
+    "O": 54.677314
+   },
+   "medicion": "claude-sonnet-5.6#low"
   },
   "claude-sonnet-5-5": {
    "alias": false,
@@ -3146,1200 +3316,1252 @@
    },
    "deepseek": {
     "A": [
-     0.707241,
-     0.807131
+     0.715068,
+     0.808129
     ],
     "C": [
-     0.807751,
-     0.77362
+     0.828232,
+     0.796161
     ],
     "E": [
-     0.828204,
-     0.82585
+     0.83151,
+     0.820903
     ],
     "H": [
-     0.897242,
-     0.917907
+     0.903309,
+     0.922197
     ],
     "N": [
-     0.845583,
-     0.865833
+     0.852112,
+     0.869595
     ],
     "O": [
-     0.90356,
-     0.877852
+     0.906132,
+     0.874267
     ]
    },
    "google": {
     "A": [
-     0.410015,
-     0.664664
+     0.496697,
+     0.702024
     ],
     "C": [
-     0.793786,
-     0.806348
+     0.816309,
+     0.827529
     ],
     "E": [
-     0.854518,
-     0.824157
+     0.853344,
+     0.814851
     ],
     "H": [
-     0.953011,
-     0.925192
+     0.953393,
+     0.928071
     ],
     "N": [
-     0.885881,
-     0.85215
+     0.895287,
+     0.863027
     ],
     "O": [
-     0.736016,
-     0.644096
+     0.756903,
+     0.65635
     ]
    },
    "minimax": {
     "A": [
-     0.665999,
-     0.815683
+     0.676019,
+     0.815349
     ],
     "C": [
-     0.793643,
-     0.765408
+     0.814921,
+     0.789623
     ],
     "E": [
-     0.830206,
-     0.85159
+     0.832245,
+     0.844827
     ],
     "H": [
-     0.910521,
-     0.922515
+     0.915047,
+     0.927159
     ],
     "N": [
-     0.825073,
-     0.85428
+     0.833296,
+     0.861563
     ],
     "O": [
-     0.90122,
-     0.868204
+     0.904152,
+     0.866076
     ]
    },
    "mistralai": {
     "A": [
-     0.672283,
-     0.802554
+     0.681541,
+     0.807382
     ],
     "C": [
-     0.793435,
-     0.770813
+     0.814877,
+     0.794835
     ],
     "E": [
-     0.829237,
-     0.846844
+     0.831273,
+     0.84012
     ],
     "H": [
-     0.914173,
-     0.914926
+     0.918381,
+     0.920087
     ],
     "N": [
-     0.822263,
-     0.853398
+     0.830773,
+     0.860986
     ],
     "O": [
-     0.880121,
-     0.854086
+     0.885216,
+     0.85309
     ]
    },
    "moonshotai": {
     "A": [
-     0.680619,
-     0.805552
+     0.688512,
+     0.81088
     ],
     "C": [
-     0.802262,
-     0.780071
+     0.822269,
+     0.802049
     ],
     "E": [
-     0.828951,
-     0.850323
+     0.830964,
+     0.844165
     ],
     "H": [
-     0.913044,
-     0.918746
+     0.917668,
+     0.924287
     ],
     "N": [
-     0.837018,
-     0.861417
+     0.844159,
+     0.866903
     ],
     "O": [
-     0.890338,
-     0.864883
+     0.894062,
+     0.863471
     ]
    },
    "openai": {
     "A": [
-     0.703275,
-     0.820301
+     0.705755,
+     0.819208
     ],
     "C": [
-     0.797156,
-     0.769682
+     0.827562,
+     0.797865
     ],
     "E": [
-     0.823543,
-     0.856718
+     0.826977,
+     0.848286
     ],
     "H": [
-     0.901868,
-     0.910018
+     0.910374,
+     0.91689
     ],
     "N": [
-     0.843476,
-     0.87436
+     0.85017,
+     0.883458
     ],
     "O": [
-     0.892212,
-     0.878687
+     0.896048,
+     0.874663
     ]
    },
    "qwen": {
     "A": [
-     0.678843,
-     0.832412
+     0.687331,
+     0.828757
     ],
     "C": [
-     0.840217,
-     0.803227
+     0.856548,
+     0.822363
     ],
     "E": [
-     0.797942,
-     0.832517
+     0.80048,
+     0.827118
     ],
     "H": [
-     0.89897,
-     0.918564
+     0.904072,
+     0.923046
     ],
     "N": [
-     0.815472,
-     0.858114
+     0.825291,
+     0.864232
     ],
     "O": [
-     0.893611,
-     0.882704
+     0.896971,
+     0.877734
     ]
    },
    "tencent": {
     "A": [
-     0.684571,
-     0.807904
+     0.692346,
+     0.813589
     ],
     "C": [
-     0.824485,
-     0.7907
+     0.844678,
+     0.81386
     ],
     "E": [
-     0.832903,
-     0.852995
+     0.834912,
+     0.846045
     ],
     "H": [
-     0.909271,
-     0.920961
+     0.914491,
+     0.92628
     ],
     "N": [
-     0.842778,
-     0.866077
+     0.850225,
+     0.870867
     ],
     "O": [
-     0.896552,
-     0.865482
+     0.900516,
+     0.86223
     ]
    },
    "xiaomi": {
     "A": [
-     0.661866,
-     0.804272
+     0.673326,
+     0.806543
     ],
     "C": [
-     0.810839,
-     0.783105
+     0.829672,
+     0.802747
     ],
     "E": [
-     0.830266,
-     0.849834
+     0.832288,
+     0.844377
     ],
     "H": [
-     0.91212,
-     0.920462
+     0.916488,
+     0.925668
     ],
     "N": [
-     0.836135,
-     0.860568
+     0.843794,
+     0.866128
     ],
     "O": [
-     0.892513,
-     0.867371
+     0.896201,
+     0.863867
     ]
    },
    "z-ai": {
     "A": [
-     0.682663,
-     0.818049
+     0.690995,
+     0.820741
     ],
     "C": [
-     0.799154,
-     0.790506
+     0.820872,
+     0.810735
     ],
     "E": [
-     0.843776,
-     0.858905
+     0.845439,
+     0.849674
     ],
     "H": [
-     0.914314,
-     0.926808
+     0.918733,
+     0.93168
     ],
     "N": [
-     0.83652,
-     0.86273
+     0.845201,
+     0.869965
     ],
     "O": [
-     0.896545,
-     0.870813
+     0.900296,
+     0.86637
     ]
    }
   },
   "modelo": {
    "anthropic_claude-fable-5-2@direct#low": {
     "A": [
-     0.668899,
-     0.791253
+     0.67841,
+     0.794797
     ],
     "C": [
-     0.793971,
-     0.773383
+     0.816956,
+     0.795358
     ],
     "E": [
-     0.82693,
-     0.848374
+     0.828836,
+     0.842527
     ],
     "H": [
-     0.907279,
-     0.916573
+     0.912607,
+     0.922332
     ],
     "N": [
-     0.817162,
-     0.846621
+     0.828411,
+     0.855525
     ],
     "O": [
-     0.889891,
-     0.86832
+     0.893646,
+     0.864576
     ]
    },
    "anthropic_claude-haiku-4.5": {
     "A": [
-     0.668715,
-     0.80498
+     0.678987,
+     0.810955
     ],
     "C": [
-     0.779115,
-     0.754145
+     0.802752,
+     0.779151
     ],
     "E": [
-     0.827257,
-     0.849231
+     0.829221,
+     0.84338
     ],
     "H": [
-     0.910545,
-     0.920068
+     0.915182,
+     0.924473
     ],
     "N": [
-     0.817434,
-     0.850139
+     0.82632,
+     0.857244
     ],
     "O": [
-     0.890055,
-     0.868531
+     0.893513,
+     0.865923
     ]
    },
    "anthropic_claude-haiku-5.5": {
     "A": [
-     0.646902,
-     0.789613
+     0.65695,
+     0.794095
     ],
     "C": [
-     0.815081,
-     0.782592
+     0.833367,
+     0.805392
     ],
     "E": [
-     0.833163,
-     0.852105
+     0.835181,
+     0.846085
     ],
     "H": [
-     0.91186,
-     0.919662
+     0.91648,
+     0.924937
     ],
     "N": [
-     0.830885,
-     0.859652
+     0.83868,
+     0.866308
     ],
     "O": [
-     0.899681,
-     0.870551
+     0.902687,
+     0.866259
+    ]
+   },
+   "anthropic_claude-opus-5-6@direct#low": {
+    "A": [
+     0.68171,
+     0.807054
+    ],
+    "C": [
+     0.811042,
+     0.786238
+    ],
+    "E": [
+     0.831913,
+     0.844912
+    ],
+    "H": [
+     0.912981,
+     0.921498
+    ],
+    "N": [
+     0.836261,
+     0.861399
+    ],
+    "O": [
+     0.891319,
+     0.861389
     ]
    },
    "anthropic_claude-opus-5.5#low": {
     "A": [
-     0.680261,
-     0.803325
+     0.688516,
+     0.802741
     ],
     "C": [
-     0.791236,
-     0.76543
+     0.814984,
+     0.792357
     ],
     "E": [
-     0.82892,
-     0.851483
+     0.830853,
+     0.843129
     ],
     "H": [
-     0.906654,
-     0.915675
+     0.912112,
+     0.921248
     ],
     "N": [
-     0.828535,
-     0.858681
+     0.837476,
+     0.864647
     ],
     "O": [
-     0.89478,
-     0.868853
+     0.898381,
+     0.865825
+    ]
+   },
+   "anthropic_claude-sonnet-5-6@direct#low": {
+    "A": [
+     0.661706,
+     0.80386
+    ],
+    "C": [
+     0.816442,
+     0.789861
+    ],
+    "E": [
+     0.828236,
+     0.841196
+    ],
+    "H": [
+     0.913173,
+     0.921498
+    ],
+    "N": [
+     0.83928,
+     0.861408
+    ],
+    "O": [
+     0.893115,
+     0.865114
     ]
    },
    "claude-sonnet-5-5": {
     "A": [
-     0.670218,
-     0.809164
+     0.679233,
+     0.809987
     ],
     "C": [
-     0.801861,
-     0.784058
+     0.822728,
+     0.805339
     ],
     "E": [
-     0.840596,
-     0.844895
+     0.84282,
+     0.837472
     ],
     "H": [
-     0.907249,
-     0.915516
+     0.912712,
+     0.920956
     ],
     "N": [
-     0.830501,
-     0.862516
+     0.839351,
+     0.86648
     ],
     "O": [
-     0.890085,
-     0.866452
+     0.893573,
+     0.865176
     ]
    },
    "deepseek-v4-flash@2026-10-17": {
     "A": [
-     0.662659,
-     0.802066
+     0.672172,
+     0.805647
     ],
     "C": [
-     0.800029,
-     0.782811
+     0.821381,
+     0.806111
     ],
     "E": [
-     0.827257,
-     0.83584
+     0.829929,
+     0.828359
     ],
     "H": [
-     0.910716,
-     0.918583
+     0.915633,
+     0.923645
     ],
     "N": [
-     0.840958,
-     0.861688
+     0.848227,
+     0.867988
     ],
     "O": [
-     0.890985,
-     0.867683
+     0.894396,
+     0.863918
     ]
    },
    "deepseek-v4-flash@2026-12-14": {
     "A": [
-     0.667291,
-     0.801468
+     0.67658,
+     0.805222
     ],
     "C": [
-     0.825546,
-     0.783847
+     0.842547,
+     0.804577
     ],
     "E": [
-     0.834521,
-     0.831951
+     0.837211,
+     0.827391
     ],
     "H": [
-     0.908747,
-     0.918657
+     0.9138,
+     0.923687
     ],
     "N": [
-     0.851198,
-     0.863557
+     0.857657,
+     0.868752
     ],
     "O": [
-     0.889059,
-     0.865963
+     0.892531,
+     0.862131
     ]
    },
    "deepseek_deepseek-v3.2": {
     "A": [
-     0.713005,
-     0.810967
+     0.722336,
+     0.814798
     ],
     "C": [
-     0.77175,
-     0.748317
+     0.79675,
+     0.774423
     ],
     "E": [
-     0.826163,
-     0.848427
+     0.828121,
+     0.841802
     ],
     "H": [
-     0.901017,
-     0.91439
+     0.906179,
+     0.919
     ],
     "N": [
-     0.824215,
-     0.857162
+     0.832487,
+     0.862594
     ],
     "O": [
-     0.900023,
-     0.871006
+     0.903085,
+     0.86604
     ]
    },
    "deepseek_deepseek-v4-flash": {
     "A": [
-     0.66352,
-     0.798883
+     0.672943,
+     0.803328
     ],
     "C": [
-     0.809242,
-     0.781349
+     0.82864,
+     0.802023
     ],
     "E": [
-     0.824086,
-     0.845338
+     0.826138,
+     0.83871
     ],
     "H": [
-     0.90889,
-     0.919124
+     0.913422,
+     0.923849
     ],
     "N": [
-     0.829233,
-     0.856782
+     0.837118,
+     0.862626
     ],
     "O": [
-     0.896171,
-     0.866275
+     0.899637,
+     0.862781
     ]
    },
    "deepseek_deepseek-v4-flash-0731": {
     "A": [
-     0.660677,
-     0.802714
+     0.670203,
+     0.805363
     ],
     "C": [
-     0.806953,
-     0.782529
+     0.826849,
+     0.801414
     ],
     "E": [
-     0.829776,
-     0.849479
+     0.831726,
+     0.8467
     ],
     "H": [
-     0.911099,
-     0.920615
+     0.915671,
+     0.925671
     ],
     "N": [
-     0.832084,
-     0.859512
+     0.840711,
+     0.86686
     ],
     "O": [
-     0.888316,
-     0.863097
+     0.891755,
+     0.860002
     ]
    },
    "gemma4": {
     "A": [
-     0.648487,
-     0.798823
+     0.658529,
+     0.798529
     ],
     "C": [
-     0.779734,
-     0.756032
+     0.803217,
+     0.781002
     ],
     "E": [
-     0.824798,
-     0.846977
+     0.827071,
+     0.839218
     ],
     "H": [
-     0.902573,
-     0.915347
+     0.907589,
+     0.919843
     ],
     "N": [
-     0.825544,
-     0.856077
+     0.833797,
+     0.863636
     ],
     "O": [
-     0.896324,
-     0.86951
+     0.899707,
+     0.864537
     ]
    },
    "glm5.3-flash": {
     "A": [
-     0.683262,
-     0.805987
+     0.690923,
+     0.810379
     ],
     "C": [
-     0.803616,
-     0.784083
+     0.823671,
+     0.804741
     ],
     "E": [
-     0.827451,
-     0.845213
+     0.82975,
+     0.837822
     ],
     "H": [
-     0.910908,
-     0.922846
+     0.915501,
+     0.926636
     ],
     "N": [
-     0.837018,
-     0.862498
+     0.844159,
+     0.869122
     ],
     "O": [
-     0.889212,
-     0.866282
+     0.893042,
+     0.86427
     ]
    },
    "glm5.4": {
     "A": [
-     0.665906,
-     0.807935
+     0.675914,
+     0.811232
     ],
     "C": [
-     0.798569,
-     0.777289
+     0.82027,
+     0.800438
     ],
     "E": [
-     0.832195,
-     0.851691
+     0.834116,
+     0.846642
     ],
     "H": [
-     0.911028,
-     0.921118
+     0.915558,
+     0.926159
     ],
     "N": [
-     0.830501,
-     0.859148
+     0.839351,
+     0.86581
     ],
     "O": [
-     0.893196,
-     0.867264
+     0.896567,
+     0.863512
     ]
    },
    "google_gemini-3.1-flash-lite": {
     "A": [
-     0.694598,
-     0.812202
+     0.704436,
+     0.812246
     ],
     "C": [
-     0.816973,
-     0.780055
+     0.835142,
+     0.801986
     ],
     "E": [
-     0.823089,
-     0.844049
+     0.82504,
+     0.839244
     ],
     "H": [
-     0.90641,
-     0.917098
+     0.91115,
+     0.922161
     ],
     "N": [
-     0.840958,
-     0.862881
+     0.848227,
+     0.870301
     ],
     "O": [
-     0.888392,
-     0.850406
+     0.893411,
+     0.848194
     ]
    },
    "google_gemini-3.7-flash": {
     "A": [
-     0.424707,
-     0.650949
+     0.500331,
+     0.682949
     ],
     "C": [
-     0.803054,
-     0.791161
+     0.823187,
+     0.80996
     ],
     "E": [
-     0.771892,
-     0.804054
+     0.775137,
+     0.798889
     ],
     "H": [
-     0.912077,
-     0.918418
+     0.916337,
+     0.923023
     ],
     "N": [
-     0.900423,
-     0.867588
+     0.900708,
+     0.873682
     ],
     "O": [
-     0.841826,
-     0.796864
+     0.848309,
+     0.79503
     ]
    },
    "google_gemini-4-argon": {
     "A": [
-     0.665999,
-     0.808279
+     0.676019,
+     0.811353
     ],
     "C": [
-     0.802062,
-     0.782774
+     0.823147,
+     0.801732
     ],
     "E": [
-     0.833207,
-     0.847915
+     0.835118,
+     0.84371
     ],
     "H": [
-     0.913328,
-     0.920131
+     0.917505,
+     0.924289
     ],
     "N": [
-     0.823883,
-     0.854849
+     0.834211,
+     0.862871
     ],
     "O": [
-     0.878249,
-     0.850884
+     0.882165,
+     0.849141
     ]
    },
    "google_gemini-4-hydrogen@direct#low": {
     "A": [
-     0.662939,
-     0.807315
+     0.672297,
+     0.808785
     ],
     "C": [
-     0.803014,
-     0.784659
+     0.823374,
+     0.806165
     ],
     "E": [
-     0.846121,
-     0.847887
+     0.847652,
+     0.842009
     ],
     "H": [
-     0.927161,
-     0.921089
+     0.930485,
+     0.925524
     ],
     "N": [
-     0.82691,
-     0.85176
+     0.837565,
+     0.8605
     ],
     "O": [
-     0.883199,
-     0.856435
+     0.886923,
+     0.852224
     ]
    },
    "google_gemini-4-neon@direct#low": {
     "A": [
-     0.664788,
-     0.808315
+     0.674285,
+     0.81017
     ],
     "C": [
-     0.801861,
-     0.783086
+     0.822728,
+     0.804765
     ],
     "E": [
-     0.858659,
-     0.848987
+     0.859852,
+     0.843037
     ],
     "H": [
-     0.915253,
-     0.924805
+     0.919474,
+     0.927988
     ],
     "N": [
-     0.822544,
-     0.847517
+     0.834452,
+     0.856235
     ],
     "O": [
-     0.891595,
-     0.867123
+     0.89498,
+     0.866231
     ]
    },
    "google_gemini-helium@direct#low": {
     "A": [
-     0.665278,
-     0.806118
+     0.674584,
+     0.810029
     ],
     "C": [
-     0.803252,
-     0.781955
+     0.823471,
+     0.802481
     ],
     "E": [
-     0.834992,
-     0.849719
+     0.836839,
+     0.842913
     ],
     "H": [
-     0.923606,
-     0.921516
+     0.927215,
+     0.926603
     ],
     "N": [
-     0.83205,
-     0.855842
+     0.841585,
+     0.863295
     ],
     "O": [
-     0.889798,
-     0.864953
+     0.893231,
+     0.862319
     ]
    },
    "gpt-6-astra": {
     "A": [
-     0.675739,
-     0.806515
+     0.683956,
+     0.809735
     ],
     "C": [
-     0.799358,
-     0.769648
+     0.822931,
+     0.793802
     ],
     "E": [
-     0.832695,
-     0.84792
+     0.834858,
+     0.840915
     ],
     "H": [
-     0.906522,
-     0.916498
+     0.912031,
+     0.921536
     ],
     "N": [
-     0.830156,
-     0.858907
+     0.838737,
+     0.868177
     ],
     "O": [
-     0.889773,
-     0.866559
+     0.893248,
+     0.86255
     ]
    },
    "gpt-6.1-terra": {
     "A": [
-     0.680945,
-     0.808113
+     0.688651,
+     0.811993
     ],
     "C": [
-     0.799291,
-     0.778681
+     0.821201,
+     0.801936
     ],
     "E": [
-     0.828479,
-     0.848609
+     0.83056,
+     0.842596
     ],
     "H": [
-     0.903305,
-     0.914149
+     0.909355,
+     0.919847
     ],
     "N": [
-     0.83327,
-     0.862755
+     0.841986,
+     0.870198
     ],
     "O": [
-     0.889263,
-     0.866096
+     0.893106,
+     0.8651
     ]
    },
    "hy4": {
     "A": [
-     0.682378,
-     0.805044
+     0.690194,
+     0.809653
     ],
     "C": [
-     0.811288,
-     0.789379
+     0.831851,
+     0.807898
     ],
     "E": [
-     0.832827,
-     0.846944
+     0.834766,
+     0.842972
     ],
     "H": [
-     0.909407,
-     0.917502
+     0.914467,
+     0.923274
     ],
     "N": [
-     0.83305,
-     0.861349
+     0.840835,
+     0.867064
     ],
     "O": [
-     0.88858,
-     0.865686
+     0.892712,
+     0.863782
     ]
    },
    "hy4-flash": {
     "A": [
-     0.669198,
-     0.804591
+     0.678864,
+     0.808398
     ],
     "C": [
-     0.814969,
-     0.778908
+     0.835017,
+     0.801223
     ],
     "E": [
-     0.829296,
-     0.851225
+     0.831367,
+     0.84226
     ],
     "H": [
-     0.910421,
-     0.920407
+     0.915148,
+     0.925508
     ],
     "N": [
-     0.843225,
-     0.864842
+     0.85079,
+     0.869746
     ],
     "O": [
-     0.898662,
-     0.865034
+     0.901988,
+     0.862234
     ]
    },
    "kimi-k3.1-pro": {
     "A": [
-     0.680619,
-     0.805552
+     0.688512,
+     0.81088
     ],
     "C": [
-     0.802262,
-     0.780071
+     0.822269,
+     0.802049
     ],
     "E": [
-     0.828951,
-     0.850323
+     0.830964,
+     0.844165
     ],
     "H": [
-     0.913044,
-     0.918746
+     0.917668,
+     0.924287
     ],
     "N": [
-     0.837018,
-     0.861417
+     0.844159,
+     0.866903
     ],
     "O": [
-     0.890338,
-     0.864883
+     0.894062,
+     0.863471
     ]
    },
    "mimo-v2.6-flash": {
     "A": [
-     0.661866,
-     0.804272
+     0.673326,
+     0.806543
     ],
     "C": [
-     0.810839,
-     0.783105
+     0.829672,
+     0.802747
     ],
     "E": [
-     0.830266,
-     0.849834
+     0.832288,
+     0.844377
     ],
     "H": [
-     0.91212,
-     0.920462
+     0.916488,
+     0.925668
     ],
     "N": [
-     0.836135,
-     0.860568
+     0.843794,
+     0.866128
     ],
     "O": [
-     0.892513,
-     0.867371
+     0.896201,
+     0.863867
     ]
    },
    "minimax_minimax-m3.1-flash#low": {
     "A": [
-     0.665999,
-     0.815683
+     0.676019,
+     0.815349
     ],
     "C": [
-     0.793643,
-     0.765408
+     0.814921,
+     0.789623
     ],
     "E": [
-     0.830206,
-     0.85159
+     0.832245,
+     0.844827
     ],
     "H": [
-     0.910521,
-     0.922515
+     0.915047,
+     0.927159
     ],
     "N": [
-     0.825073,
-     0.85428
+     0.833296,
+     0.861563
     ],
     "O": [
-     0.90122,
-     0.868204
+     0.904152,
+     0.866076
     ]
    },
    "mistralai_mistral-medium-3-5": {
     "A": [
-     0.672283,
-     0.802554
+     0.681541,
+     0.807382
     ],
     "C": [
-     0.793435,
-     0.770813
+     0.814877,
+     0.794835
     ],
     "E": [
-     0.829237,
-     0.846844
+     0.831273,
+     0.84012
     ],
     "H": [
-     0.914173,
-     0.914926
+     0.918381,
+     0.920087
     ],
     "N": [
-     0.822263,
-     0.853398
+     0.830773,
+     0.860986
     ],
     "O": [
-     0.880121,
-     0.854086
+     0.885216,
+     0.85309
     ]
    },
    "openai_gpt-5.6-luna": {
     "A": [
-     0.663047,
-     0.800139
+     0.672515,
+     0.802867
     ],
     "C": [
-     0.802489,
-     0.779686
+     0.822432,
+     0.801265
     ],
     "E": [
-     0.827927,
-     0.849462
+     0.830106,
+     0.844795
     ],
     "H": [
-     0.915001,
-     0.919557
+     0.919374,
+     0.924592
     ],
     "N": [
-     0.833427,
-     0.862897
+     0.841245,
+     0.866934
     ],
     "O": [
-     0.889263,
-     0.865772
+     0.893106,
+     0.8639
     ]
    },
    "openai_gpt-6-luna#low": {
     "A": [
-     0.669828,
-     0.805766
+     0.678634,
+     0.811029
     ],
     "C": [
-     0.806623,
-     0.777328
+     0.827646,
+     0.798894
     ],
     "E": [
-     0.823479,
-     0.845006
+     0.825915,
+     0.839369
     ],
     "H": [
-     0.914306,
-     0.918409
+     0.918801,
+     0.923755
     ],
     "N": [
-     0.838081,
-     0.864858
+     0.845139,
+     0.867631
     ],
     "O": [
-     0.893756,
-     0.867846
+     0.897191,
+     0.862744
     ]
    },
    "openai_gpt-6.1-sol#low": {
     "A": [
-     0.678044,
-     0.807505
+     0.685986,
+     0.809024
     ],
     "C": [
-     0.799358,
-     0.772334
+     0.822931,
+     0.794205
     ],
     "E": [
-     0.828987,
-     0.846243
+     0.831261,
+     0.838957
     ],
     "H": [
-     0.907198,
-     0.916771
+     0.912552,
+     0.921788
     ],
     "N": [
-     0.842229,
-     0.861933
+     0.848694,
+     0.867704
     ],
     "O": [
-     0.891189,
-     0.869492
+     0.894698,
+     0.866192
     ]
    },
    "qwen3.6": {
     "A": [
-     0.66903,
-     0.813553
+     0.67973,
+     0.815888
     ],
     "C": [
-     0.821878,
-     0.778458
+     0.839546,
+     0.800773
     ],
     "E": [
-     0.82848,
-     0.853292
+     0.830472,
+     0.846075
     ],
     "H": [
-     0.902565,
-     0.915609
+     0.907615,
+     0.920199
     ],
     "N": [
-     0.822263,
-     0.856482
+     0.830773,
+     0.861816
     ],
     "O": [
-     0.89117,
-     0.868532
+     0.894896,
+     0.863726
     ]
    },
    "qwen3.8-flash": {
     "A": [
-     0.664667,
-     0.803452
+     0.674177,
+     0.80648
     ],
     "C": [
-     0.800899,
-     0.782546
+     0.822057,
+     0.804418
     ],
     "E": [
-     0.834809,
-     0.847064
+     0.836883,
+     0.841045
     ],
     "H": [
-     0.910787,
-     0.91975
+     0.915338,
+     0.924924
     ],
     "N": [
-     0.831991,
-     0.861547
+     0.839754,
+     0.867475
     ],
     "O": [
-     0.888318,
-     0.866668
+     0.891804,
+     0.862898
     ]
    },
    "qwen4-35b-a3b": {
     "A": [
-     0.672541,
-     0.809701
+     0.68171,
+     0.808217
     ],
     "C": [
-     0.811073,
-     0.786408
+     0.829894,
+     0.806059
     ],
     "E": [
-     0.811434,
-     0.834834
+     0.813558,
+     0.827429
     ],
     "H": [
-     0.906884,
-     0.916619
+     0.9116,
+     0.921811
     ],
     "N": [
-     0.835138,
-     0.858578
+     0.842465,
+     0.864776
     ],
     "O": [
-     0.893444,
-     0.865235
+     0.896965,
+     0.86512
     ]
    },
    "qwen4-max": {
     "A": [
-     0.668831,
-     0.805582
+     0.678103,
+     0.811295
     ],
     "C": [
-     0.815493,
-     0.78578
+     0.834496,
+     0.805912
     ],
     "E": [
-     0.82979,
-     0.848333
+     0.83177,
+     0.84153
     ],
     "H": [
-     0.911083,
-     0.919587
+     0.915703,
+     0.924798
     ],
     "N": [
-     0.831955,
-     0.859243
+     0.840172,
+     0.863854
     ],
     "O": [
-     0.890544,
-     0.866526
+     0.89408,
+     0.864534
     ]
    },
    "qwen_qwen3.8-max-0902#low": {
     "A": [
-     0.670206,
-     0.808139
+     0.679098,
+     0.81046
     ],
     "C": [
-     0.800791,
-     0.779556
+     0.821852,
+     0.80164
     ],
     "E": [
-     0.814828,
-     0.835605
+     0.817092,
+     0.827507
     ],
     "H": [
-     0.910752,
-     0.921514
+     0.915294,
+     0.92554
     ],
     "N": [
-     0.829932,
-     0.857244
+     0.839421,
+     0.864825
     ],
     "O": [
-     0.891191,
-     0.868736
+     0.894574,
+     0.863683
     ]
    },
    "z-ai_glm-5.3": {
     "A": [
-     0.666916,
-     0.808343
+     0.677099,
+     0.80921
     ],
     "C": [
-     0.802658,
-     0.781798
+     0.823055,
+     0.804101
     ],
     "E": [
-     0.841946,
-     0.849643
+     0.843455,
+     0.845572
     ],
     "H": [
-     0.91328,
-     0.918598
+     0.91777,
+     0.923801
     ],
     "N": [
-     0.836267,
-     0.86012
+     0.84475,
+     0.866459
     ],
     "O": [
-     0.89442,
-     0.863812
+     0.898133,
+     0.86013
     ]
    }
   }

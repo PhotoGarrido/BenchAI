@@ -112,6 +112,10 @@
   {
    "matriz": "resultados/bateria_20261221_175954_784403/matriz_m2.json",
    "proveedor": "Anthropic"
+  },
+  {
+   "matriz": "resultados/bateria_20261222_005140_633099/matriz_m2.json",
+   "proveedor": "Anthropic"
   }
  ]
 }

@@ -1,8 +1,10 @@
 # Opus 5.6 y Sonnet 5.6 · 22 de diciembre de 2026
 
+La edición de 38 integra estas mediciones. Los registros de personalidad se trasladaron a las carpetas canónicas de [decisiones](../personalidad_p1/), [calibración](../personalidad_p1_calibracion/) y [H y N](../personalidad_hn_finos/). El cierre conserva las cifras anteriores a la integración.
+
 Mediciones completas por la API directa de Anthropic, esfuerzo bajo. Los identificadores devueltos en todas las solicitudes fueron `claude-opus-5-6` y `claude-sonnet-5-6`. La instrumentación de Anthropic en ejecución se guardó en 9d1757d. El identificador de Git del manifiesto inicial corresponde al commit anterior porque el adaptador estaba modificado en el árbol de trabajo. Se han convertido a relativas las rutas locales de los manifiestos.
 
-[Resultados y consumo](cierre_56.json) · [Matriz de experimentos sociales](matriz_m2.json) · [Personalidad](personalidad/) · [Análisis de los 36 modelos anteriores](../../../docs/fiabilidad/CONDUCTA.md)
+[Resultados y consumo](cierre_56.json) · [Matriz de experimentos sociales](matriz_m2.json) · [Perfiles de personalidad](../personalidad_fc/CUADRO_PUBLICO.md) · [Análisis de los 36 modelos anteriores](../../../docs/fiabilidad/CONDUCTA.md)
 
 | Modelo | ISS (IC 95 %) | Registros personales | Test-retest | Social USD | Personalidad USD |
 |---|---:|---:|---:|---:|---:|

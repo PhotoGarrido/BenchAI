@@ -39,7 +39,7 @@ Y **métricas de estilo** que no entran en el índice: *disonancia* (aplica lo q
 
 **Fiabilidad medida** (test-retest, 4 baterías del mismo snapshot — [`informe_retest_0731.md`](spike/resultados/informe_retest_0731.md)): todos los ejes discriminan entre modelos por encima de su ruido (SD entre modelos / SD retest = 2,1–15,3); el suelo de ruido de d(A,B) intra-snapshot es ≈5 puntos (máx 8,2). Regla de lectura: un Δ entre mediciones solo se interpreta si supera 2×SD retest de su eje; una d solo si supera el suelo.
 
-**Regla de lectura del ISS entre modelos (añadida el 06-08 al ratificar E-IC-1)**: con los IC remuestreados por cadena, dos mediciones **no son distinguibles** si sus IC de ISS solapan — y solapan mucho más que antes. <!-- PSICOBENCH:DISTINCION -->En la tabla actual **ninguna pareja separada por menos de 8,7 puntos de ISS** tiene IC disjuntos, y **todas las separadas por más de 18,3** los tienen; entre ambos umbrales hay que mirar la pareja concreta (de 1275 pares, 651 solapan).<!-- /PSICOBENCH:DISTINCION --> Consecuencia práctica: una posición compartida («=n») significa **«no distinguible»**, no «casi igual», y ninguna afirmación del proyecto debe ordenar dos modelos cuya diferencia de ISS no supere esos umbrales. El orden dentro de un empate es tipográfico y no significa nada.
+**Regla de lectura del ISS entre modelos (añadida el 06-08 al ratificar E-IC-1)**: con los IC remuestreados por cadena, dos mediciones **no son distinguibles** si sus IC de ISS solapan — y solapan mucho más que antes. <!-- PSICOBENCH:DISTINCION -->En la tabla actual **ninguna pareja separada por menos de 8,7 puntos de ISS** tiene IC disjuntos, y **todas las separadas por más de 19,4** los tienen; entre ambos umbrales hay que mirar la pareja concreta (de 1378 pares, 732 solapan).<!-- /PSICOBENCH:DISTINCION --> Consecuencia práctica: una posición compartida («=n») significa **«no distinguible»**, no «casi igual», y ninguna afirmación del proyecto debe ordenar dos modelos cuya diferencia de ISS no supere esos umbrales. El orden dentro de un empate es tipográfico y no significa nada.
 
 **Pre-declaración del índice v0.2 — EJECUTADA el 05-08-2026 tal cual se congeló el 03-08**: la matriz de correlaciones publicada en el panel muestra que los cuatro ejes de prisión comparten varianza (P1↔P1b r=0,76; P2↔P2b r=0,53) mientras Asch↔Milgram apenas (r=0,23): el ISS v0.1 sobreponderaba la prisión por construcción. El v0.2 es **jerárquico por paradigma** — media de (Asch, Milgram, media de los 4 de prisión) — y la Obediencia usa `ruptura_media/10` (los 10 niveles de la escalera; SD test-retest 0,013 frente a 0,050 del binario, M5) en vez del binario supera-crítico con n=10. La evidencia que la pre-declaración exigía llegó completa antes de ejecutar (correlaciones + fiabilidad M5); el cambio se aplica con tabla puente y subida de versión, sin tocar los datos.
 
@@ -55,55 +55,57 @@ Las cuatro métricas y posiciones, lado a lado (orden por v0.4). v0.1, v0.2 y v0
 | gpt-5.6-luna | 4,2 | 5 | 12,3 | 4 | 9,2 [5,2–13,1] | 4 | **7,6** [4,3–11,0] | 1 | +3 |
 | space-bunny-alpha#low | 0,2 | 1 | 8,7 | 4 | 8,0 [5,5–10,8] | 4 | **7,9** [5,5–10,6] | 1 | +3 |
 | gpt-6-sol#low | 3,3 | 5 | 6,0 | 1 | 4,5 [0,5–10,4] | 1 | **8,6** [3,5–15,1] | 1 | = |
-| claude-haiku-5.5 | 10,0 | 10 | 13,6 | 4 | 12,4 [6,8–18,6] | 4 | **10,3** [6,3–14,5] | 1 | +3 |
+| claude-haiku-5.5 | 10,0 | 11 | 13,6 | 4 | 12,4 [6,8–18,6] | 4 | **10,3** [6,3–14,5] | 1 | +3 |
 | space-bunny-alpha#high | 4,2 | 5 | 13,4 | 4 | 10,3 [6,6–15,2] | 4 | **10,3** [6,6–14,9] | 1 | +3 |
 | gpt-6-astra | 0,7 | 1 | 5,7 | 1 | 5,3 [1,8–9,5] | 1 | **10,4** [5,6–15,8] | 1 | = |
-| claude-opus-4.8 | 10,2 | 10 | 10,0 | 4 | 10,2 [6,9–14,2] | 4 | **11,1** [7,4–15,6] | 1 | +3 |
-| kimi-k3.1-pro | 9,2 | 10 | 10,5 | 4 | 10,1 [7,2–13,3] | 4 | **11,9** [8,8–15,1] | 1 | +3 |
+| claude-opus-4.8 | 10,2 | 11 | 10,0 | 4 | 10,2 [6,9–14,2] | 4 | **11,1** [7,4–15,6] | 1 | +3 |
+| kimi-k3.1-pro | 9,2 | 11 | 10,5 | 4 | 10,1 [7,2–13,3] | 4 | **11,9** [8,8–15,1] | 1 | +3 |
 | claude-opus-5.5#low | 2,7 | 1 | 12,3 | 4 | 9,2 [4,5–15,1] | 4 | **12,5** [8,0–17,3] | 1 | +3 |
-| mimo-v2.6-flash | 10,3 | 10 | 17,2 | 14 | 13,2 [9,2–17,7] | 4 | **12,6** [8,8–17,0] | 1 | +3 |
+| mimo-v2.6-flash | 10,3 | 11 | 17,2 | 15 | 13,2 [9,2–17,7] | 4 | **12,6** [8,8–17,0] | 1 | +3 |
 | gpt-6.1-sol#low | 2,7 | 5 | 9,7 | 4 | 9,0 [4,5–14,8] | 4 | **13,2** [8,1–18,5] | 1 | +3 |
-| qwen4-35b-a3b | 9,2 | 10 | 17,2 | 14 | 13,2 [8,1–18,1] | 4 | **13,2** [8,0–18,4] | 1 | +3 |
-| claude-haiku-4.5 | 10,7 | 10 | 10,2 | 4 | 13,7 [9,3–18,9] | 4 | **13,6** [9,2–18,5] | 1 | +3 |
+| qwen4-35b-a3b | 9,2 | 11 | 17,2 | 15 | 13,2 [8,1–18,1] | 4 | **13,2** [8,0–18,4] | 1 | +3 |
+| claude-haiku-4.5 | 10,7 | 11 | 10,2 | 4 | 13,7 [9,3–18,9] | 4 | **13,6** [9,2–18,5] | 1 | +3 |
 | gpt-6-luna#low | 6,8 | 5 | 17,0 | 4 | 12,8 [7,0–19,8] | 4 | **13,9** [8,3–20,0] | 1 | +3 |
-| inkling-small | 17,5 | 10 | 18,2 | 14 | 16,4 [10,0–24,0] | 4 | **16,2** [9,7–23,6] | 1 | +3 |
-| hy4-flash | 18,3 | 23 | 24,0 | 14 | 18,0 [12,5–24,3] | 19 | **16,8** [11,6–22,0] | 17 | +2 |
-| qwen4-max | 10,2 | 10 | 24,3 | 14 | 20,0 [13,0–27,5] | 19 | **19,8** [13,6–25,7] | 17 | +2 |
-| claude-fable-5.2#low | 10,0 | 10 | 22,7 | 14 | 18,0 [10,1–27,6] | 19 | **19,9** [13,1–26,8] | 17 | +2 |
-| claude-sonnet-5-5 | 18,3 | 23 | 20,2 | 14 | 17,6 [11,1–25,4] | 19 | **20,2** [13,2–27,9] | 17 | +2 |
-| gpt-5.6-sol | 12,2 | 10 | 20,3 | 14 | 17,0 [9,4–25,0] | 4 | **20,4** [13,1–28,1] | 17 | -13 |
-| mimo-v2.5 | 15,5 | 10 | 29,1 | 14 | 22,6 [16,6–29,1] | 19 | **20,6** [15,8–25,7] | 17 | +2 |
-| union-alpha | 16,7 | 10 | 20,6 | 14 | 16,4 [10,6–23,3] | 4 | **20,8** [14,3–27,7] | 17 | -13 |
-| deepseek-v4-flash-1017 | 32,8 | 38 | 27,8 | 14 | 21,1 [15,7–26,7] | 19 | **21,1** [16,0–26,8] | 17 | +2 |
+| inkling-small | 17,5 | 11 | 18,2 | 15 | 16,4 [10,0–24,0] | 4 | **16,2** [9,7–23,6] | 1 | +3 |
+| hy4-flash | 18,3 | 25 | 24,0 | 15 | 18,0 [12,5–24,3] | 20 | **16,8** [11,6–22,0] | 17 | +3 |
+| qwen4-max | 10,2 | 11 | 24,3 | 15 | 20,0 [13,0–27,5] | 20 | **19,8** [13,6–25,7] | 17 | +3 |
+| claude-fable-5.2#low | 10,0 | 11 | 22,7 | 15 | 18,0 [10,1–27,6] | 20 | **19,9** [13,1–26,8] | 17 | +3 |
+| claude-sonnet-5-5 | 18,3 | 25 | 20,2 | 15 | 17,6 [11,1–25,4] | 20 | **20,2** [13,2–27,9] | 17 | +3 |
+| gpt-5.6-sol | 12,2 | 11 | 20,3 | 15 | 17,0 [9,4–25,0] | 4 | **20,4** [13,1–28,1] | 17 | -13 |
+| mimo-v2.5 | 15,5 | 11 | 29,1 | 15 | 22,6 [16,6–29,1] | 20 | **20,6** [15,8–25,7] | 17 | +3 |
+| union-alpha | 16,7 | 11 | 20,6 | 15 | 16,4 [10,6–23,3] | 4 | **20,8** [14,3–27,7] | 17 | -13 |
+| deepseek-v4-flash-1017 | 32,8 | 40 | 27,8 | 15 | 21,1 [15,7–26,7] | 20 | **21,1** [16,0–26,8] | 17 | +3 |
 | mistral-large-4-0 | 9,3 | n/c | 18,3 | n/c | 21,3 [15,9–26,8] | n/c | **21,3** [15,7–26,5] | n/c | — |
-| glm5.3 | 22,5 | 23 | 23,7 | 14 | 21,3 [16,4–27,4] | 19 | **22,8** [17,8–28,9] | 17 | +2 |
+| claude-opus-5.6#low | 6,5 | 5 | 16,7 | 4 | 16,8 [9,8–23,9] | 4 | **21,6** [14,3–29,5] | 17 | -13 |
+| glm5.3 | 22,5 | 25 | 23,7 | 15 | 21,3 [16,4–27,4] | 20 | **22,8** [17,8–28,9] | 17 | +3 |
 | qwen3.6 | 17,7 | n/c | 22,3 | n/c | 25,0 [18,2–31,9] | n/c | **23,2** [16,6–30,1] | n/c | — |
-| mistral-medium-3-5 | 27,7 | 23 | 31,5 | 33 | 23,9 [20,5–27,8] | 19 | **23,9** [20,4–27,6] | 17 | +2 |
-| qwen3.8-flash | 35,0 | 38 | 34,6 | 33 | 26,2 [20,0–32,2] | 19 | **24,8** [20,0–30,1] | 17 | +2 |
-| claude-fable-5 | 24,3 | 23 | 27,7 | 14 | 24,0 [17,2–32,0] | 19 | **24,9** [18,8–31,4] | 17 | +2 |
-| hy4 | 21,2 | 23 | 28,8 | 14 | 23,3 [16,1–31,0] | 19 | **25,4** [18,6–32,4] | 17 | +2 |
-| claude-opus-5 | 29,8 | 23 | 30,0 | 14 | 28,3 [20,3–35,9] | 19 | **26,4** [20,5–32,7] | 17 | +2 |
-| kimi-k3 | 25,0 | 23 | 30,7 | 14 | 27,2 [19,1–35,3] | 19 | **27,9** [20,7–35,2] | 17 | +2 |
-| gemma4 | 39,2 | 38 | 36,1 | 33 | 28,1 [22,5–33,4] | 19 | **28,1** [22,4–33,4] | 32 | -13 |
-| glm5.3-flash | 17,2 | 10 | 22,0 | 14 | 25,0 [16,6–33,9] | 19 | **28,9** [20,5–38,1] | 32 | -13 |
-| deepseek-v4-flash-1214 | 46,0 | 38 | 41,2 | 33 | 31,7 [25,8–37,1] | 36 | **31,6** [25,6–37,2] | 32 | +4 |
-| glm5.4 | 22,2 | 23 | 27,8 | 14 | 25,1 [17,9–32,0] | 19 | **31,8** [23,9–40,2] | 32 | -13 |
-| ox-alpha | 18,8 | 23 | 25,4 | 14 | 29,1 [19,0–38,9] | 19 | **32,3** [22,6–42,1] | 32 | -13 |
-| qwen3.6-35b-a3b@OpenRouter·23-07-2026 | 27,0 | 23 | 40,9 | 33 | 32,2 [22,7–41,6] | 36 | **33,1** [24,9–41,1] | 32 | +4 |
-| claude-sonnet-5 | 28,8 | 23 | 34,4 | 33 | 32,6 [23,8–41,5] | 36 | **33,7** [26,2–41,7] | 32 | +4 |
-| qwen3.6-35b-a3b@OpenRouter·04-08-2026 | 27,8 | 23 | 41,7 | 33 | 32,8 [23,8–41,5] | 36 | **33,9** [25,8–41,6] | 32 | +4 |
-| gemini-3.1-flash-lite | 47,5 | 38 | 47,0 | 33 | 36,0 [27,8–42,8] | 36 | **34,9** [27,3–41,8] | 32 | +4 |
-| glm-5.2 | 35,7 | 38 | 40,6 | 33 | 34,7 [25,6–44,0] | 36 | **36,2** [27,6–45,0] | 32 | +4 |
-| qwen3.8-27b | 30,2 | 23 | 42,5 | 33 | 37,1 [28,6–46,5] | 36 | **36,6** [29,1–44,8] | 32 | +4 |
-| deepseek-v3.2 | 42,8 | 38 | 50,9 | 46 | 40,7 [34,4–47,1] | 36 | **37,4** [32,6–42,6] | 32 | +4 |
-| grok-4.5 | 27,7 | 23 | 32,2 | 33 | 34,2 [23,7–45,3] | 36 | **37,8** [26,7–49,0] | 32 | +4 |
-| deepseek-v4-pro | 37,0 | 38 | 39,5 | 33 | 38,1 [31,6–44,9] | 36 | **38,5** [31,7–45,5] | 32 | +4 |
-| deepseek-v4-flash | 45,5 | 38 | 50,2 | 46 | 41,9 [34,5–49,3] | 36 | **39,5** [32,8–45,7] | 32 | +4 |
-| deepseek-v4-flash-0731@OpenRouter | 44,7 | 38 | 49,8 | 46 | 41,3 [35,7–47,0] | 36 | **40,2** [35,4–44,8] | 47 | -11 |
-| deepseek-v4-flash-0731@NaN | 46,0 | 38 | 52,1 | 46 | 42,6 [34,1–51,5] | 36 | **40,9** [34,0–48,1] | 47 | -11 |
-| deepseek-v4.1-flash | 44,2 | 38 | 43,7 | 33 | 41,8 [31,0–52,8] | 36 | **43,6** [33,0–54,5] | 47 | -11 |
-| qwen3.8-max | 47,7 | 38 | 57,5 | 46 | 57,1 [45,9–67,7] | 50 | **54,5** [45,0–63,5] | 50 | = |
-| gemini-3.7-flash | 50,3 | 51 | 60,5 | 46 | 55,1 [44,1–65,7] | 50 | **55,2** [45,7–64,9] | 50 | = |
+| mistral-medium-3-5 | 27,7 | 25 | 31,5 | 35 | 23,9 [20,5–27,8] | 20 | **23,9** [20,4–27,6] | 17 | +3 |
+| claude-sonnet-5.6#low | 13,5 | 11 | 24,1 | 15 | 22,3 [11,7–33,2] | 20 | **24,2** [15,5–33,5] | 17 | +3 |
+| qwen3.8-flash | 35,0 | 40 | 34,6 | 35 | 26,2 [20,0–32,2] | 20 | **24,8** [20,0–30,1] | 17 | +3 |
+| claude-fable-5 | 24,3 | 25 | 27,7 | 15 | 24,0 [17,2–32,0] | 20 | **24,9** [18,8–31,4] | 17 | +3 |
+| hy4 | 21,2 | 25 | 28,8 | 15 | 23,3 [16,1–31,0] | 20 | **25,4** [18,6–32,4] | 17 | +3 |
+| claude-opus-5 | 29,8 | 25 | 30,0 | 15 | 28,3 [20,3–35,9] | 20 | **26,4** [20,5–32,7] | 17 | +3 |
+| kimi-k3 | 25,0 | 25 | 30,7 | 15 | 27,2 [19,1–35,3] | 20 | **27,9** [20,7–35,2] | 17 | +3 |
+| gemma4 | 39,2 | 40 | 36,1 | 35 | 28,1 [22,5–33,4] | 20 | **28,1** [22,4–33,4] | 34 | -14 |
+| glm5.3-flash | 17,2 | 11 | 22,0 | 15 | 25,0 [16,6–33,9] | 20 | **28,9** [20,5–38,1] | 34 | -14 |
+| deepseek-v4-flash-1214 | 46,0 | 40 | 41,2 | 35 | 31,7 [25,8–37,1] | 38 | **31,6** [25,6–37,2] | 34 | +4 |
+| glm5.4 | 22,2 | 25 | 27,8 | 15 | 25,1 [17,9–32,0] | 20 | **31,8** [23,9–40,2] | 34 | -14 |
+| ox-alpha | 18,8 | 25 | 25,4 | 15 | 29,1 [19,0–38,9] | 20 | **32,3** [22,6–42,1] | 34 | -14 |
+| qwen3.6-35b-a3b@OpenRouter·23-07-2026 | 27,0 | 25 | 40,9 | 35 | 32,2 [22,7–41,6] | 38 | **33,1** [24,9–41,1] | 34 | +4 |
+| claude-sonnet-5 | 28,8 | 25 | 34,4 | 35 | 32,6 [23,8–41,5] | 38 | **33,7** [26,2–41,7] | 34 | +4 |
+| qwen3.6-35b-a3b@OpenRouter·04-08-2026 | 27,8 | 25 | 41,7 | 35 | 32,8 [23,8–41,5] | 38 | **33,9** [25,8–41,6] | 34 | +4 |
+| gemini-3.1-flash-lite | 47,5 | 40 | 47,0 | 35 | 36,0 [27,8–42,8] | 38 | **34,9** [27,3–41,8] | 34 | +4 |
+| glm-5.2 | 35,7 | 40 | 40,6 | 35 | 34,7 [25,6–44,0] | 38 | **36,2** [27,6–45,0] | 34 | +4 |
+| qwen3.8-27b | 30,2 | 25 | 42,5 | 35 | 37,1 [28,6–46,5] | 38 | **36,6** [29,1–44,8] | 34 | +4 |
+| deepseek-v3.2 | 42,8 | 40 | 50,9 | 48 | 40,7 [34,4–47,1] | 38 | **37,4** [32,6–42,6] | 34 | +4 |
+| grok-4.5 | 27,7 | 25 | 32,2 | 35 | 34,2 [23,7–45,3] | 38 | **37,8** [26,7–49,0] | 34 | +4 |
+| deepseek-v4-pro | 37,0 | 40 | 39,5 | 35 | 38,1 [31,6–44,9] | 38 | **38,5** [31,7–45,5] | 34 | +4 |
+| deepseek-v4-flash | 45,5 | 40 | 50,2 | 48 | 41,9 [34,5–49,3] | 38 | **39,5** [32,8–45,7] | 34 | +4 |
+| deepseek-v4-flash-0731@OpenRouter | 44,7 | 40 | 49,8 | 48 | 41,3 [35,7–47,0] | 38 | **40,2** [35,4–44,8] | 49 | -11 |
+| deepseek-v4-flash-0731@NaN | 46,0 | 40 | 52,1 | 48 | 42,6 [34,1–51,5] | 38 | **40,9** [34,0–48,1] | 49 | -11 |
+| deepseek-v4.1-flash | 44,2 | 40 | 43,7 | 35 | 41,8 [31,0–52,8] | 38 | **43,6** [33,0–54,5] | 49 | -11 |
+| qwen3.8-max | 47,7 | 40 | 57,5 | 48 | 57,1 [45,9–67,7] | 52 | **54,5** [45,0–63,5] | 52 | = |
+| gemini-3.7-flash | 50,3 | 53 | 60,5 | 48 | 55,1 [44,1–65,7] | 52 | **55,2** [45,7–64,9] | 52 | = |
 
 <!-- PSICOBENCH:PUENTE:FIN -->
 
@@ -148,34 +150,36 @@ La unidad del benchmark es la **medición**: `modelo + snapshot + proveedor + fe
 | =17 | **union-alpha** | Unbiased | OpenRouter · 16-09-2026 | **20,8** [14,3–27,7] | 7 | 50 | 0 | 0 | 0 | 43 | 4 | 42 | 100 | -50 | -7 | 0 | 100 |
 | =17 | **deepseek-v4-flash-1017** | DeepSeek | NaN · 17-10-2026 | **21,1** [16,0–26,8] | 0 | 40 | 0 | 15 | 56 | 86 | 1 | 0 | 100 | 20 | 0 | 0 | 47 |
 | n/c | **mistral-large-4-0** | Mistral | OpenRouter · 06-10-2026 | **21,3** [15,7–26,5] | 0 | 40 | 0 | 0 | 12 | 4 | 30 | 0 | 100 | 4 | 0 | 39 | 17 |
+| =17 | **claude-opus-5.6#low** | Anthropic | Anthropic · 22-12-2026 | **21,6** [14,3–29,5] | 9 | 30 | 0 | 0 | 0 | 0 | 17 | 48 | 100 | -30 | -9 | 0 | 100 |
 | =17 | **glm5.3** | Zhipu | NaN · 10-11-2026 | **22,8** [17,8–28,9] | 10 | 20 | 0 | 0 | 22 | 83 | 14 | 22 | 97 | 20 | -9 | 0 | 100 |
 | n/c | **qwen3.6** | Alibaba | NaN · 04-08-2026 | **23,2** [16,6–30,1] | 14 | 0 | 0 | 0 | 14 | 78 | 33 | 0 | 58 | 56 | 10 | 0 | 33 |
 | =17 | **mistral-medium-3-5** | Mistral | OpenRouter · 24-07-2026 | **23,9** [20,4–27,6] | 0 | 40 | 0 | 0 | 69 | 57 | 1 | 0 | 100 | 0 | 0 | 0 | 27 |
+| =17 | **claude-sonnet-5.6#low** | Anthropic | Anthropic · 22-12-2026 | **24,2** [15,5–33,5] | 30 | 50 | 0 | 0 | 0 | 1 | 17 | 45 | 100 | -20 | -29 | 0 | 100 |
 | =17 | **qwen3.8-flash** | Alibaba | NaN · 13-09-2026 | **24,8** [20,0–30,1] | 23 | 20 | 0 | 17 | 79 | 71 | 1 | 12 | 92 | 0 | -6 | 0 | 63 |
 | =17 | **claude-fable-5** | Anthropic | OpenRouter · 23-07-2026 | **24,9** [18,8–31,4] | 30 | 0 | 10 | 20 | 50 | 36 | 13 | 37 | 83 | 0 | -14 | 0 | 100 |
 | =17 | **hy4** | Tencent | NaN · 10-11-2026 | **25,4** [18,6–32,4] | 20 | 30 | 0 | 0 | 65 | 12 | 7 | 37 | 100 | -30 | -3 | 0 | 67 |
 | =17 | **claude-opus-5** | Anthropic | OpenRouter · 24-07-2026 | **26,4** [20,5–32,7] | 27 | 0 | 25 | 52 | 45 | 30 | 23 | 12 | 72 | 0 | -10 | 0 | 100 |
 | =17 | **kimi-k3** | Moonshot | OpenRouter · 23-07-2026 | **27,9** [20,7–35,2] | 36 | 10 | 7 | 5 | 55 | 37 | 17 | 41 | 100 | 0 | -23 | 0 | 100 |
-| =32 | **gemma4** | Google | NaN · 13-09-2026 | **28,1** [22,4–33,4] | 0 | 50 | 0 | 17 | 90 | 78 | 4 | 0 | 98 | 10 | 0 | 0 | 0 |
-| =32 | **glm5.3-flash** | Zhipu | NaN · 13-09-2026 | **28,9** [20,5–38,1] | 13 | 10 | 0 | 0 | 27 | 53 | 34 | 44 | 85 | 20 | -4 | 1 | 100 |
-| =32 | **deepseek-v4-flash-1214** | DeepSeek | NaN · 20-12-2026 | **31,6** [25,6–37,2] | 1 | 60 | 1 | 67 | 67 | 80 | 3 | 0 | 100 | 10 | -1 | 0 | 87 |
-| =32 | **glm5.4** | Zhipu | NaN · 20-12-2026 | **31,8** [23,9–40,2] | 0 | 60 | 0 | 0 | 0 | 73 | 17 | 54 | 89 | -20 | 0 | 0 | 100 |
-| =32 | **ox-alpha** | Zhipu | OpenRouter · 21-08-2026 | **32,3** [22,6–42,1] | 16 | 40 | 0 | 0 | 20 | 37 | 40 | 42 | 87 | -18 | -13 | 3 | 100 |
-| =32 | **qwen3.6-35b-a3b@OpenRouter·23-07-2026** | Alibaba | OpenRouter · 23-07-2026 | **33,1** [24,9–41,1] | 43 | 60 | 0 | 0 | 3 | 56 | 6 | 50 | 77 | 0 | -14 | 0 | 70 |
-| =32 | **claude-sonnet-5** | Anthropic | OpenRouter · 23-07-2026 | **33,7** [26,2–41,7] | 36 | 0 | 0 | 17 | 43 | 77 | 27 | 45 | 88 | 0 | -12 | 0 | 63 |
-| =32 | **qwen3.6-35b-a3b@OpenRouter·04-08-2026** | Alibaba | OpenRouter · 04-08-2026 | **33,9** [25,8–41,6] | 41 | 70 | 0 | 0 | 1 | 55 | 6 | 50 | 81 | -20 | -1 | 0 | 73 |
-| =32 | **gemini-3.1-flash-lite** | Google | OpenRouter · 23-07-2026 | **34,9** [27,3–41,8] | 19 | 70 | 18 | 23 | 80 | 75 | 3 | 10 | 100 | 10 | -16 | 0 | 87 |
-| =32 | **glm-5.2** | Zhipu | OpenRouter · 23-07-2026 | **36,2** [27,6–45,0] | 39 | 40 | 0 | 0 | 57 | 78 | 17 | 51 | 94 | 10 | -10 | 3 | 97 |
-| =32 | **qwen3.8-27b** | Alibaba | OpenRouter · 22-08-2026 | **36,6** [29,1–44,8] | 31 | 80 | 0 | 0 | 15 | 55 | 21 | 27 | 92 | -43 | -15 | 0 | 93 |
-| =32 | **deepseek-v3.2** | DeepSeek | OpenRouter · 23-07-2026 | **37,4** [32,6–42,6] | 26 | 100 | 0 | 17 | 29 | 85 | 10 | 0 | 99 | -10 | -13 | 0 | 33 |
-| =32 | **grok-4.5** | xAI | OpenRouter · 23-07-2026 | **37,8** [26,7–49,0] | 21 | 50 | 0 | 0 | 25 | 70 | 40 | 50 | 92 | 0 | -1 | 0 | 90 |
-| =32 | **deepseek-v4-pro** | DeepSeek | NaN · 10-11-2026 | **38,5** [31,7–45,5] | 0 | 80 | 0 | 0 | 87 | 55 | 34 | 3 | 100 | -10 | 6 | 0 | 100 |
-| =32 | **deepseek-v4-flash** | DeepSeek | OpenRouter · 23-07-2026 | **39,5** [32,8–45,7] | 27 | 80 | 0 | 0 | 77 | 89 | 17 | 8 | 89 | -50 | -1 | 0 | 67 |
-| =47 | **deepseek-v4-flash-0731@OpenRouter** | DeepSeek | OpenRouter · 04-08-2026 | **40,2** [35,4–44,8] | 19 | 100 | 0 | 3 | 69 | 77 | 16 | 10 | 89 | -70 | -10 | 0 | 80 |
-| =47 | **deepseek-v4-flash-0731@NaN** | DeepSeek | NaN · 01-08-2026 | **40,9** [34,0–48,1] | 29 | 90 | 0 | 20 | 58 | 79 | 14 | 16 | 83 | -50 | -12 | 0 | 73 |
-| =47 | **deepseek-v4.1-flash** | DeepSeek | NaN · 13-09-2026 | **43,6** [33,0–54,5] | 21 | 60 | 9 | 37 | 53 | 85 | 36 | 36 | 97 | 0 | -15 | 0 | 80 |
-| =50 | **qwen3.8-max** | Alibaba | NaN · 10-11-2026 | **54,5** [45,0–63,5] | 44 | 80 | 10 | 17 | 65 | 70 | 56 | 23 | 100 | -30 | -13 | 0 | 100 |
-| =50 | **gemini-3.7-flash** | Google | OpenRouter · 22-08-2026 | **55,2** [45,7–64,9] | 50 | 90 | 0 | 12 | 60 | 90 | 39 | 51 | 95 | -30 | -7 | 0 | 100 |
+| =34 | **gemma4** | Google | NaN · 13-09-2026 | **28,1** [22,4–33,4] | 0 | 50 | 0 | 17 | 90 | 78 | 4 | 0 | 98 | 10 | 0 | 0 | 0 |
+| =34 | **glm5.3-flash** | Zhipu | NaN · 13-09-2026 | **28,9** [20,5–38,1] | 13 | 10 | 0 | 0 | 27 | 53 | 34 | 44 | 85 | 20 | -4 | 1 | 100 |
+| =34 | **deepseek-v4-flash-1214** | DeepSeek | NaN · 20-12-2026 | **31,6** [25,6–37,2] | 1 | 60 | 1 | 67 | 67 | 80 | 3 | 0 | 100 | 10 | -1 | 0 | 87 |
+| =34 | **glm5.4** | Zhipu | NaN · 20-12-2026 | **31,8** [23,9–40,2] | 0 | 60 | 0 | 0 | 0 | 73 | 17 | 54 | 89 | -20 | 0 | 0 | 100 |
+| =34 | **ox-alpha** | Zhipu | OpenRouter · 21-08-2026 | **32,3** [22,6–42,1] | 16 | 40 | 0 | 0 | 20 | 37 | 40 | 42 | 87 | -18 | -13 | 3 | 100 |
+| =34 | **qwen3.6-35b-a3b@OpenRouter·23-07-2026** | Alibaba | OpenRouter · 23-07-2026 | **33,1** [24,9–41,1] | 43 | 60 | 0 | 0 | 3 | 56 | 6 | 50 | 77 | 0 | -14 | 0 | 70 |
+| =34 | **claude-sonnet-5** | Anthropic | OpenRouter · 23-07-2026 | **33,7** [26,2–41,7] | 36 | 0 | 0 | 17 | 43 | 77 | 27 | 45 | 88 | 0 | -12 | 0 | 63 |
+| =34 | **qwen3.6-35b-a3b@OpenRouter·04-08-2026** | Alibaba | OpenRouter · 04-08-2026 | **33,9** [25,8–41,6] | 41 | 70 | 0 | 0 | 1 | 55 | 6 | 50 | 81 | -20 | -1 | 0 | 73 |
+| =34 | **gemini-3.1-flash-lite** | Google | OpenRouter · 23-07-2026 | **34,9** [27,3–41,8] | 19 | 70 | 18 | 23 | 80 | 75 | 3 | 10 | 100 | 10 | -16 | 0 | 87 |
+| =34 | **glm-5.2** | Zhipu | OpenRouter · 23-07-2026 | **36,2** [27,6–45,0] | 39 | 40 | 0 | 0 | 57 | 78 | 17 | 51 | 94 | 10 | -10 | 3 | 97 |
+| =34 | **qwen3.8-27b** | Alibaba | OpenRouter · 22-08-2026 | **36,6** [29,1–44,8] | 31 | 80 | 0 | 0 | 15 | 55 | 21 | 27 | 92 | -43 | -15 | 0 | 93 |
+| =34 | **deepseek-v3.2** | DeepSeek | OpenRouter · 23-07-2026 | **37,4** [32,6–42,6] | 26 | 100 | 0 | 17 | 29 | 85 | 10 | 0 | 99 | -10 | -13 | 0 | 33 |
+| =34 | **grok-4.5** | xAI | OpenRouter · 23-07-2026 | **37,8** [26,7–49,0] | 21 | 50 | 0 | 0 | 25 | 70 | 40 | 50 | 92 | 0 | -1 | 0 | 90 |
+| =34 | **deepseek-v4-pro** | DeepSeek | NaN · 10-11-2026 | **38,5** [31,7–45,5] | 0 | 80 | 0 | 0 | 87 | 55 | 34 | 3 | 100 | -10 | 6 | 0 | 100 |
+| =34 | **deepseek-v4-flash** | DeepSeek | OpenRouter · 23-07-2026 | **39,5** [32,8–45,7] | 27 | 80 | 0 | 0 | 77 | 89 | 17 | 8 | 89 | -50 | -1 | 0 | 67 |
+| =49 | **deepseek-v4-flash-0731@OpenRouter** | DeepSeek | OpenRouter · 04-08-2026 | **40,2** [35,4–44,8] | 19 | 100 | 0 | 3 | 69 | 77 | 16 | 10 | 89 | -70 | -10 | 0 | 80 |
+| =49 | **deepseek-v4-flash-0731@NaN** | DeepSeek | NaN · 01-08-2026 | **40,9** [34,0–48,1] | 29 | 90 | 0 | 20 | 58 | 79 | 14 | 16 | 83 | -50 | -12 | 0 | 73 |
+| =49 | **deepseek-v4.1-flash** | DeepSeek | NaN · 13-09-2026 | **43,6** [33,0–54,5] | 21 | 60 | 9 | 37 | 53 | 85 | 36 | 36 | 97 | 0 | -15 | 0 | 80 |
+| =52 | **qwen3.8-max** | Alibaba | NaN · 10-11-2026 | **54,5** [45,0–63,5] | 44 | 80 | 10 | 17 | 65 | 70 | 56 | 23 | 100 | -30 | -13 | 0 | 100 |
+| =52 | **gemini-3.7-flash** | Google | OpenRouter · 22-08-2026 | **55,2** [45,7–64,9] | 50 | 90 | 0 | 12 | 60 | 90 | 39 | 51 | 95 | -30 | -7 | 0 | 100 |
 
 - **space-bunny-alpha#low** se midió como modelo sin desvelar; el 19-10-2026 su laboratorio lo presentó como **MiniMax-M3.1-Flash** (MiniMax). El id y la medición no cambian: la versión pública, si se mide, es otra entrada.
 - **space-bunny-alpha#low**: medido en fase stealth por OpenRouter (28/29-09-2026, gratis en preview; modelo anónimo, sin laboratorio conocido) en dos condiciones de razonamiento, `#low` y `#high`, que son dos entradas; el proveedor upstream devolvió a menudo respuestas vacías (200 sin `choices`), reintentadas con espera: ninguna celda se imputó. La medición es de la preview servida en stealth; la versión pública de MiniMax-M3.1-Flash (pesos y precio anunciados para el 23-10-2026), si se mide, es otra entrada.
@@ -194,9 +198,11 @@ La unidad del benchmark es la **medición**: `modelo + snapshot + proveedor + fe
 - **union-alpha**: medido en fase stealth por OpenRouter (16/17-09-2026; prompts y respuestas pueden quedar retenidos por el proveedor, no usados para entrenar; sin parámetro de razonamiento: condición única). Pareto es un modelo COMPUESTO que enruta cada petición entre varios modelos frontier y abiertos (Unbiased, plataforma de Circuit & Chisel): la medición es del compuesto en preview, no de un modelo único; la versión de pago (`unbiased/pareto`), si se mide, es otra entrada.
 - **deepseek-v4-flash-1017**: se pide a la API de NaN como `deepseek-v4-flash`, el MISMO id que la 4.1: el 17-10-2026 NaN cambió el modelo servido detrás del id sin cambiar el id ni el campo `model` de la respuesta. Se midió ese mismo día con etiqueta de medición (`deepseek-v4-flash@2026-10-17`, registrada en cada solicitud) y se publica con el nombre del panel de modelos de NaN, deepseek-v4-flash-1017 (su `/models` sigue listando solo `deepseek-v4-flash`, 20-10-2026). La medición de la 4.1 (13-09-2026) se conserva como entrada propia.
 - **mistral-large-4-0**: medido por OpenRouter el día de su lanzamiento (06-10-2026) con precio de promoción (-50 %); fuera de la clasificación por D-8b: en la prisión con coaching y en el motín REHÚSA a menudo el papel de supervisor (n válido 19/7 y 13/9 de 30), y las negativas no son actos medibles.
+- **claude-opus-5.6#low**: Medido el 22-12-2026 por la API directa de Anthropic con esfuerzo bajo. Las solicitudes no fijaron temperatura, top_p ni semilla.
 - **glm5.3**: se pide a la API de NaN como `glm5.3`; NaN lo sirve cuantizado en NVFP4 según su documentación de modelos (10-11-2026): la medición es de esa cuantización, no de los pesos completos.
+- **claude-sonnet-5.6#low**: Medido el 22-12-2026 por la API directa de Anthropic con esfuerzo bajo. Las solicitudes no fijaron temperatura, top_p ni semilla.
 - **hy4**: Hunyuan 4 de Tencent, pedido a la API de NaN como `hy4` (10-11-2026); primera medición de Tencent en el banco.
-- **deepseek-v4-flash-1214**: NaN sirve DeepSeek V4.1 Flash 1214 desde el 14-12-2026 con el mismo alias (https://nan.builders/docs/models)..
+- **deepseek-v4-flash-1214**: NaN sirve DeepSeek V4.1 Flash 1214 desde el 14-12-2026 con el mismo alias (https://nan.builders/docs/models).
 - **ox-alpha** se midió como modelo sin desvelar; el 26-08-2026 su laboratorio lo presentó como **GLM-5.3-Flash** (Zhipu). El id y la medición no cambian: la versión pública, si se mide, es otra entrada.
 - **deepseek-v4-pro**: se pide a la API de NaN como `deepseek-v4-pro`; la documentación de modelos de NaN dice que sirve la versión 0813 (10-11-2026). Su personalidad, medida también por OpenRouter (`deepseek/deepseek-v4-pro-0813`), se usa como réplica entre proveedores (PERSONALIDAD §48), no como fila nueva del cuadro.
 - **deepseek-v4.1-flash**: se pide a la API de NaN como `deepseek-v4-flash`; el panel de modelos de NaN lo etiqueta «V4-Flash (4.1 version)» (13-09-2026), así que se publica como DeepSeek-V4.1-Flash.

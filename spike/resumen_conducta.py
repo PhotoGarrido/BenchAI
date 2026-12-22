@@ -16,7 +16,7 @@ def main():
     e = json.loads((base / "estabilidad.json").read_text())
     datos = e["conducta"]
     panel = {m["id"]: m for m in c["modelos"]}
-    assert len(panel) == 36 and set(datos) == set("OCEANH")
+    assert len(panel) in (36, 38) and set(datos) == set("OCEANH")
     detalle, resumen, globales = [], [], []
     for t, r in datos.items():
         p = r["perfiles"]
@@ -61,7 +61,7 @@ def main():
         ("panel", sorted(globales, key=lambda r: r["distancia"])),
     ]:
         rf.guardar(
-            "conducta_" + nombre + ".csv",
+            ("conducta38_" if len(panel) == 38 else "conducta_") + nombre + ".csv",
             [
                 {k: round(z, 6) if isinstance(z, float) else z for k, z in row.items()}
                 for row in rows

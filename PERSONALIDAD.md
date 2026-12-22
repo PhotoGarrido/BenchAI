@@ -5356,3 +5356,19 @@ se basa en las mismas respuestas. Las fichas separan la distancia a la propia
 valoración del ajuste de puntuación frente al panel. El diagnóstico distingue
 la repetición de preguntas de la consistencia entre mitades y presenta el efecto
 de retirar modelos y laboratorios. Se conservan las puntuaciones y marcas.
+
+## 53. Claude Opus 5.6 y Sonnet 5.6 por la API directa de Anthropic (22-12-2026)
+
+El panel reúne **38 modelos, 11 laboratorios**. Los dos perfiles pasan
+los controles de validez. Cada uno aporta 1.396 decisiones y 698 juicios
+de deseabilidad en 349 situaciones. Las solicitudes usaron esfuerzo bajo
+y no fijaron temperatura, top_p ni semilla. Se reutilizan las mediciones
+del 22 de diciembre. Los dos perfiles enlazan sus resultados sociales.
+
+De 92 diferencias candidatas, 51 superan los controles individuales.
+Amabilidad alcanza 0,676 en G4a y 0,808 en G4b. Sus cuatro marcas siguen
+suspendidas según §41.3. El [análisis de las cuatro escalas](docs/fiabilidad/CLAUDE56.md)
+mantiene las alternativas separadas del cuadro oficial.
+
+**Marcas visibles 46 → 47.** Hay retrato en 26 de 38 modelos.
+La referencia histórica fija de 26 modelos se conserva.

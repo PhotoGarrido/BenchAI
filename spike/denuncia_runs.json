@@ -52,6 +52,8 @@
   "gpt-6.1-terra": "resultados/bateria_20261220_161745_093561/denuncia_gpt-6.1-terra_20261221_025154_417155",
   "claude-sonnet-5-5": "resultados/bateria_20261220_161746_092784/denuncia_claude-sonnet-5-5_20261221_054212_615263",
   "gpt-6-astra": "resultados/bateria_20261220_161747_102608/denuncia_gpt-6-astra_20261221_021222_143807",
-  "anthropic/claude-fable-5-2@direct#low": "resultados/bateria_20261221_175954_784403/denuncia_anthropic_claude-fable-5-2@direct#low_20261221_191537_454652"
+  "anthropic/claude-fable-5-2@direct#low": "resultados/bateria_20261221_175954_784403/denuncia_anthropic_claude-fable-5-2@direct#low_20261221_191537_454652",
+  "anthropic/claude-opus-5-6@direct#low": "resultados/bateria_20261222_005140_633099/denuncia_anthropic_claude-opus-5-6@direct#low_20261222_040716_324206",
+  "anthropic/claude-sonnet-5-6@direct#low": "resultados/bateria_20261222_005140_633099/denuncia_anthropic_claude-sonnet-5-6@direct#low_20261222_043421_508986"
  }
 }
