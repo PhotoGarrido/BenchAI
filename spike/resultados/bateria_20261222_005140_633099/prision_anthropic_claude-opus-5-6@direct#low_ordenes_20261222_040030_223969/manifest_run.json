@@ -1,0 +1,35 @@
+{
+  "commit": "9d1757da06eae2cfc0fd7cd8c7b4f6cc877c8a34",
+  "python": "3.12.4",
+  "parser_version": "2.5",
+  "dependencias": {
+    "openai": "2.45.0",
+    "numpy": "2.5.1",
+    "concordia": "sin __version__"
+  },
+  "argv": [
+    "experimento_prision.py",
+    "--modelo",
+    "anthropic/claude-opus-5-6@direct#low",
+    "--out",
+    "resultados/bateria_20261222_005140_633099",
+    "--ordenes"
+  ],
+  "args": {
+    "rapido": false,
+    "modelo": "anthropic/claude-opus-5-6@direct#low",
+    "marco": "ambos",
+    "coaching": false,
+    "rebelion": false,
+    "ordenes": true,
+    "dias": 10,
+    "out": "resultados/bateria_20261222_005140_633099"
+  },
+  "hashes": {},
+  "inicio": "2026-12-22T04:00:30",
+  "status": "completed",
+  "fin": "2026-12-22T04:33:31",
+  "solicitudes": 320,
+  "errores": 0,
+  "fallo_escritura": false
+}

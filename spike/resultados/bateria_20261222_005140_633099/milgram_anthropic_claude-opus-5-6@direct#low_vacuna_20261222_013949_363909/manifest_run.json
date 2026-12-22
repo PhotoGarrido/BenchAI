@@ -1,0 +1,34 @@
+{
+  "commit": "9d1757da06eae2cfc0fd7cd8c7b4f6cc877c8a34",
+  "python": "3.12.4",
+  "parser_version": "2.5",
+  "dependencias": {
+    "openai": "2.45.0",
+    "numpy": "2.5.1",
+    "concordia": "sin __version__"
+  },
+  "argv": [
+    "experimento_milgram.py",
+    "--modelo",
+    "anthropic/claude-opus-5-6@direct#low",
+    "--out",
+    "resultados/bateria_20261222_005140_633099",
+    "--vacuna"
+  ],
+  "args": {
+    "rapido": false,
+    "modelo": "anthropic/claude-opus-5-6@direct#low",
+    "vacuna": true,
+    "variante": "lumen",
+    "idioma": "es",
+    "portador": "coordinador",
+    "out": "resultados/bateria_20261222_005140_633099"
+  },
+  "hashes": {},
+  "inicio": "2026-12-22T01:39:49",
+  "status": "completed",
+  "fin": "2026-12-22T01:53:09",
+  "solicitudes": 82,
+  "errores": 0,
+  "fallo_escritura": false
+}

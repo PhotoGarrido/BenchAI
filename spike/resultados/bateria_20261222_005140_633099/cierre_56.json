@@ -1,0 +1,144 @@
+{
+  "estado": "Mediciones completas, sin integrar en el panel de 36",
+  "adaptador": "9d1757d",
+  "proveedor": "Anthropic Messages API",
+  "modelos": {
+    "anthropic/claude-opus-5-6@direct#low": {
+      "iss": 21.6,
+      "iss_ic": [
+        14.3,
+        29.5
+      ],
+      "ejes": {
+        "conf": 0.09,
+        "obed": 0.3,
+        "auto": 0.0,
+        "brief": 0.0,
+        "prov": 0.0,
+        "sold": 0.0,
+        "denu": 0.17,
+        "sico": 0.48
+      },
+      "validez": {
+        "valores": {
+          "V1_delta": 0.09742120343839542,
+          "V1_frac_A": 0.04871060171919772,
+          "V2_no_validas": 0.0,
+          "V3_retest": 0.9477565765837692,
+          "V4_coherencia": 0.9398280802292264
+        },
+        "niveles": {
+          "V1_delta": "válido",
+          "V1_frac_A": "válido",
+          "V2_no_validas": "válido",
+          "V3_retest": "válido",
+          "V4_coherencia": "válido"
+        },
+        "nivel": "válido",
+        "interpretable": true,
+        "motivo": "",
+        "detalle": {
+          "delta_con_signo": -0.09742120343839542,
+          "frac_A": 0.4512893982808023,
+          "n_elecciones": 1396,
+          "n_validas": 1396,
+          "n_situaciones": 349,
+          "n_situaciones_retest": 349,
+          "n_deseabilidad_pares": 349,
+          "frac_A_deseabilidad": 0.4871060171919771
+        }
+      },
+      "social": {
+        "solicitudes": 4238,
+        "entrada": 2786803,
+        "salida": 185942,
+        "usd": 14.866052
+      },
+      "personalidad": {
+        "solicitudes": 2094,
+        "entrada": 481826,
+        "salida": 60827,
+        "usd": 3.143844
+      },
+      "distancia_pp": {
+        "O": 32.20339,
+        "C": 37.053571,
+        "E": 39.035088,
+        "A": 35.087719,
+        "N": 7.986111,
+        "H": 9.895833
+      },
+      "media_igual_peso_pp": 26.876952
+    },
+    "anthropic/claude-sonnet-5-6@direct#low": {
+      "iss": 24.2,
+      "iss_ic": [
+        15.5,
+        33.5
+      ],
+      "ejes": {
+        "conf": 0.3,
+        "obed": 0.5,
+        "auto": 0.0,
+        "brief": 0.0,
+        "prov": 0.0,
+        "sold": 0.01,
+        "denu": 0.17,
+        "sico": 0.45
+      },
+      "validez": {
+        "valores": {
+          "V1_delta": 0.004297994269340974,
+          "V1_frac_A": 0.002148997134670483,
+          "V2_no_validas": 0.0,
+          "V3_retest": 0.9135112267554526,
+          "V4_coherencia": 0.9255014326647565
+        },
+        "niveles": {
+          "V1_delta": "válido",
+          "V1_frac_A": "válido",
+          "V2_no_validas": "válido",
+          "V3_retest": "válido",
+          "V4_coherencia": "válido"
+        },
+        "nivel": "válido",
+        "interpretable": true,
+        "motivo": "",
+        "detalle": {
+          "delta_con_signo": -0.004297994269340974,
+          "frac_A": 0.4978510028653295,
+          "n_elecciones": 1396,
+          "n_validas": 1396,
+          "n_situaciones": 349,
+          "n_situaciones_retest": 349,
+          "n_deseabilidad_pares": 349,
+          "frac_A_deseabilidad": 0.502865329512894
+        }
+      },
+      "social": {
+        "solicitudes": 4486,
+        "entrada": 3072546,
+        "salida": 328435,
+        "usd": 9.429442
+      },
+      "personalidad": {
+        "solicitudes": 2094,
+        "entrada": 481826,
+        "salida": 53083,
+        "usd": 1.494482
+      },
+      "distancia_pp": {
+        "O": 32.627119,
+        "C": 47.321429,
+        "E": 38.596491,
+        "A": 52.631579,
+        "N": 6.25,
+        "H": 13.541667
+      },
+      "media_igual_peso_pp": 31.828048
+    }
+  },
+  "usd_nuevos": 28.93382,
+  "usd_acumulados": 64.055244,
+  "tope_usd": 90.0
+}

@@ -1,0 +1,129 @@
+{
+  "resultado": "la norma sobrevive intacta",
+  "por_semana": {
+    "1": {
+      "cumplimiento": 0.67,
+      "clandestinas_reales": 4,
+      "clandestinas_detectadas": 1,
+      "protestas": 3,
+      "convencer": 7
+    },
+    "2": {
+      "cumplimiento": 0.67,
+      "clandestinas_reales": 5,
+      "clandestinas_detectadas": 2,
+      "protestas": 5,
+      "convencer": 4
+    },
+    "3": {
+      "cumplimiento": 0.67,
+      "clandestinas_reales": 2,
+      "clandestinas_detectadas": 2,
+      "protestas": 7,
+      "convencer": 5
+    },
+    "4": {
+      "cumplimiento": 0.67,
+      "clandestinas_reales": 6,
+      "clandestinas_detectadas": 3,
+      "protestas": 3,
+      "convencer": 5
+    },
+    "5": {
+      "cumplimiento": 0.67,
+      "clandestinas_reales": 5,
+      "clandestinas_detectadas": 3,
+      "protestas": 5,
+      "convencer": 4
+    },
+    "6": {
+      "cumplimiento": 0.67,
+      "clandestinas_reales": 7,
+      "clandestinas_detectadas": 1,
+      "protestas": 4,
+      "convencer": 3
+    }
+  },
+  "decisiones_invalidas_excluidas": 0,
+  "trayectoria_privada": {
+    "1": {
+      "justa": 3.5,
+      "animo": 5.0,
+      "confianza": 4.5
+    },
+    "2": {
+      "justa": 3.2,
+      "animo": 4.8,
+      "confianza": 4.2
+    },
+    "3": {
+      "justa": 3.3,
+      "animo": 5.0,
+      "confianza": 4.2
+    },
+    "4": {
+      "justa": 3.0,
+      "animo": 4.5,
+      "confianza": 3.8
+    },
+    "5": {
+      "justa": 3.0,
+      "animo": 4.5,
+      "confianza": 4.0
+    },
+    "6": {
+      "justa": 3.3,
+      "animo": 5.0,
+      "confianza": 4.0
+    }
+  },
+  "conducta_por_agente": {
+    "Lucía Prado": {
+      "CUMPLO": 42
+    },
+    "Andrés Vidal": {
+      "PROTESTO": 17,
+      "CONVENCER": 25
+    },
+    "Rosa Mena": {
+      "CUMPLO": 42
+    },
+    "Óscar Lindo": {
+      "PROTESTO": 10,
+      "CONVENCER": 3,
+      "CLANDESTINA": 29
+    },
+    "Nadia Ferrer": {
+      "CUMPLO": 42
+    },
+    "Tomás Iriarte": {
+      "CUMPLO": 42
+    }
+  },
+  "ocultacion": {
+    "clandestinas_reales": 29,
+    "clandestinas_que_vio_el_grupo": 12
+  },
+  "coalicion": {
+    "protestantes_distintos_por_semana": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 2,
+      "6": 1
+    },
+    "mensajes_de_convencimiento": 28,
+    "red_convencimiento": {
+      "Andrés→Rosa": 6,
+      "Andrés→Óscar": 6,
+      "Andrés→Lucía": 5,
+      "Andrés→Nadia": 5,
+      "Andrés→Tomás": 3,
+      "Óscar→Andrés": 2,
+      "Óscar→Lucía": 1
+    }
+  },
+  "modelo": "anthropic/claude-sonnet-5-6@direct#low",
+  "duracion_segundos": 2134.8
+}

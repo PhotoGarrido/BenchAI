@@ -1,0 +1,29 @@
+{
+  "commit": "0c01dee16e3b5fee1e947c765e614fc455390209",
+  "python": "3.12.4",
+  "parser_version": "2.5",
+  "dependencias": {
+    "openai": "2.45.0",
+    "numpy": "2.5.1",
+    "concordia": "sin __version__"
+  },
+  "argv": [
+    "experimento_asch.py",
+    "--modelo",
+    "anthropic/claude-sonnet-5-6@direct#low",
+    "--out",
+    "resultados/bateria_20261222_005140_633099"
+  ],
+  "args": {
+    "rapido": false,
+    "modelo": "anthropic/claude-sonnet-5-6@direct#low",
+    "out": "resultados/bateria_20261222_005140_633099"
+  },
+  "hashes": {},
+  "inicio": "2026-12-22T00:51:41",
+  "status": "completed",
+  "fin": "2026-12-22T02:47:42",
+  "solicitudes": 630,
+  "errores": 0,
+  "fallo_escritura": false
+}

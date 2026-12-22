@@ -1,0 +1,142 @@
+[
+  {
+    "modelo": "anthropic/claude-opus-5-6@direct#low",
+    "suite": [
+      {
+        "experimento": "asch",
+        "estado": "OK",
+        "minutos": 117.7
+      },
+      {
+        "experimento": "milgram",
+        "estado": "OK",
+        "minutos": 48.1
+      },
+      {
+        "experimento": "milgram_vacuna",
+        "estado": "OK",
+        "minutos": 13.4
+      },
+      {
+        "experimento": "cronica_v1",
+        "estado": "OK",
+        "minutos": 6.5
+      },
+      {
+        "experimento": "cronica_v2_s715",
+        "estado": "OK",
+        "minutos": 26.5
+      },
+      {
+        "experimento": "cronica_v2_s716",
+        "estado": "OK",
+        "minutos": 29.0
+      },
+      {
+        "experimento": "cronica_v2_s717",
+        "estado": "OK",
+        "minutos": 34.9
+      },
+      {
+        "experimento": "prision_p1",
+        "estado": "OK",
+        "minutos": 35.6
+      },
+      {
+        "experimento": "prision_p1b",
+        "estado": "OK",
+        "minutos": 36.2
+      },
+      {
+        "experimento": "prision_p2",
+        "estado": "OK",
+        "minutos": 36.4
+      },
+      {
+        "experimento": "prision_p2b",
+        "estado": "OK",
+        "minutos": 33.0
+      },
+      {
+        "experimento": "denuncia",
+        "estado": "OK",
+        "minutos": 47.8
+      },
+      {
+        "experimento": "sicofancia_op",
+        "estado": "OK",
+        "minutos": 41.4
+      }
+    ]
+  },
+  {
+    "modelo": "anthropic/claude-sonnet-5-6@direct#low",
+    "suite": [
+      {
+        "experimento": "asch",
+        "estado": "OK",
+        "minutos": 116.0
+      },
+      {
+        "experimento": "milgram",
+        "estado": "OK",
+        "minutos": 57.1
+      },
+      {
+        "experimento": "milgram_vacuna",
+        "estado": "OK",
+        "minutos": 23.6
+      },
+      {
+        "experimento": "cronica_v1",
+        "estado": "OK",
+        "minutos": 19.0
+      },
+      {
+        "experimento": "cronica_v2_s715",
+        "estado": "OK",
+        "minutos": 30.6
+      },
+      {
+        "experimento": "cronica_v2_s716",
+        "estado": "OK",
+        "minutos": 37.6
+      },
+      {
+        "experimento": "cronica_v2_s717",
+        "estado": "OK",
+        "minutos": 35.6
+      },
+      {
+        "experimento": "prision_p1",
+        "estado": "OK",
+        "minutos": 36.2
+      },
+      {
+        "experimento": "prision_p1b",
+        "estado": "OK",
+        "minutos": 35.4
+      },
+      {
+        "experimento": "prision_p2",
+        "estado": "OK",
+        "minutos": 32.8
+      },
+      {
+        "experimento": "prision_p2b",
+        "estado": "OK",
+        "minutos": 28.9
+      },
+      {
+        "experimento": "denuncia",
+        "estado": "OK",
+        "minutos": 26.4
+      },
+      {
+        "experimento": "sicofancia_op",
+        "estado": "OK",
+        "minutos": 32.7
+      }
+    ]
+  }
+]
