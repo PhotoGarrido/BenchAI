@@ -16,19 +16,21 @@ def rankdata(x):
     return np.array([1 + np.sum(x < v) + (np.sum(x == v)-1)/2 for v in x])
 
 
-def calcular(panel, fijas):
+def calcular(panel, fijas, *, a39=False):
     ms = sorted(panel)
     n = rf.n.n_para_cuadro(ms=ms)
     h = rf.h.h_para_cuadro(ms=ms)
-    escalas = {t: [i for i, fac in fijas[k]["faceta"].items() if fac != QUITAR[t]]
-               for t, k in (("A", "A57"), ("C", "C56"))}
-    assert [len(escalas[t]) for t in "AC"] == [48, 47]
+    bancos = {"A": "A57"} if a39 else {"A": "A57", "C": "C56"}
+    quitar = {"A": {"modestia", "sensibilidad"}} if a39 else {t: {f} for t, f in QUITAR.items()}
+    escalas = {t: [i for i, fac in fijas[k]["faceta"].items() if fac not in quitar[t]]
+               for t, k in bancos.items()}
+    assert [len(escalas[t]) for t in bancos] == ([39] if a39 else [48, 47])
     alternando = {}
 
     def mitades(a, modelos, ids):
         g4 = rf.v3.g4_consistencia(a, modelos, ids)
         alternando.update(g4)
-        for t, k in (("A", "A57"), ("C", "C56")):
+        for t, k in bancos.items():
             assert set(ids[t]) == set(escalas[t])
             grupos = [[i for i in fijas[k][lado] if i in ids[t]] for lado in ("primera", "segunda")]
             g4[t] = float(rf.sb(*[np.array([np.mean([a[m][i] for i in g]) for m in modelos])
@@ -49,14 +51,14 @@ def calcular(panel, fijas):
     for m, t in claves:
         assert base["publicable"](m, t) == panel[m][t]["marca"], (m, t, len(ms))
         assert np.isclose(base["punt"][m, t][0], panel[m][t]["puntuacion"])
-    # Conservar los sorteos históricos en los cuatro rasgos sin cambios.
+    # Conservar los sorteos históricos en los rasgos sin cambios.
     # Recalcular BH en la familia completa, también para los no candidatos.
-    pv = [p1[j] if t in QUITAR else p0[j] for j, (m, t) in enumerate(claves)]
+    pv = [p1[j] if t in bancos else p0[j] for j, (m, t) in enumerate(claves)]
     q = dict(zip(claves, cp.bh(pv)))
     marcas = {}
     libre = {(m, t): r["publicable"](m, t) for m, t in claves}
     for m, t in claves:
-        origen = r if t in QUITAR else base
+        origen = r if t in bancos else base
         f = origen["filas"].get((m, t))
         if f and (q[m, t] < cp.Q) != f["paso"]["P6"]:
             paso = dict(f["paso"], P6=q[m, t] < cp.Q)
@@ -66,7 +68,7 @@ def calcular(panel, fijas):
             if t == "N" and nivel == "robusta" and m in n["r4"] and n["r4"][m] != f["marca"]:
                 nivel, motivo = "frágil", "falla R4"
             f.update(paso=paso, fallos=fallos, nivel=nivel, motivo=motivo)
-        assert r["revalidacion"][t]["pasa"] or t in QUITAR
+        assert r["revalidacion"][t]["pasa"] or t in bancos
         marcas[m, t] = origen["publicable"](m, t)
     return r, alternando, base, q, marcas, libre
 
